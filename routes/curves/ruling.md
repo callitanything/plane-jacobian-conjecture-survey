@@ -47,7 +47,7 @@ This chart extends across zero by uniqueness of finite normalization. Each compo
 Assume $p$ is smooth on $C_0$. Use local coordinates $\varepsilon,U$ centered there, and set
 
 $$
-F=\partial_U v,\qquad \mu=\operatorname{ord}_U F(0,U).
+F=\partial_U v,\qquad \mu=\mathop{\mathrm{ord}}\nolimits_U F(0,U).
 $$
 
 **[Q0056](../../cases/Q0056.md), Theorem 250.** If the whole $C_0$ is smooth and $G$ is the dimension of the $\xi$-eigenspace of its holomorphic differentials under pullback, then $\mu\ge(D+h)G$. For $G>0$ one can replace $G$ by $k+1$, where $k$ is the largest vanishing order at $p$ of a nonzero differential in that space.
@@ -63,12 +63,12 @@ F\partial_\zeta U&=\varepsilon^D j/J(\zeta,q),&
 H F&=\varepsilon^{D+b} f,&
 b+\deg H/n+\nu(f)&=h-\lambda-2/n .
 \end{aligned}
-\tag{692}
+\qquad\text{(692)}
 $$
 
 Here $\nu(H)=-\deg H/n$ and $J(\zeta,q)=-(xq_x+yq_y)/x^2$. In particular $b<h$. For a smooth $C_0$ the leading differentials in the filtration by $b$ inject each graded piece into the eigenspace of eigenvalue $\xi^{-b}$. Their dimensions sum to $g$, so the injections are onto and there is no invariant part.
 
-Take $b=h-1$ and $k=\operatorname{ord}_U f(0,U)$. The following local argument also works without smoothness elsewhere. Put $a=k+1$ and $L=D+h$. Since $\nu(f)<1$, the terms involving $\varepsilon$ do not affect its leading term. Thus $\nu(f)=k\alpha$. A nonzero $H$ is nonconstant because $dz$ has poles, so
+Take $b=h-1$ and $k=\mathop{\mathrm{ord}}\nolimits_U f(0,U)$. The following local argument also works without smoothness elsewhere. Put $a=k+1$ and $L=D+h$. Since $\nu(f)<1$, the terms involving $\varepsilon$ do not affect its leading term. Thus $\nu(f)=k\alpha$. A nonzero $H$ is nonconstant because $dz$ has poles, so
 
 $$
 a\alpha+(\lambda-\alpha)\le1-3/n .
@@ -96,7 +96,7 @@ which is impossible. This proves the stronger bound. Killing the first $G-1$ Tay
 
 $$
 \sum_i(D-a_i)+(D+1)s\le2D.
-\tag{687}
+\qquad\text{(687)}
 $$
 
 Indeed every nonzero $H$ has $b=1$ in (692). The leading differentials on the component through $p$ are therefore linearly independent for a basis of the polynomial space. The preceding local argument gives $\mu\ge(D+2)g$.
@@ -125,11 +125,11 @@ $$
 \begin{aligned}
 A=E^2&=N/(Dh)\ge3,&
 (z)_\infty&=DE,\quad(q)_\infty=hE,\\
-\operatorname{div}(dz\wedge dq)&=rB-(D+h+1)E,&
+\mathop{\mathrm{div}}\nolimits(dz\wedge dq)&=rB-(D+h+1)E,&
 B&\sim kE+\beta L,\\
 rk&=D+h-1,& r\beta&=A-2.
 \end{aligned}
-\tag{702}
+\qquad\text{(702)}
 $$
 
 The normalization of $B$ is rational with just one point over $E$. When $M=\mathbb C(x,y)$, the input plane is $W\setminus(E\cup B)$ and $\beta=1$.
@@ -144,7 +144,7 @@ Every boundary component dominates the target boundary, so the smooth connected 
 
 On the minimal resolution $S\to W$ keep the name $E$ for the pullback. Write $K=K_S$ and $\rho=\rho(S)$. The surface is dominated by the plane. We use the standard rational surface identities $h^1(\mathcal O_S)=h^0(K)=0$ and $K^2=10-\rho$ as in [the adjoint calculation](degree.md#counting-independent-divisors). Let $a$ count exceptional curves and $b$ count ramification curves off $E$. We have $b\ge1$. On the general curve, the degree $N>1$ map to the $z$-line must have finite branching by Riemann–Hurwitz.
 
-The classes of these curves together with $E$ are independent. At the generic point of every prime divisor of the input plane the map to $S$ is defined. The composite to the target has finite coordinates and invertible differential. No such prime can map into the selected curves, since their images are at infinity, are points or lie in the locus of ramification of the map from $S$. A rational function with divisor supported on these curves therefore pulls back to a unit on the plane and is constant. As $\operatorname{Pic}^0(S)=0$, we get
+The classes of these curves together with $E$ are independent. At the generic point of every prime divisor of the input plane the map to $S$ is defined. The composite to the target has finite coordinates and invertible differential. No such prime can map into the selected curves, since their images are at infinity, are points or lie in the locus of ramification of the map from $S$. A rational function with divisor supported on these curves therefore pulls back to a unit on the plane and is constant. As $\mathop{\mathrm{Pic}}\nolimits^0(S)=0$, we get
 
 $$
 \rho\ge 1+a+b\ge2.
@@ -167,7 +167,7 @@ $$
 
 If $A=2$, a representative of $H$ would be effective of intersection zero with an ample divisor and therefore zero. This contradicts independence of $B,E$.
 
-Now $A\ge3$. The complete restriction of $H$ to $E$ and ampleness of $E$ leave no fixed curve, and $H^2=0$ leaves no isolated base point. The map has curve image and embeds $E$. After Stein factorization $E$ maps isomorphically to the base, and $H\sim(A-2)L$. Every fiber is reduced and irreducible because it meets the ample section with total intersection one. Since $K\cdot L=-2$, it has arithmetic genus zero and is a smooth projective line. The degree-one line bundle $\mathcal O(E)$ on the fibers exhibits the projective bundle by its rank-two direct image. Comparing coefficients in $\operatorname{Pic}(W)=\mathbb ZE\oplus\mathbb ZL$ gives (702).
+Now $A\ge3$. The complete restriction of $H$ to $E$ and ampleness of $E$ leave no fixed curve, and $H^2=0$ leaves no isolated base point. The map has curve image and embeds $E$. After Stein factorization $E$ maps isomorphically to the base, and $H\sim(A-2)L$. Every fiber is reduced and irreducible because it meets the ample section with total intersection one. Since $K\cdot L=-2$, it has arithmetic genus zero and is a smooth projective line. The degree-one line bundle $\mathcal O(E)$ on the fibers exhibits the projective bundle by its rank-two direct image. Comparing coefficients in $\mathop{\mathrm{Pic}}\nolimits(W)=\mathbb ZE\oplus\mathbb ZL$ gives (702).
 
 ### The two boundary components of the input plane
 
@@ -189,7 +189,7 @@ J_{t,s}(q,z)&=cG^r,&
 D a'b-hab'&=c\in\mathbb C^\times,\\
 \deg a&=hA,&\deg b&=DA .
 \end{aligned}
-\tag{709–710}
+\qquad\text{(709–710)}
 $$
 
 Both leading coefficients are squarefree and relatively prime. The rational function $a^D/b^h$ can branch only over zero, infinity and its value at $t=\infty$. This is a strong restriction on two polynomials. It still leaves [all the lower coefficients](lower.md) of the Jacobian equation.

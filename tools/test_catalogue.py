@@ -88,7 +88,7 @@ class IndexTests(unittest.TestCase):
     def test_local_and_linked_equation_numbers(self):
         original = self.chapter.read_text(encoding="utf-8")
         self.chapter.write_text(original.replace(
-            "## Sources", "See (123).\n\n$$\nx=2 \\tag{122–123}\n$$\n\n## Sources"),
+            "## Sources", "See (123).\n\n$$\nx=2 \\qquad\\text{(122–123)}\n$$\n\n## Sources"),
             encoding="utf-8")
         self.change("Test.", "See (123).")
         self.cli("check", error="link or a statement")
@@ -97,6 +97,40 @@ class IndexTests(unittest.TestCase):
         self.cli("check")
         self.change("(123)", "(124)")
         self.cli("check", error="without display (124)")
+
+    def test_equation_numbers_belong_to_displays(self):
+        self.change("Test.", r"See (266).")
+        text = self.case.read_text(encoding="utf-8")
+        for example in (r"Example `\qquad\text{(266)}`.", r"Inline $f\qquad\text{(266)}$."):
+            self.case.write_text(text + "\n" + example + "\n", encoding="utf-8")
+            self.cli("check", error="link or a statement")
+        display = r"""
+$$
+\begin{gathered}
+0\le i\lt p,\quad \mathop{\mathrm{ord}}\nolimits_v f=1. \\
+\text{(266)}
+\end{gathered}
+$$
+"""
+        self.case.write_text(text + display, encoding="utf-8")
+        self.cli("check")
+        self.change(r"\text{(266)}", r"\text{(267–266)}")
+        self.cli("check", error="reversed equation number range")
+
+    def test_github_rendering_hazards(self):
+        original = self.case.read_text(encoding="utf-8")
+        for expr, error in ((r"\operatorname{ord}_v f", "operatorname"),
+                            (r"\mathop{\mathrm{ord}}\nolimits f\tag{1}", "equation tag"),
+                            (r"\mathop{\mathrm{ord}}\nolimits f\tag*{1}", "equation tag"),
+                            (r"\mathop{\mathrm{ord}}\nolimits f\operatorname*{lim}", "operatorname"),
+                            (r"\mathop{\mathrm{ord}}\nolimitsf", "space after nolimits"),
+                            (r"0\le i<p", "before a letter")):
+            with self.subTest(expr=expr):
+                self.case.write_text(original + f"\n$$\n{expr}\n$$\n", encoding="utf-8")
+                self.cli("check", error=error)
+        self.case.write_text(original + "\nInline $i<p$ and `\\tag{1}`.\n\n$$\ni < p\n$$\n",
+                             encoding="utf-8")
+        self.cli("check")
 
     def test_search_matches_authors_and_reverses_citations(self):
         text = self.chapter.read_text(encoding="utf-8").replace("A. Author", "S. Łojasiewicz")
@@ -308,6 +342,31 @@ class IndexTests(unittest.TestCase):
                                     capture_output=True, text=True)
             self.assertEqual(result.returncode, 0 if old == new else 1, result.stderr)
             self.assertIn(expected, result.stdout)
+
+    def test_saved_browser_mathml_catches_lost_conditions_and_broken_rows(self):
+        checker = Path(__file__).with_name("check_rendered.py")
+        copy = self.root / "tools" / checker.name
+        copy.write_bytes(checker.read_bytes())
+        snapshot = self.root / "browser"
+        snapshot.mkdir()
+        (self.root / "test.md").write_text(
+            "# Test\n\n$x<y$\n\n$$\n0\\le i<p\n$$\n", encoding="utf-8")
+        html = ('<article><math-renderer><math data-latex="x&lt;y"><mi data-latex="x">x</mi>'
+                '</math></math-renderer><math-renderer><math display="block" '
+                'data-latex="0\\le i&lt;p"><mi>i</mi></math></math-renderer></article>')
+        for old, new, expected in (("x", "x", "0 discrepancies"),
+                                   ("i&lt;p", "i", "unexpected"),
+                                   ("<mi>i</mi>", "<mlabeledtr></mlabeledtr>", "mlabeledtr"),
+                                   ("<mi>i</mi>", "<merror></merror>", "merror"),
+                                   ("<mi>i</mi>", '<div class="flash flash-error"></div>',
+                                    "failed to render"),
+                                   ('data-latex="x&lt;y"', "", "needs one MathML input")):
+            with self.subTest(expected=expected):
+                (snapshot / "test.html").write_text(html.replace(old, new), encoding="utf-8")
+                result = subprocess.run([sys.executable, "-I", str(copy), "--browser",
+                                         str(snapshot), "test.md"], text=True, capture_output=True)
+                self.assertEqual(result.returncode, 0 if old == new else 1, result.stderr)
+                self.assertIn(expected, result.stdout)
 
     def test_incomplete_formulas_and_notes(self):
         for bad, error in ((r"$x\,dy$", "Markdown escape"),

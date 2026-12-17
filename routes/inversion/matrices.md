@@ -72,7 +72,7 @@ a&0&-b\\
 0&a&0\end{pmatrix}.
 $$
 
-All linear combinations of such blocks still have this shape and satisfy $C^3=0$. Thus every nonempty finite sum of derivative matrices of $F$ is invertible. Yet $C(0,1)C(1,0)=\operatorname{diag}(1,-1,0)$, so alternating two inputs gives nonzero products of arbitrary even length. This separates the [sum test](../finite-maps/collisions.md#guosum) from the common flag. The flag gives an inverse by successive substitution. The sum test can instead exclude a pair with equal values.
+All linear combinations of such blocks still have this shape and satisfy $C^3=0$. Thus every nonempty finite sum of derivative matrices of $F$ is invertible. Yet $C(0,1)C(1,0)=\mathop{\mathrm{diag}}\nolimits(1,-1,0)$, so alternating two inputs gives nonzero products of arbitrary even length. This separates the [sum test](../finite-maps/collisions.md#guosum) from the common flag. The flag gives an inverse by successive substitution. The sum test can instead exclude a pair with equal values.
 
 In the notation of that paper, existence of a representation
 
@@ -85,7 +85,7 @@ with unrestricted $s$ and $1\le d_i\le\deg F$ characterizes the existence of a l
 
 ## Rows of a cubic power-linear map
 
-Let $A$ be a complex $n\times n$ matrix of rank $r$, $f_i=(AX) _ i$, $H_i=f_i^3$. Over the rational function field the rank of $DH=3\operatorname{diag}(f_i^2)A$ is exactly $r$, since a zero factor corresponds to a zero row. The rank of $DF$ is $n$ for any Keller map. Write $m _ I=\det A _ {I,I}$. The determinant condition separates into
+Let $A$ be a complex $n\times n$ matrix of rank $r$, $f_i=(AX) _ i$, $H_i=f_i^3$. Over the rational function field the rank of $DH=3\mathop{\mathrm{diag}}\nolimits(f_i^2)A$ is exactly $r$, since a zero factor corresponds to a zero row. The rank of $DF$ is $n$ for any Keller map. Write $m _ I=\det A _ {I,I}$. The determinant condition separates into
 
 $$
 \sum_{|I|=k}m_I\prod_{i\in I}f_i^2=0
@@ -129,11 +129,11 @@ $$
 f(X)=\sum_{i=1}^s (\alpha_i^T X)^d,\qquad \alpha_i^T\alpha_i=0.
 $$
 
-The pairing is bilinear over $\mathbb C$. With $U$ having columns $\alpha_i$, set $B=U^TU$ and $D=\operatorname{diag}((\alpha_i^T X)^{d-2})$. The Hessian is $d(d-1)UDU^T$. Cyclic permutation in a trace gives
+The pairing is bilinear over $\mathbb C$. With $U$ having columns $\alpha_i$, set $B=U^TU$ and $D=\mathop{\mathrm{diag}}\nolimits((\alpha_i^T X)^{d-2})$. The Hessian is $d(d-1)UDU^T$. Cyclic permutation in a trace gives
 
 $$
-\operatorname{tr}((\operatorname{Hess} f)^m)
-=[d(d-1)]^m\operatorname{tr}((DB)^m).
+\mathop{\mathrm{tr}}\nolimits((\mathop{\mathrm{Hess}}\nolimits f)^m)
+=[d(d-1)]^m\mathop{\mathrm{tr}}\nolimits((DB)^m).
 $$
 
 No independence of the summands is needed for this identity. Put an edge between $i$ and $j$ when $B_{ij}\ne0$. The right side sums products on closed walks. Zero sum allows cancellation. If there are no edges, every form $\alpha_i^T X$ is fixed by $X\mapsto X+\nabla f$, and subtraction of the gradient is the inverse.
@@ -142,13 +142,13 @@ For a reduced list of nonzero, pairwise nonproportional isotropic vectors and $d
 
 ### Why the rank of the pairing appears
 
-Suppose $f(X)=g(U^T X)$ with **independent** columns of $U$ and $\operatorname{rank}(U^TU)=r$. Change the basis of their span and adjust $g$ so that $U^TU=\operatorname{diag}(I_r,0)$. Complete $y=U^T X$ to linear coordinates. The map $X+\nabla f(X)$ acts on them by
+Suppose $f(X)=g(U^T X)$ with **independent** columns of $U$ and $\mathop{\mathrm{rank}}\nolimits(U^TU)=r$. Change the basis of their span and adjust $g$ so that $U^TU=\mathop{\mathrm{diag}}\nolimits(I_r,0)$. Complete $y=U^T X$ to linear coordinates. The map $X+\nabla f(X)$ acts on them by
 
 $$
-y\longmapsto y+\operatorname{diag}(I_r,0)\nabla g(y).
+y\longmapsto y+\mathop{\mathrm{diag}}\nolimits(I_r,0)\nabla g(y).
 $$
 
-The remaining coordinates undergo translations depending on $y$. The nontrivial block in $y$ is a gradient perturbation in $r$ variables over the polynomial ring in the passive coordinates. Its perturbation has nilpotent derivative if $\operatorname{Hess} f$ is nilpotent, by the block triangular form and the surjectivity of $U^T$. This explains [Theorem 1.3 and §3.2](#ewgraph), which give invertibility for $r\le4$. The field input is [de Bondt and van den Essen, Theorem 5.1](#nilsym) on symmetric nilpotent derivatives in four variables. It allows inhomogeneous terms. For the block here one may extend the field of fractions of the parameter ring to an algebraic closure and add identity coordinates up to four. Subtract the value at zero in the active variables. The linear part has determinant one, so the unique formal inverse has coefficients in the parameter ring. Its polynomiality after field extension therefore descends. A [constant determinant of the full Hessian](hessian.md) alone would give a different problem.
+The remaining coordinates undergo translations depending on $y$. The nontrivial block in $y$ is a gradient perturbation in $r$ variables over the polynomial ring in the passive coordinates. Its perturbation has nilpotent derivative if $\mathop{\mathrm{Hess}}\nolimits f$ is nilpotent, by the block triangular form and the surjectivity of $U^T$. This explains [Theorem 1.3 and §3.2](#ewgraph), which give invertibility for $r\le4$. The field input is [de Bondt and van den Essen, Theorem 5.1](#nilsym) on symmetric nilpotent derivatives in four variables. It allows inhomogeneous terms. For the block here one may extend the field of fractions of the parameter ring to an algebraic closure and add identity coordinates up to four. Subtract the value at zero in the active variables. The linear part has determinant one, so the unique formal inverse has coefficients in the parameter ring. Its polynomiality after field extension therefore descends. A [constant determinant of the full Hessian](hessian.md) alone would give a different problem.
 
 ## A collision that survives the cubic reduction
 

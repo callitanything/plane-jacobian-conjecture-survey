@@ -12,7 +12,7 @@ Let $L=\mathbb C(x,y)$. A pencil is a nonconstant $r\in L$ with $\mathbb C(r)$ r
 
 $$
 l_P(r)=[L:\mathbb C(P,r)].
-\tag{1444}
+\qquad\text{(1444)}
 $$
 
 This is both the degree of $r$ on a general fiber of $P$ and the degree of $P$ on a general pencil member.
@@ -25,7 +25,7 @@ This is both the degree of $r$ on a general fiber of $P$ and the degree of $P$ o
 
 $$
 l_P(r)>M .
-\tag{1445}
+\qquad\text{(1445)}
 $$
 
 Thus in **any** rational coordinates $(r,u)$ on the input field the degree of $P$ as a rational function of $u$ over $\mathbb C(r)$ exceeds $M$. This does not give a lower bound for a change of coordinates fitted to just one complex fiber.
@@ -38,15 +38,15 @@ Write $K=\mathbb C(p,q)$ for the target field inside $L$. Functions $p,q$ pull b
 
 $$
 k=\max(\deg_p A,\deg_p B)>0,\quad
-e=\max(\deg_q A,\deg_q B),\qquad 2e<n .
-\tag{1446}
+e=\max(\deg_q A,\deg_q B),\qquad 2e\lt n .
+\qquad\text{(1446)}
 $$
 
 Then
 
 $$
 \deg(r\rvert_{\bar D})\ge km(n-2e)>0 .
-\tag{1447}
+\qquad\text{(1447)}
 $$
 
 Indeed the monomials $p^iq^j$ have distinct pole weights $ni+j$ for $0\le j\le e<n$. At each point at infinity the larger of the two pole orders is at least $kn$ times that of $q$. Their sum over infinity is thus at least $knm$. At a common finite zero $v$ let $j_v$ be the local intersection length. The power $\mathfrak m_v^{j_v}$ lies in the ideal $(A,B)$, so on each branch over $v$ the smaller vanishing order of $A,B$ is at most $j_v$ times the order of $q-q(v)$. For each fixed $v$ the latter orders sum to at most $m$. Closing each curve in its own bidegree in $\mathbb P^1\times\mathbb P^1$ gives $\sum_v j_v\le2ke$ by intersection, since there is no common component. A constant numerator or denominator gives no common zero. Subtract at most $2kem$ for the base points to get (1447).
@@ -55,7 +55,7 @@ Indeed the monomials $p^iq^j$ have distinct pole weights $ni+j$ for $0\le j\le e
 
 $$
 R_D=\sum_{E\mid D}(e_E-1)f_E
-\tag{1448}
+\qquad\text{(1448)}
 $$
 
 for ramification indices and residue degrees in the finite normalization in $L$. There are finitely many positive terms, and at least one since otherwise the connected cover would be étale outside a finite set in the simply connected plane and have degree one. Here removing finitely many points preserves simple connectivity in complex dimension two.
@@ -65,7 +65,7 @@ If $r\in K$ is a pencil in $L$, it is a pencil in $K$ as well, and
 $$
 2g_L(r)-2\ge d(2g_K(r)-2)+
 \sum_{D:\ r|_D\text{ nonconstant}} R_D\thinspace\deg(r\rvert_{\bar D}).
-\tag{1449}
+\qquad\text{(1449)}
 $$
 
 Apply Riemann–Hurwitz on the smooth projective generic curves over $\mathbb C(r)$ with function fields $L,K$. A divisor $D$ on which $r$ varies gives a closed point on the target curve of degree $\deg(r\rvert_{\bar D})$. Each point upstairs has the further residue degree $f_E$. These give the stated summands, and any other valuations contribute nonnegatively.
@@ -86,7 +86,7 @@ Choose $n$ also satisfying
 
 $$
 (n-2)/2>M,\qquad n-2M>2G+2d-2.
-\tag{1450}
+\qquad\text{(1450)}
 $$
 
 If a pencil $r$ of genus at most $G$ were dependent on $P$, the two relatively algebraically closed one-variable fields would coincide, contrary to the genus bound for $P$. Suppose $l_P(r)\le M$. By [(1434)](translations.md#the-genus-cost-survives-every-intermediate-cover) on the geometric generic fiber $r$ is a rational function of $Q$ there. Normalize one nonzero coefficient of the reduced fraction to one. Uniqueness and Galois invariance then put all its coefficients in $\mathbb C(P)$. Hence $r\in K$ and $l_P(r)=de$ with $e>0$ the $q$-degree from (1446), by Gauss's lemma.
@@ -96,7 +96,7 @@ If $k=0$ then $\mathbb C(r)=\mathbb C(Q)$ by relative algebraic closure, impossi
 $$
 2g_L(r)-2\ge -2d+R_D\thinspace km(n-2e)
 \ge -2d+n-2M>2G-2,
-\tag{1452}
+\qquad\text{(1452)}
 $$
 
 a contradiction. This proves Theorem 533.
@@ -107,7 +107,7 @@ a contradiction. This proves Theorem 533.
 
 $$
 Q=x^d+c_1h_1(y),\qquad P=y+c_2h_2(Q).
-\tag{1453}
+\qquad\text{(1453)}
 $$
 
 For the first change the branch line $q_0=0$ projects finitely to $p_0$ and $q_0$ is bounded. That suffices for [Lemma 526](translations.md#several-discs-in-a-single-graph). The transformed line is $q=c_1h_1(p_0)$ and the rest of the proof applies. Yet on $x=0$ both $x$ derivatives vanish and the $y$ derivatives are the nonconstant polynomials $c_1h'_1(y)$ and $1+c_1c_2h'_2(c_1h_1(y))h'_1(y)$. Each has zeros. Both components have critical points, at disjoint sets of points.

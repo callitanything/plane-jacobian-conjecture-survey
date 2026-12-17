@@ -12,7 +12,7 @@ There are two natural rings between $B$ and $L$ to which one might apply a targe
 
 ## Where the functional must be defined
 
-The [trace argument of dcposch/jc2](#nonzerodual) works with the full polynomial ring. Write $T=\operatorname{Tr}_{L/K}$. Given a nonzero $\varphi:R\to B$ as above, extend scalars to $K$. The localization of $R$ is $L$ since it is a finitely generated algebraic domain over $K$. By separability $\varphi_K=T(c\thinspace\cdot)$ for some $c\in L^\times$. Clear a denominator in $R$ to obtain a nonzero element of the ideal
+The [trace argument of dcposch/jc2](#nonzerodual) works with the full polynomial ring. Write $T=\mathop{\mathrm{Tr}}\nolimits_{L/K}$. Given a nonzero $\varphi:R\to B$ as above, extend scalars to $K$. The localization of $R$ is $L$ since it is a finitely generated algebraic domain over $K$. By separability $\varphi_K=T(c\thinspace\cdot)$ for some $c\in L^\times$. Clear a denominator in $R$ to obtain a nonzero element of the ideal
 
 $$
 I=\lbrace h\in R:T(hR)\subseteq B\rbrace.
@@ -35,7 +35,7 @@ Consequently $I$ is stable under both source partial derivatives as well, by the
 
 ## The finite module and its dual
 
-Take $K\subsetneq M\subseteq L$, $b=[M:K]$, and let $A$ be the integral closure of $B$ in $M$. With this choice, $A\subset R$ since $R$ is integrally closed. In general the source plane maps dominantly to $Y=\operatorname{Spec}A$. It embeds as an open set when $M=L$.
+Take $K\subsetneq M\subseteq L$, $b=[M:K]$, and let $A$ be the integral closure of $B$ in $M$. With this choice, $A\subset R$ since $R$ is integrally closed. In general the source plane maps dominantly to $Y=\mathop{\mathrm{Spec}}\nolimits A$. It embeds as an open set when $M=L$.
 
 * **Finiteness.** As in [Gao, Proposition 5.2](#gaotrace), scale a field basis to make its members integral over $B$. The matrix of field traces of their pairwise products has entries in $B$ and nonzero determinant $\delta$. For $h\in A$ solve for its coordinates from its traces against the basis. They lie in $\delta^{-1}B$. The ring $B$ is Noetherian, so $A$ is a finite $B$-module. This argument allows zeros of $\delta$.
 * **A global basis.** At a closed point of $Y$, normality and [Serre's criterion](#serrenormal) give depth two. Both surfaces have dimension two there and the fiber has dimension zero, so [miracle flatness](#miracle) applies. This proves local freeness on the target, since the finite module can be tested at closed points. [Suslin's Theorem A](#suslin) gives freeness over $B$ since $b>3/2$.
@@ -44,8 +44,8 @@ Take $K\subsetneq M\subseteq L$, $b=[M:K]$, and let $A$ be the integral closure 
 Use the [trace dual](#dedekind)
 
 $$
-W=\lbrace c\in M:\operatorname{Tr}_{M/K}(cA)\subseteq B\rbrace
-\simeq \operatorname{Hom}_B(A,B).
+W=\lbrace c\in M:\mathop{\mathrm{Tr}}\nolimits_{M/K}(cA)\subseteq B\rbrace
+\simeq \mathop{\mathrm{Hom}}\nolimits_B(A,B).
 $$
 
 For a prime divisor $E$ of $Y$ with ramification index $e$ over the target, let $v_E$ have value group $\mathbb Z$. Then
@@ -69,8 +69,8 @@ $$
 
 For $M=L$ see [the public calculation of relative duality, §§1–4](covers.md#sourcedual). It identifies two pitfalls.
 
-1. **Taking products.** Closure of $W$ under multiplication would make it a finite $B$-algebra, hence $W=A$. Even $\operatorname{Tr}_{M/K}(h^2)\in B$ for all $h\in W$ would give this by polarization and the double-dual identity $W^\vee=A$. At a ramified prime $W$ is strictly larger than $A$.
-2. **Deleting a divisor.** Take $z=t^2$, $q=v/(2t)$ on $t\ne0$. This map has Jacobian one and the finite normalization is $\mathbb C[t,q]$. Here $1/t$ lies in the trace dual, whereas $\operatorname{Tr}(1/t^2)=2/z$. The open source admits $t$ as a nonconstant unit.
+1. **Taking products.** Closure of $W$ under multiplication would make it a finite $B$-algebra, hence $W=A$. Even $\mathop{\mathrm{Tr}}\nolimits_{M/K}(h^2)\in B$ for all $h\in W$ would give this by polarization and the double-dual identity $W^\vee=A$. At a ramified prime $W$ is strictly larger than $A$.
+2. **Deleting a divisor.** Take $z=t^2$, $q=v/(2t)$ on $t\ne0$. This map has Jacobian one and the finite normalization is $\mathbb C[t,q]$. Here $1/t$ lies in the trace dual, whereas $\mathop{\mathrm{Tr}}\nolimits(1/t^2)=2/z$. The open source admits $t$ as a nonconstant unit.
 
 ## A lower bound for the degree of every nonzero determinant
 
@@ -78,7 +78,7 @@ Let $r\ge1$. Test a $B$-bilinear pairing on $A^r$ satisfying $\mathcal T(au,v)=\
 
 $$
 \mathcal T(u,v)=\sum_{i,j=1}^r
-\operatorname{Tr}_{M/K}(c_{ij}u_i v_j),\qquad c_{ij}\in W.
+\mathop{\mathrm{Tr}}\nolimits_{M/K}(c_{ij}u_i v_j),\qquad c_{ij}\in W.
 $$
 
 Choose two lists of $rb$ elements of $A^r$ and let $\Delta$ be the determinant of the resulting pairing matrix. Write $C=(c_{ij})$, $H=\det C$ and $m=\max(\deg P,\deg Q)$. The degree $\deg_B$ counts **total degree in the target variables**.
@@ -89,7 +89,7 @@ $$
 \Delta\ne0\quad\Longrightarrow\quad
 \frac{\deg_B\Delta}{r}\ge
 \frac{df(e-1)}{1+dfm\rho}>0.
-\tag{2552}
+\qquad\text{(2552)}
 $$
 
 Neither symmetry nor a choice of a global basis is needed.
@@ -99,7 +99,7 @@ Neither symmetry nor a choice of a global basis is needed.
 $$
 v_{D'}(\Delta)\ge\sum_{E'\mid D'} f_{E'}
 \big(v_{E'}(H)+r(e_{E'}-1)\big).
-\tag{2553}
+\qquad\text{(2553)}
 $$
 
 Every summand is nonnegative by the bound on the entries of $C$. Compare [the norm containment for the different](#normdiff). Here the entries belong to the **dual**, so the possibility of poles has to be retained.
@@ -112,7 +112,7 @@ H&\mid \Delta(P,Q) &&\text{in }\mathbb C[x,y],\\
 \deg_{x,y} H&\le m\deg_B\Delta,\\
 v_E(H)=w(H)&\ge-\rho m\deg_B\Delta .
 \end{aligned}
-\tag{2554}
+\qquad\text{(2554)}
 $$
 
 The last step bounds each monomial at the initially chosen ramified prime. Apply (2553) at $D$ itself, keeping just the term for $E$. Then
@@ -130,14 +130,14 @@ For comparison, drop étaleness and take $z=x$, $q=y^2$. With basis $1,y$ the pa
 
 ## A decrease that works once
 
-Now take $M=L$, $N=[L:K]>1$, and assume $\deg P>\deg Q$. With a fixed $B$-basis $(h_a)$ of $A$, write
+Now take $M=L$, $N=[L:K] > 1$, and assume $\deg P>\deg Q$. With a fixed $B$-basis $(h_a)$ of $A$, write
 
 $$
 \begin{aligned}
 \Delta(C)&=\det\big(T(c_{ij}h_a h_b)\big)_{(i,a),(j,b)},\\
-\Delta(C)&=\Delta(1)^r\operatorname{Nm}_{L/K}(H).
+\Delta(C)&=\Delta(1)^r\mathop{\mathrm{Nm}}\nolimits_{L/K}(H).
 \end{aligned}
-\tag{2556}
+\qquad\text{(2556)}
 $$
 
 Here $\Delta(1)$ is the ordinary trace determinant, and $\Delta(c)$ denotes the rank-one construction for $c\in W$. The norm calculation in the proof of (2553) now gives equality. A change of basis multiplies the determinant by a nonzero constant.
@@ -152,7 +152,7 @@ d_0=\deg_B\Delta(1)&=2g-2+N+k,\\
 \deg_B\Delta(C)&=rd_0-\sum_{i=1}^k v_i(H),&
 \sum_{i=1}^k b_i&=N.
 \end{aligned}
-\tag{2557}
+\qquad\text{(2557)}
 $$
 
 Each place over the line at infinity has residue degree one. This accounts for the unweighted sum of valuations in the degree formula.
@@ -172,7 +172,7 @@ $$
 \deg_B\Delta(\lbrace U,V\rbrace)
 &\le\deg_B\Delta(U)+\deg_B\Delta(V)-d_0-2N .
 \end{aligned}
-\tag{2558}
+\qquad\text{(2558)}
 $$
 
 Here and below write a determinant degree only for a nonzero argument. At affine prime divisors, $dU\wedge dV=\lbrace U,V\rbrace\thinspace dz\wedge dq$ is regular. Its ratio with $dz\wedge dq$ has order at least $1-e$, exactly the condition for $W$. At infinity the coordinate computation gives
@@ -187,14 +187,14 @@ Both derivations increase $v_i$ by at least $b_i$. Use $\lbrace U,V\rbrace=U_zV_
 $$
 Dh\in W,\qquad
 \deg_B\Delta(Dh)\le\deg_B\Delta(h)-N.
-\tag{2559}
+\qquad\text{(2559)}
 $$
 
 Can we iterate? For each such $D$ the exact condition on $h\in W$ is
 
 $$
 Dh\in W\quad\Longleftrightarrow\quad h\in A .
-\tag{2560}
+\qquad\text{(2560)}
 $$
 
 Indeed, take $h\in W\setminus A$. By normality it has a pole along some affine $E$, say of order $l$ with $1\le l\le e-1$. The image equation $p(z,q)=0$ gives a component of the nonproperness curve. At its general point the finite normalization has fiber of length $N$ with a nonreduced branch, so fewer than $N$ distinct points can remain on the source plane. Apply [Jelonek's criterion](../curves/boundary.md#jelonek). The two components of the polynomial parametrization have unequal positive degrees, so this curve is not a line. Hence $p\nmid Dp$. Otherwise degree forces $Dp=0$ and the irreducible polynomial $p$ depends on only one linear coordinate.
@@ -214,7 +214,7 @@ For clarity, take $S$ to be a resolution as in Step 2 and $\mathcal L$ the pullb
 
 $$
 1\le\deg_B\Delta(c)\le d_0-N-k=2g-2.
-\tag{2561}
+\qquad\text{(2561)}
 $$
 
 **Which genus does this exclude?** If $g=1$, the space $V$ has a nonzero element, and (2561) would give $1\le0$. For $g=0$ the space is zero and the estimate is vacuous. In this setting the [adjoint map argument](../curves/conics.md) already gives the stronger bound $g\ge3$. Both calculations concern the higher-degree component $P$ in the full source field. The [genus-one argument](../../guides/genus-one.md) also treats a prescribed component of lower degree and the intermediate fields strictly above $K$.

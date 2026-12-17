@@ -11,14 +11,14 @@ $$
 P_0&=S^2,\quad Q_0=S^3,\quad J(P,Q)=-\tau^3/8,\\
 L&=16\lbrace P(P-3\tau/4)^2-Q^2\rbrace/\tau^3\in A[[t]],\quad L_0=T .
 \end{aligned}
-\tag{1217}
+\qquad\text{(1217)}
 $$
 
 Here a subscript zero means specialization at $t=0$. A useful case is
 
 $$
 V=1+x^2y,\quad R=xV,\quad e=1,\quad S=R,\quad T=V^2 .
-\tag{1218}
+\qquad\text{(1218)}
 $$
 
 In this case (1217) is equivalent to [(1196)](deformation.md#a-correction-of-degree-five). Indeed write $r^2=P$, $r_0=S$ over $k(x,y)[[t]]$ and factor the difference of squares to get
@@ -26,7 +26,7 @@ In this case (1217) is equivalent to [(1196)](deformation.md#a-correction-of-deg
 $$
 Q=r^3-\tfrac34\tau r-
 \frac{\tau^3 L}{16(r^3-3\tau r/4+Q)} .
-\tag{1219}
+\qquad\text{(1219)}
 $$
 
 The denominator inside the parentheses starts at $2S^3$, and $V^2/R^3=1/(Rx^2)$. Conversely [(1196)](deformation.md#a-correction-of-degree-five) makes the numerator in the definition of $L$ divisible by $t^3$ with the required coefficient, already in $A[[t]]$. Thus [Theorem 434](deformation.md#two-lifts-at-every-precision) would give a counterexample from a solution of **uniformly bounded** degree in $x,y$ for (1218).
@@ -37,7 +37,7 @@ The denominator inside the parentheses starts at $2S^3$, and $V^2/R^3=1/(Rx^2)$.
 
 $$
 J(S,T)=2S^2,\qquad S^2\mid T(T-1).
-\tag{1220}
+\qquad\text{(1220)}
 $$
 
 Equivalently, put $Z=T(T-1)/S^2$. The triple $(S,T,Z)$ must give a morphism from the plane to the smooth surface
@@ -45,7 +45,7 @@ Equivalently, put $Z=T(T-1)/S^2$. The triple $(S,T,Z)$ must give a morphism from
 $$
 D=\lbrace s^2z=v(v-1)\rbrace,\qquad
 \omega=\frac{ds\wedge dv}{2s^2}=\frac{ds\wedge dz}{2(2v-1)}
-\tag{1221}
+\qquad\text{(1221)}
 $$
 
 pulling $\omega$ back to $dx\wedge dy$. The two expressions have domains covering $D$ and show that $\omega$ is nowhere zero. Thus the map is étale. Its image need not have finite complement. For (1218) we have $Z=y(V+1)$, $J(R,V^2)=2R^2$, and the points with $s\ne0,v=0$ are missed. Compare the [étale surjection onto the same surface](../finite-maps/surfaces.md#prescribing-the-branching).
@@ -54,7 +54,7 @@ For two solutions with the **same** $S,T,e$ there is a unique formal change of i
 
 $$
 (P_2,Q_2)=(P_1,Q_1)\circ U,\qquad U_0=(x,y).
-\tag{1222}
+\qquad\text{(1222)}
 $$
 
 The indices one and two label solutions. This $U$ is invertible for composition and $J(U)=1$.
@@ -75,7 +75,7 @@ always has a simple root at $l=c$, since its derivative in $\xi$ has two distinc
 
 $$
 h(\xi,l)=(\xi-b(l))\lbrace(\xi-b(l)+\gamma(l))^2-\lambda(l)\rbrace.
-\tag{1223}
+\qquad\text{(1223)}
 $$
 
 Here $\gamma(c)^2-\lambda(c)\ne0$. Substitute $l=L$, $\xi=P/\tau$ and clear $\tau^3$. The product equals $Q^2$. Modulo the first factor $P-\tau b(L)$ the second factor is $\tau^2$ times a unit. The first is prime to $t$ since its reduction $S^2$ is a nonzero series. By [unique factorization in a regular local ring](#ufd) and square roots of units in this complete ring, we obtain
@@ -86,7 +86,7 @@ X^2&=P-\tau b(L),\\
 Y^2&=(X^2+\tau\gamma(L))^2-\tau^2\lambda(L),\\
 X_0&=S,\quad Y_0=S^2,\quad XY=Q .
 \end{aligned}
-\tag{1224}
+\qquad\text{(1224)}
 $$
 
 The reductions fix the signs. The series $Y+X^2+\tau\gamma(L)$ is prime to $t$. Factoring again puts $U_\ast=(Y-X^2-\tau\gamma(L))/\tau^2$ in $\mathcal O$ and gives
@@ -96,7 +96,7 @@ $$
 U_\ast(2X^2+2\tau\gamma(L)+\tau^2 U_\ast)&=-\lambda(L),\\
 2S^2(U_\ast)_0&=-\lambda(T).
 \end{aligned}
-\tag{1225}
+\qquad\text{(1225)}
 $$
 
 Thus $\lambda(c)=0$. A double root occurs only for $c=0,1$, by evaluating the cubic at $1/4,3/4$. At the double root differentiate (1223) in $l$ holding $\xi$ fixed. The left derivative is $-1/16$, forcing $\lambda'(c)\ne0$. Hence $S^2\mid T-c$ locally in the completion. By [faithful flatness](#completion) the divisibility descends to the local ring. At every closed point $S^2$ therefore divides $T(T-1)$ locally, giving (1220).
@@ -122,7 +122,7 @@ On $D$ define
 $$
 p=s^2+\tau v+\tau^2 z/12,\qquad
 q=s^3+\tfrac34\tau s(2v-1)+\tfrac12\tau^2sz .
-\tag{1226}
+\qquad\text{(1226)}
 $$
 
 Substituting $z=v(v-1)/s^2$ and differentiating on $D$ gives
@@ -132,7 +132,7 @@ $$
 16\lbrace p(p-3\tau/4)^2-q^2\rbrace&=\tau^3v+O(\tau^4),\\
 dp\wedge dq&=-\tfrac18\tau^3(1+\tfrac23\tau z(2v-1))\omega .
 \end{aligned}
-\tag{1227}
+\qquad\text{(1227)}
 $$
 
 The first line is a polynomial congruence and the second an exact equality. An [independent calculation](../../tools/check_cusp.py) reduces both modulo the surface equation. For the volume coefficient it doubles the Jacobian of $p,q,s^2z-v(v-1)$ in $s,v,z$. Given (1220), solve
@@ -142,7 +142,7 @@ $$
 \alpha+\tfrac29\tau(2T-1)Z\alpha^3&=1,\qquad \alpha_0=1,\\
 s=S/\alpha,\qquad v=T,\qquad z&=Z\alpha^2.
 \end{aligned}
-\tag{1228}
+\qquad\text{(1228)}
 $$
 
 This determines $\alpha$ uniquely in $A[[t]]$ and keeps the point on $D$. Use (1226) at this point to define the standard solution. To check the determinant take $w=1/s$, $c(v)=2\tau(2v-1)v(v-1)/9$. Off $S=0$,
@@ -150,7 +150,7 @@ This determines $\alpha$ uniquely in $A[[t]]$ and keeps the point on $D$. Use (1
 $$
 \frac1S=w+c(v)w^3,\qquad
 \frac{dS\wedge dT}{2S^2}=-\tfrac12(1+3c(v)w^2)\thinspace dw\wedge dv .
-\tag{1229}
+\qquad\text{(1229)}
 $$
 
 The form on the left is $dx\wedge dy$. On the right $-\tfrac12dw\wedge dv$ is the pullback of $\omega$ and $3c(v)w^2$ supplies exactly the correction term in (1227). This proves the determinant identity everywhere since all coefficients lie in $A$. The remaining conditions follow from (1227) and specialization. This completes the proof.
@@ -165,8 +165,8 @@ One consequence for the same data (1218) is useful for comparing the solutions. 
 
 $$
 B_0=x\partial_x-2y\partial_y,\qquad
-\operatorname{div}B=-1 .
-\tag{1277}
+\mathop{\mathrm{div}}\nolimits B=-1 .
+\qquad\text{(1277)}
 $$
 
 For the standard solution use weights $1,1,-2$ on $a,x,y$. The weights of $S,T,Z$ are $1,0,-2$. Thus $\alpha$ has weight zero by (1228), and $P,Q$ have weights two and three by (1226). This gives $B=B_0$. Conjugate the full derivation $\mathcal D$ by the input change of Theorem 442, which fixes $t$ and reduces to the identity. The nonzero determinant gives uniqueness. Taking the Lie derivative of $dU\wedge dW=(-a/8)\thinspace dx\wedge dy$ relative to $a$ gives the divergence. Finally solving $B(P)=2P-a\partial_a P$ and $B(Q)=3Q-a\partial_a Q$ has denominator $-a^6/8$. Hence a uniform bound on the spatial degrees of both $P,Q$ gives one on $B$. The converse does not follow from this argument.

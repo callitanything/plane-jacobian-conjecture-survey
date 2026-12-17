@@ -27,7 +27,7 @@ $$
 d&=3t,\qquad t\text{ positive and odd},\\
 (z)_\infty&=3t\thinspace p_1+t(p_2+p_3+p_4),\qquad [M:\mathbb C(z,q)]=6t .
 \end{aligned}
-\tag{567}
+\qquad\text{(567)}
 $$
 
 The points are distinct. By [Theorem 202](quartic.md#a-restriction-on-all-the-poles) we need only exclude the other tuple $(d,d,d,t)$ with $d=(2f+1)t$, $f\ge1$.
@@ -42,7 +42,7 @@ z,q&\in R_0\cap R_\infty,\qquad J(z,q)=j\in\mathbb C^\times,\\
 H&=J(W,U)/(jU),\qquad B=HT,\\
 W,U,H,B,S,Z&\in\mathbb C[x,y],\qquad \gcd(H,B)=1 .
 \end{aligned}
-\tag{568}
+\qquad\text{(568)}
 $$
 
 The letter $Y$ now denotes $1/T$. In particular a pole of $T$ on the input is a zero of $Y$, where the second ring can be used.
@@ -56,7 +56,7 @@ $$
 W'&=W-p(U),\qquad U'=U,\quad b'=b,\\
 A_{\rm new}(s)&=A\big(s+p'(0)F(b)\big).
 \end{aligned}
-\tag{569}
+\qquad\text{(569)}
 $$
 
 For $P_0\in\mathbb C[t]$ with $P_0(0)=0$ take
@@ -66,7 +66,7 @@ $$
 S'&=S-P_0(Z),\qquad Z'=Z,\qquad A_{\rm new}=A,\\
 b'&=b+P_0'(0)A(0),\quad Y'=A(S')/Z,\quad W'=b'+Y'S' .
 \end{aligned}
-\tag{570}
+\qquad\text{(570)}
 $$
 
 In the descent each use of (570) can be chosen to decrease $\deg U$ strictly. Here degree measures total input degree, extended to fractions by subtraction.
@@ -83,7 +83,7 @@ G=1/H&=U J_{W,U}(z,q)\in R_0,\\
 YG=1/B&=-Y J_{Y,S}(z,q)\in R_\infty,\\
 J(W,T)&=-jB,\qquad J(S,Z)=-jBZ .
 \end{aligned}
-\tag{571}
+\qquad\text{(571)}
 $$
 
 The inclusions follow by applying the brackets to pairs of generators, for instance $U J_{W,U}(U,T)=-F'(W)$.
@@ -102,7 +102,7 @@ The sum is divisible by $F$, since the zero index drops out and every negative-p
 
 $$
 H\mid U,\qquad H\mid W-b,\qquad H\mid A(S).
-\tag{572}
+\qquad\text{(572)}
 $$
 
 **Change (569).** We have $T'=T+D$ with $D=(F(W-p(U))-F(W))/U\in\mathbb C[U,W]$. The inverse uses $-p$, so the first ring and the field are fixed. Also $H'=H$ and $B'=B+HD$. Since $p(U)T=(p(U)/U)F(W)$,
@@ -131,7 +131,7 @@ $$
 S&=(W-b)T,\qquad Z=A(0)T+O(T^2),\\
 S'&=(W-b')T+O(T^2),\quad Y'=1/T+O(1),\quad W'=W+O(T).
 \end{aligned}
-\tag{573}
+\qquad\text{(573)}
 $$
 
 Here $O(T^i)$ denotes divisibility by $T^i$, so repeated factors are included. Hence $U'=U+O(1)$ and both functions are polynomial on the input.
@@ -150,7 +150,7 @@ Assume $B$ is nonconstant and write
 
 $$
 k=\deg U>0,\quad w=\deg W\ge h+2,\quad h=\deg H>0,\quad \deg T=2w-k .
-\tag{574}
+\qquad\text{(574)}
 $$
 
 Use $J(W,U)=jHU$ for the inequality and Lemma 211 for $h>0$.
@@ -162,7 +162,7 @@ Write
 $$
 G=\sum_{i\le t_0+1}g_i(S)T^i,\quad g_i\in\mathbb C[S],\quad
 g_{t_0+1}\ne0,\quad t_0\ge0,\quad A^{t_0}\mid g_{t_0+1}.
-\tag{575}
+\qquad\text{(575)}
 $$
 
 This is a finite sum. A positive power is necessary at $H=0$, where $G$ has a pole, $S$ is regular and $Y$ vanishes. Divisibility follows from $G/T\in R_\infty$.
@@ -171,7 +171,7 @@ In $G\in\mathbb C[U,U^{-1},W]$ put $m=\deg_W G$, $D_0=\deg_U[W^m]G$. Put $d_i=\d
 
 $$
 m=\max_i(3d_i+2i)\ge(3f+2)t_0+2,\qquad D_0\ge-(m+t_0+1)/3 .
-\tag{576}
+\qquad\text{(576)}
 $$
 
 When $m\ge3$ we have $D_0\ge-3m/7$. For $t_0\ge1$ use $(t_0+1)/m\le2/7$, for $t_0=0,m\ge4$ use $1/m\le1/4$, and for $m=3$ use integrality. For $m=2$ we still have $D_0\ge-1$.
@@ -180,7 +180,7 @@ If $w/k>1/2$ write $l$ for its reduced denominator. The maximum weight at $k,w$ 
 
 $$
 -h\ge D_0k+mw-\lfloor m/l\rfloor(w-h-2).
-\tag{577}
+\qquad\text{(577)}
 $$
 
 For $l\ge3$, $(w/k)(1-1/l)\ge(1-1/l^2)/2\ge4/9$. For $l=2$ this expression is at least $3/4$. Either contradicts (577) for $m\ge3$. For $m=2$ the floor vanishes when $l\ge3$, and the case $l=2$ is again impossible.
@@ -200,7 +200,7 @@ $$
 G&=\sum_{r=0}^D c_r(T)W^r,\quad c_r\in\mathbb C[T,T^{-1}],\quad c_D\ne0,\\
 D&=\max_i d_i\ge f t_0 .
 \end{aligned}
-\tag{578}
+\qquad\text{(578)}
 $$
 
 In (575) with $S=(W-b)T$, terms of the same largest $d_i$ are distinguished by their powers of $T$. The highest exponent in $c_D$ is at most $D+t_0+1$. For $i>0$, the coefficient of $T^{-i}$ in $G$ is divisible by $F(W)^i$, so all exponents are at least $-\lfloor D/2\rfloor$. If $D=0$ then $t_0=0$ and $G$ is a polynomial of degree at most one in $T$. Its constant term must vanish by the coefficient calculation in Lemma 211, making $B=T/G$ constant. Hence $D>0$.
@@ -208,8 +208,8 @@ In (575) with $S=(W-b)T$, terms of the same largest $d_i$ are distinguished by t
 Since $\deg G=-h$, the leading form of $T$ is a nonzero root $\tau$ of $c_D$, say of multiplicity $p$. Put $V=T-\tau$ and $\deg V=-a<0$. As $HV=B-\tau H$ is polynomial and $\deg J(W,V)=\deg B=h$,
 
 $$
-a\le h,\qquad w-a\ge h+2,\qquad a<w/2 .
-\tag{579}
+a\le h,\qquad w-a\ge h+2,\qquad a\lt w/2 .
+\qquad\text{(579)}
 $$
 
 The reduced denominator $l$ of $a/w$ is at least three. Now $T^{\lfloor D/2\rfloor}G$ is a polynomial in $W,V$ containing $W^DV^p$. Its terms of highest weight at $w,-a$ have $V$-exponents at most $p$ and congruent modulo $l$. Thus [(504)](single.md#counting-the-roots-available-for-cancellation) gives
@@ -222,7 +222,7 @@ If $p\le2D+1$ then $\lfloor p/l\rfloor\le D$, so the right side is at least $D(h
 
 $$
 2D+2\le p\le \lfloor D/2\rfloor+D+t_0+1 .
-\tag{580}
+\qquad\text{(580)}
 $$
 
 Together with $D\ge f t_0$ this forces $f=1$. Take $A(S)=S-\alpha$ and $P_0(Z)=Z/\tau$. Then $Y'=Y-1/\tau$, $S'=\alpha+Y'Z$, $\deg Y'=-a$ and $\deg Z=w$. Thus $\deg S'=w-a$, $\deg W'=w-2a>0$ and $\deg U'=2w-5a<k=2w$. The new $U'$ is a nonconstant polynomial by preservation of (568).
@@ -235,7 +235,7 @@ Write $\deg T=-a$, $\beta=\deg B=h-a>0$. By (574),
 
 $$
 n=\deg S=w-a\ge\beta+2,\quad r=\deg Z=fn-a>0,\quad k=2n+3a .
-\tag{581}
+\qquad\text{(581)}
 $$
 
 Use that $Z$ is nonconstant by (571). Expand $G$ uniquely in $U^iW^j$ with $i,j\ge0$ and $T^l W^j$ with $l>0,j\ge0$ using $UT=F(W)$. After putting $W=b+YS$ and $U=YF(W)$, the pairs consisting of the largest $Y$-exponent and the $S$-degree of its coefficient are respectively
@@ -251,7 +251,7 @@ $$
 L&=\deg_Y(YG)\ge1,\\
 s_\ast&=\deg_S[Y^L]\big(YG\big)\ge2(L-1)/3,\qquad L\le2s_\ast+1.
 \end{aligned}
-\tag{582}
+\qquad\text{(582)}
 $$
 
 By (571),
@@ -259,7 +259,7 @@ By (571),
 $$
 \Phi(S,Z)=Z^L/B\in\mathbb C[S,Z],\qquad
 D_\ast=\deg_S\Phi\ge fL+s_\ast .
-\tag{583}
+\qquad\text{(583)}
 $$
 
 Indeed negative powers of $Y$ in $YG$ can be rewritten using $Z$, and $\Phi(S,0)$ is $A(S)^L$ times the coefficient in (582).
@@ -271,7 +271,7 @@ $$
 Lr-\beta&\ge D_\ast n-\lfloor D_\ast/l\rfloor(n-\beta-2),\\
 Ll&>c(D_\ast-\lfloor D_\ast/l\rfloor).
 \end{aligned}
-\tag{584}
+\qquad\text{(584)}
 $$
 
 These are [the integer constraints of (403)–(404)](descent.md#choosing-the-second-shear) with $A_1=c,B_1=l,h=\beta$. In particular $fc-l>0$ by (581). For $f\ge2$ that floor comparison leaves only $f=3,c=1,l=2,L\ge3$. For $f=1$, as in [Lemma 201](rotation.md#the-endpoint-when-the-surface-equation-is-linear), $(c-l)(l-1)<l$ forces $c=l+1$ and $s_\ast c(l-1)<L\le2s_\ast+1$. This requires $s_\ast=0,L=1$, incompatible with (584) since $D_\ast\ge1$.
@@ -301,7 +301,7 @@ $$
 W&=X,\qquad U=u,\qquad T=v,\qquad F=F_2,\qquad S=(W-b)T,\\
 q&=(W-a)U-S+L(W).
 \end{aligned}
-\tag{585}
+\qquad\text{(585)}
 $$
 
 Then $M=\mathbb C(W,U)$ and [(557)](quartic.md#removing-the-extra-poles) gives $W,H,B=HT,S$ polynomial on the input, $J(W,U)=jHU$ and $z,q\in R_0$. We check the rest of (568).
@@ -311,7 +311,7 @@ The polynomial $A_+$ from [(554)](quartic.md#a-determinant-and-its-possible-expo
 $$
 Y=1/T=s A_-(q)\cdot\text{unit},\qquad
 H=s^{t+1}A_-(q)\cdot\text{unit}.
-\tag{586}
+\qquad\text{(586)}
 $$
 
 The factors $s$ do not affect vertical orders. Thus $Y,H$ vanish to the same order along each such component, and the orders stay unchanged on input primes. This proves $\gcd(H,B)=1$.
@@ -333,7 +333,7 @@ $$
 \mathbb C(Y_\ast,Z_\ast)&=M,\qquad R_\infty=\mathbb C[Y_\ast,Z_\ast],\\
 J(Y_\ast,Z_\ast)&=-j B,\qquad J_{Y_\ast,Z_\ast}(z,q)=-1/B .
 \end{aligned}
-\tag{587}
+\qquad\text{(587)}
 $$
 
 ### Returning to the original surface
@@ -352,7 +352,7 @@ In (570) the value of $B$ is unchanged. In (569) we have $B'=B F(W')/F(W)$. Mult
 
 $$
 G=\frac{T}{B_\ast}\prod_{\text{changes (569)}}\frac{F(W')}{F(W)} .
-\tag{588}
+\qquad\text{(588)}
 $$
 
 Each ratio has even degree. This proves the lemma.
@@ -365,7 +365,7 @@ Drop the input map in (568) and all the geometric hypotheses of [(547)](quartic.
 
 $$
 q=(W-a)U-(W-b)T+L(W),\qquad \deg L\le2 ,
-\tag{589}
+\qquad\text{(589)}
 $$
 
 where $a,b,\alpha$ are arbitrary. We have $W=b+YS$, $U=YF(W)$ and $S=\alpha+YZ$. Thus $q$ belongs to both rings and $J_{Y,Z}(W,U)=-YU$.
@@ -379,7 +379,7 @@ W_1&=b_1+Y_1(\alpha+Y_1Z),\quad U_1=Y_1F(W_1),\\
 W'&=W_1-p(U_1),\quad U'=U_1,\quad\alpha'=\alpha-p'(0)F(b_1),\\
 Y'&=U'/F(W'),\qquad Z'=\big((W'-b_1)/Y'-\alpha'\big)/Y' .
 \end{aligned}
-\tag{590}
+\qquad\text{(590)}
 $$
 
 **Theorem 217.** In the $Y',Z'$ plane $Q=q$ is polynomial and admits no polynomial $P$ with $J_{Y',Z'}(P,Q)=1$. The claim here is for this ordered pair of changes.
@@ -400,21 +400,21 @@ With both changes this point can leave the chart. Let $F(W)=W^2+1$, $a=b=0$, $L=
 
 $$
 c W^r T^{2r+1},\qquad c\ne0,\quad r>0\text{ even}.
-\tag{591}
+\qquad\text{(591)}
 $$
 
 Let $v=W/U$, $\lambda=[W^2]F$ and $\mu=[W^2]L$. At the top degree we have $T\sim\lambda Uv^2$ and $q\sim U^2D(v)$ for $D(v)=v(1+\mu v-\lambda v^2)$. If (591) holds, $m=\delta z>0$. Write the leading form of $z$ as $U^m R(v)$ with $R$ polynomial by the expansion in Lemma 216. Since $U J_{W,U}=J_{v,U}$, the part of $G$ of degree $m+1$ is
 
 $$
 U^{m+1}\big(2D R'-mD'R\big).
-\tag{592}
+\qquad\text{(592)}
 $$
 
 If it vanishes, $R^2/D^m$ has zero derivative. The simple root of $D$ at zero implies $m$ is even and $R$ is proportional to $D^{m/2}$. Subtract that multiple of $q^{m/2}$ from $z$, decreasing $m$ while preserving $G$. Since $G\ne0$, eventually (592) survives. Comparing to (591) gives $m=3r$ and
 
 $$
 2D R'-3r D' R=c_1 v^{5r+2},\qquad c_1\ne0.
-\tag{593}
+\qquad\text{(593)}
 $$
 
 Subtract a multiple of $D^{3r/2}$ from $R$ to cancel its coefficient of $v^{3r/2}$. Its new order $j_0$ at zero satisfies $2j_0\ne3r$. Thus the left side has order precisely $j_0$, forcing $j_0=5r+2$. But for $\deg R>5r$ the coefficient factor $2\deg R-9r$ is nonzero, giving degree $\deg R+2>5r+2$ on the left. This contradiction proves Lemma 218.
@@ -425,7 +425,7 @@ Assume $n=\deg P_0\ge1$ and $l=\deg p\ge1$. For a mate $z=P\in\mathbb C[Y',Z']$,
 
 $$
 G'=U'J_{W',U'}(z,q)=-T'J_{Y',Z'}(z,q)=-T' .
-\tag{594}
+\qquad\text{(594)}
 $$
 
 It remains to get $z$ back into the **original** first ring. The second ring makes it Laurent in $T'$ over $\mathbb C[W']$. On $U'\ne0$ the only possible polar lines are $W'=\rho$ with $F(\rho)=0$.
@@ -438,7 +438,7 @@ Finally (570) preserves $G/T$ and (569) preserves $G$, so
 
 $$
 G=-T\frac{F(W')}{F(W_1)} .
-\tag{595}
+\qquad\text{(595)}
 $$
 
 In the original degree $\delta$, $Z$ has degree three with leading term that of $WT^2$. Since $\delta Y=-1$, the leading forms of $Y_1,W_1,U_1$ are proportional to those of $Z^{n-1},Z^{2n-1},Z^{5n-3}$. We have $l(5n-3)>2n-1$, so $p(U_1)$ dominates in $W'$. Thus (595) leads with a multiple of the leading term of $TZ^r$ where $r=2(l(5n-3)-(2n-1))$ is positive and even. This is (591), forbidden by Lemma 218. Theorem 217 follows.

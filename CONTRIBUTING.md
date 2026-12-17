@@ -148,10 +148,13 @@ The six columns report internal grade, number of columns before root relations, 
 Use the common subset of [GitHub's mathematical notation](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions) and the [VS Code Markdown math extension](https://github.com/microsoft/vscode/tree/main/extensions/markdown-math). GitHub uses MathJax. VS Code uses KaTeX when `markdown.math.enabled` is enabled.
 
 * Use `$x^2$` in prose. Leave space or punctuation between the delimiters and surrounding words. Keep punctuation outside the delimiters where possible.
-* Put `$$` on separate lines, with blank lines outside the display. Use `aligned` for a long calculation. An equation number belongs outside the inner environment.
+* Put `$$` on separate lines, with blank lines outside the display. Use `aligned` for a long calculation.
+* Write a display number at the end as `\qquad\text{(266)}` or `\qquad\text{(1092–1093)}`. For a wide display, put the number on its own final row in `gathered`, as in [case Q0025](cases/Q0025.md). The reference checker reads both forms. GitHub can [collapse a row with `\tag`](https://github.com/orgs/community/discussions/212507) into a narrow column.
+* For a named operator use `\mathop{\mathrm{ord}}\nolimits_v`. Add a space before a following letter, as in `\mathop{\mathrm{rank}}\nolimits A`. GitHub [rejects `\operatorname`](https://github.com/github/markup/issues/1688).
+* In a display write `0\le i\lt p` or `0\le i < p`. When `<` touches a following letter, part of an inequality can disappear without an error message. Compare the upper bound in [case Q0071](cases/Q0071.md).
 * Avoid custom macros. In a table use `\mid` or `\lvert` and `\rvert` for mathematical bars. Long formulas read best outside tables.
 
-A correct TeX expression can be changed before the math renderer sees it. In GitHub's rendered HTML we found missing set braces, escaped commas turned into punctuation, matrix rows run together and coefficients parsed as links. Use `\lbrace` and `\rbrace`, `\thinspace`, `\negthinspace`, `\Vert`, `\ast` and cardinalities such as `\lvert S\rvert`. Start a new source line after each `\\` in a display. Separate the brackets and parentheses in `$[t^n] (P+Q)$`. If Markdown treats subscripts as emphasis, put spaces around the subscript operator, as in `$\operatorname{ord} _ u f$`. These spaces do not affect the typeset formula. In links, keep mathematical notation outside the label or use a plain symbol such as ℂ² in a title. Prefer `a map of degree $d$` to joining a word to the opening delimiter with a hyphen.
+A correct TeX expression can be changed before the math renderer sees it. In GitHub's rendered HTML we found missing set braces, escaped commas turned into punctuation, matrix rows run together and coefficients parsed as links. Use `\lbrace` and `\rbrace`, `\thinspace`, `\negthinspace`, `\Vert`, `\ast` and cardinalities such as `\lvert S\rvert`. Start a new source line after each `\\` in a display. Separate the brackets and parentheses in `$[t^n] (P+Q)$`. If Markdown treats subscripts as emphasis, put spaces around the subscript operator, as in `$b=Q| _ C$`. These spaces do not affect the typeset formula. In links, keep mathematical notation outside the label or use a plain symbol such as ℂ² in a title. Prefer `a map of degree $d$` to joining a word to the opening delimiter with a hyphen.
 
 The optional check below uses a temporary directory for Node packages. It tests whether a plain Markdown pass preserves inline expressions. It compares the intended formulas with the tokens of the VS Code plugin and a GitHub Flavored Markdown parser extended with `remark-math`. It renders with both KaTeX and MathJax, reports discrepancies and flags wide expressions for inspection. This approximates GitHub's rendering. Review long equations, tables and links visually after editing. Run only on trusted local Markdown.
 
@@ -179,7 +182,15 @@ done
 python3 -I tools/check_rendered.py "$snapshot" "${files[@]}"
 ```
 
-For a complete saved mirror, omit the file arguments. A change to GitHub’s HTML format can require updating the checker. This tests what reaches the renderer. Use the local math tests and a visual check for the typesetting itself.
+For a complete saved mirror, omit the file arguments. The Contents API returns the input to the browser renderer. A formula can pass this check and still render incorrectly.
+
+To check the result, wait for the formulas to appear in a GitHub preview of the same revision. In the browser's Elements panel, copy the Markdown `article` element as outer HTML. Save it in a separate directory using the same relative name, for example `browser/cases/Q0031.html`. Run the following command from the survey root.
+
+```sh
+python3 -I tools/check_rendered.py --browser browser cases/Q0031.md
+```
+
+This mode compares the TeX in the rendered MathML with the original expressions in order. It flags missing inputs, error elements and `mlabeledtr` rows. The [first display in Q0031](cases/Q0031.md) should show both pole lists and the number (266) on one line at desktop width. Inspect the actual layout as well. Browser fonts and the width of the reading pane affect the result. Changes to GitHub’s HTML can require updating either check.
 
 ## Reuse
 

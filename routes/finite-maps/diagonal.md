@@ -69,12 +69,12 @@ For $\lambda\ne0$, one of the two shifted operators is invertible on $T$ by a fi
 $$
 H^1 K_\lambda(N)=0,\qquad
 \dim N/((t-a)N+(s-b)N)=b_1(h^{-1}(c))
-\tag{1}
+\qquad\text{(1)}
 $$
 
 for $\lambda\ne0$ and general $c$. The second equality uses the same theorem in degree two.
 
-This finishes the flatness proof. For height-one primes of $R$, the preceding differential equation gives vanishing of $\operatorname{Tor}_1^R(R/\mathfrak p,N)$ because the prime is principal. For maximal ideals the same group is the middle cohomology just computed, by the Koszul resolution. The zero prime is immediate. A prime filtration gives the vanishing for every finitely generated first argument. Passing to filtered colimits gives flatness.
+This finishes the flatness proof. For height-one primes of $R$, the preceding differential equation gives vanishing of $\mathop{\mathrm{Tor}}\nolimits_1^R(R/\mathfrak p,N)$ because the prime is principal. For maximal ideals the same group is the middle cohomology just computed, by the Koszul resolution. The zero prime is immediate. A prime filtration gives the vanishing for every finitely generated first argument. Passing to filtered colimits gives flatness.
 
 The dimensions in (1) are tightly constrained. For $m=\deg P<n=\deg Q$, let $k,l$ be the first Betti numbers of their respective general fibers and let $D$ be the field degree. [Chau, Theorem C](../curves/fibers.md#chau99), gives
 
@@ -102,10 +102,10 @@ $$
 H^0&=\mathbb C[p,q],\qquad H^1=0,\\
 H^2&=M/(D_1M+D_2M)\simeq N\otimes_R N^- .
 \end{aligned}
-\tag{2}
+\qquad\text{(2)}
 $$
 
-To prove this use the two differences of the variables of $R\otimes_{\mathbb C}R$ in the Koszul resolution of the diagonal ring $R$. The resolution splits over the second factor. Tensoring there with $V$ gives a free resolution of $V$ over the first factor. Tensoring with $U$ and reversing degrees therefore computes $\operatorname{Tor}_{2-j}^R(U,V)$ in cochain degree $j$. With $U=S$ and $V=S^-$ the two operators are exactly $D_i$.
+To prove this use the two differences of the variables of $R\otimes_{\mathbb C}R$ in the Koszul resolution of the diagonal ring $R$. The resolution splits over the second factor. Tensoring there with $V$ gives a free resolution of $V$ over the first factor. Tensoring with $U$ and reversing degrees therefore computes $\mathop{\mathrm{Tor}}\nolimits_{2-j}^R(U,V)$ in cochain degree $j$. With $U=S$ and $V=S^-$ the two operators are exactly $D_i$.
 
 Let $\mathfrak m=(t,s)$. Each element of $T$ is killed by a power of $\mathfrak m$, whereas $\mathfrak m^r N=N$ for all $r$. Thus $T\otimes_R N^-=0$, and the higher Tor groups for this pair vanish by flatness. The same is true with the roles reversed. Also $T\otimes_R T^-=0$ since $\mathfrak m T=T$. Apply the long exact sequences for $T\subseteq S$ to both factors. The ordinary tensor product reduces to $N\otimes_R N^-$. In positive Tor degrees it suffices to use $T,T^-$. For the latter the complex differentiates in the two coordinates $T_1,T_2$ at fixed $p,q$, giving just $\mathbb C[p,q]$ in degree zero. This proves (2). In particular $H^2$ is flat over $R$, with $t,s$ acting by $\partial_1^z,\partial_2^z$.
 
@@ -118,14 +118,14 @@ Write $\ell=(-q,p)$. Functions constant on each connected component of $Z$ give 
 $$
 H_{\mathrm{dR}}^0(Z)/\mathbb C
 \simeq \lbrace\gamma\in H^2:p\gamma=q\gamma=0\rbrace.
-\tag{3}
+\qquad\text{(3)}
 $$
 
 Represent such a function by $a\in M$. The two $D_i$ span the tangent space to $Z$ at every point. Hence $D_i a$ vanishes there. Choose polynomial columns $u_i$ and then a scalar $c$ by
 
 $$
 D_i a=\ell u_i,\qquad D_1u_2-D_2u_1=cW.
-\tag{4}
+\qquad\text{(4)}
 $$
 
 The second equality follows from commutation and $\ker\ell=MW$. The image of $a$ is $[c]$. Changing $u_i$ by a multiple of $W$ changes $c$ by a boundary. Changing $a$ by $\ell v$ adds $D_i v$ to $u_i$, with no change to $c$. Common constants map to zero.
@@ -138,7 +138,7 @@ Let $v=z-w$ be a column, $\ell_v=(-v_2,v_1)$ and $U=v\ell_v$. Write $Y_i$ for th
 
 $$
 B_i=\int_0^1 DY_i(w+\lambda v)\thinspace d\lambda,\quad
-\operatorname{tr} B_i=0,\qquad D_i v=B_i v .
+\mathop{\mathrm{tr}}\nolimits B_i=0,\qquad D_i v=B_i v .
 $$
 
 The integral is termwise. This use of a segment is related to [discrete differentiation](#gonzalez) and [averaging a Jacobian](collisions.md#averaging-the-derivative). Here we also impose a compatibility condition.
@@ -147,7 +147,7 @@ The integral is termwise. This use of a segment is related to [discrete differen
 
 $$
 D_1B_2-D_2B_1-[B_1,B_2]=cU.
-\tag{5}
+\qquad\text{(5)}
 $$
 
 The class $[c]$ corresponds under (3) to the indicator of $\Delta$. In particular $F$ is injective if and only if one can choose the pair so that the left side vanishes.
@@ -160,7 +160,7 @@ $$
 \nabla_i A:=D_i A+A B_i=u_i\ell_v .
 $$
 
-Write $a=\det A$. Since $\ell_v\operatorname{adj}(A)=\ell$ and the $B_i$ have trace zero, $D_i a=\ell u_i$. Apply the commutator of the two right connections to $A$. The two expressions are
+Write $a=\det A$. Since $\ell_v\mathop{\mathrm{adj}}\nolimits(A)=\ell$ and the $B_i$ have trace zero, $D_i a=\ell u_i$. Apply the commutator of the two right connections to $A$. The two expressions are
 
 $$
 (D_1u_2-D_2u_1)\ell_v=A(cU)=cW\ell_v .
@@ -187,7 +187,7 @@ B_h&=\det\big((\partial_{z_i}+\partial_{w_i})\psi_j\big)_{i,j=1,2},\\
 V(h)&=\frac{K[x,y]}
 {(\partial_x-h_x)K[x,y]+(\partial_y-h_y)K[x,y]} .
 \end{aligned}
-\tag{6}
+\qquad\text{(6)}
 $$
 
 The derivatives in the determinant are now **ordinary input derivatives**. Its entries are $\Delta_j(\partial_{x_i}h)$ for $(x_1,x_2)=(x,y)$. This is the determinant in [Polishchuk and Vaintrob's diagonal Chern character](#pv), up to sign and conventions for variable order. There the setting is a formal isolated singularity and the formula uses the Jacobian algebra. Here the ideal $(h_x,h_y)$ is already the unit ideal by $J(P,Q)=1$. The denominator of $V(h)$ is instead a **sum of images of differential operators**.
@@ -197,7 +197,7 @@ The derivatives in the determinant are now **ordinary input derivatives**. Its e
 $$
 F \text{ is injective }
 \iff [B_h]=0\text{ in }V(h)\otimes_K V(-h).
-\tag{7}
+\qquad\text{(7)}
 $$
 
 There is no assertion that a single numerical specialization of $t,s$ preserves the test.

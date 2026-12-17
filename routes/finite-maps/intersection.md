@@ -25,7 +25,7 @@ The equality of pullbacks up to a scalar might suggest that some rational functi
 
 $$
 L(p,q)\cap L(x,H)=L.
-\tag{1200}
+\qquad\text{(1200)}
 $$
 
 Thus every nonconstant rational function of the corrected outputs in [Theorems 433](../polynomials/deformation.md#a-correction-of-degree-five) and [435](../arithmetic/bidisc.md#an-algebraic-pair-in-every-residue-characteristic) has degree five over the input field.
@@ -62,7 +62,7 @@ $$
 0&=f(x)\frac{a A_U(a,b)}{A(a,b)}+g(x)\frac{b A_V(a,b)}{A(a,b)},\\
 f&=a_1/a-2c_1/(5c),\qquad g=b_1/b-3c_1/(5c).
 \end{aligned}
-\tag{1201}
+\qquad\text{(1201)}
 $$
 
 Replacing $x$ by $ix$ with $i^2=-1$ takes $(a,b)$ to $(-a,ib)$, the action of $\lambda=-i$. The two weight-zero fractions are unchanged. Direct substitution gives
@@ -70,7 +70,7 @@ Replacing $x$ by $ix$ with $i^2=-1$ takes $(a,b)$ to $(-a,ib)$, the action of $\
 $$
 f(x)g(ix)-g(x)f(ix)
 =\frac{-3t^5}{8x^6(t^2+2x^4)(t^2+3x^4)}\ne0.
-\tag{1202}
+\qquad\text{(1202)}
 $$
 
 The [symbolic check](../../tools/check_cusp.py) derives this equality from [(1193)](../polynomials/deformation.md#making-the-third-coefficient-different-on-two-components) and [(1195)](../polynomials/deformation.md#making-the-third-coefficient-different-on-two-components). The two equations force $A_U(a,b)=A_V(a,b)=0$. Weighted homogeneity gives $A_U=A_V=0$ identically. Thus $A$ is a nonzero constant and $M=0$. If $F-A$ were nonzero, it would have negative leading weight and the same argument would force weight zero again. This proves (1200). For the last assertion identify $z=Y$ and $H=y$ and use the prime degree five of the extension.

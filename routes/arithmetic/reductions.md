@@ -29,7 +29,7 @@ $$
 
 $$
 \ker(D:A\longrightarrow A)=B=\bigoplus_{i=0}^{p-1}S P^i,
-\tag{967}
+\qquad\text{(967)}
 $$
 
 and
@@ -37,13 +37,13 @@ and
 $$
 H\in D(k(x,y))\quad\Longleftrightarrow\quad H\in D(A)
 \quad\Longleftrightarrow\quad
-\nabla(P^i H)=0\quad(0\le i<p).
-\tag{968}
+\nabla(P^i H)=0\quad(0\le i\lt p).
+\qquad\text{(968)}
 $$
 
 For $H=1$ these conditions are equivalent to $D^p=0$, where the power denotes composition. The last test in (968) checks all coefficients with both exponents congruent to $-1$ modulo $p$.
 
-**Proof.** On the open subset of $\operatorname{Spec} S$ where $P_y^p$ is invertible put $u=x$. Use $u=y$ where $P_x^p$ is invertible. The two opens cover the base. On each, the $P^iu^j$ for $0\le i,j<p$ form a basis over the localized $S$. Indeed, on a geometric fiber, translation gives the algebra $k'[X,Y]/(X^p,Y^p)$. Subtract the constant terms of $P,u$. Their linear parts are independent, so they act by an automorphism on the associated graded algebra and their monomials give a basis. This proves the basis assertion by the determinant test. Now $D=(Du)\partial_u$ in these coordinates, with $Du$ a unit. This proves (967) and shows that $D(A)$ is locally a direct summand of rank $p^2-p$.
+**Proof.** On the open subset of $\mathop{\mathrm{Spec}}\nolimits S$ where $P_y^p$ is invertible put $u=x$. Use $u=y$ where $P_x^p$ is invertible. The two opens cover the base. On each, the $P^iu^j$ for $0\le i,j<p$ form a basis over the localized $S$. Indeed, on a geometric fiber, translation gives the algebra $k'[X,Y]/(X^p,Y^p)$. Subtract the constant terms of $P,u$. Their linear parts are independent, so they act by an automorphism on the associated graded algebra and their monomials give a basis. This proves the basis assertion by the determinant test. Now $D=(Du)\partial_u$ in these coordinates, with $Du$ a unit. This proves (967) and shows that $D(A)$ is locally a direct summand of rank $p^2-p$.
 
 The pairing $\nabla(fg)$ over $S$ is perfect. It takes the coefficient of $x^{p-1}y^{p-1}$ in the standard $S$-basis of the product, pairing complementary monomials. As
 
@@ -53,7 +53,7 @@ $$
 
 we have $D(A)\subseteq B^\perp$. Equality follows from equality of ranks and torsion freeness of $A/D(A)$ over $S$. Localization at the fraction field of $S$ gives the same necessary orthogonality for rational solutions, proving (968).
 
-If $DQ=1$, the derivation $D^p$ kills both $P$ and $Q$ and hence vanishes by the Jacobian identity. Conversely, if $D^p=0$ then $D$ acts on $k(x,y)$ over $\operatorname{Frac} B$ in dimension $p$ with one-dimensional kernel. There is a single nilpotent block. Thus $1\in\ker D\subseteq\operatorname{im}D$, and (968) gives a polynomial solution.
+If $DQ=1$, the derivation $D^p$ kills both $P$ and $Q$ and hence vanishes by the Jacobian identity. Conversely, if $D^p=0$ then $D$ acts on $k(x,y)$ over $\mathop{\mathrm{Frac}}\nolimits B$ in dimension $p$ with one-dimensional kernel. There is a single nilpotent block. Thus $1\in\ker D\subseteq\mathop{\mathrm{im}}\nolimits D$, and (968) gives a polynomial solution.
 
 **How the published identity yields the same test for $H=1$.** Set $f=P$ in [Corollary 1.4](#svcartier) and put
 
@@ -72,7 +72,7 @@ At a good finite place $v$ of $K$ with residue field $k_v$ of characteristic $p$
 $$
 \delta_v=\min\lbrace\deg Q:Q\in k_v[x,y],\ D_v Q=H_v\rbrace,
 \qquad \min\varnothing=+\infty .
-\tag{969}
+\qquad\text{(969)}
 $$
 
 Solvability at any fixed total degree bound is a rank test, invariant under residue field extension.
@@ -101,7 +101,7 @@ on the respective opens. After a finite extension each geometric component is de
 
 $$
 N=t+2(m-1)^2+m.
-\tag{971}
+\qquad\text{(971)}
 $$
 
 The same bound works over an algebraically closed field of characteristic $p>m$ if we start with a polynomial representative of degree $n$ with $mn<p$. Allow $a$ to be transcendental after extending the field of constants.
@@ -127,7 +127,7 @@ In the numerator after division by $Y-y_i$, the coefficient of $Y^j$ has $w\le m
 $$
 DT-H=(P-z)U,\qquad
 \deg_{x,y}T\le N,\quad \deg_{x,y}U\le N+m+t
-\tag{972}
+\qquad\text{(972)}
 $$
 
 has a solution at every $z=a\in K$. Use the remainder for $T$ and divide the left side by $P-a$. Consistency after extension suffices. The ranks of both matrices are generic off finite sets, so there is a solution over $K(z)$. Substituting $z=P$ does not kill a denominator. Since $DP=0$, this gives the required rational primitive.
@@ -138,12 +138,12 @@ At an irreducible polar divisor $f=0$ of $R$ over $\bar K$, regularity of $DR$ f
 
 **[Q0071](../../cases/Q0071.md), Theorem 333.** Suppose there is a rational solution over $K$. If there is a polynomial solution, then $\delta_v$ equals the characteristic-zero minimum outside finitely many places. This follows by reducing a least-degree solution and retaining a minor witnessing inconsistency at the preceding degree.
 
-Otherwise there is a finite Galois extension $L/\mathbb Q$ containing $K$, an integer $d>0$ and pairs of integers $(s_\sigma,r_\sigma)$, $s_\sigma\ge2$ and $0\le r_\sigma<d$, for $\sigma\in\operatorname{Gal}(L/\mathbb Q)$. For every sufficiently large rational prime $p$ and every $w\mid p$ of $L$,
+Otherwise there is a finite Galois extension $L/\mathbb Q$ containing $K$, an integer $d>0$ and pairs of integers $(s_\sigma,r_\sigma)$, $s_\sigma\ge2$ and $0\le r_\sigma<d$, for $\sigma\in\mathop{\mathrm{Gal}}\nolimits(L/\mathbb Q)$. For every sufficiently large rational prime $p$ and every $w\mid p$ of $L$,
 
 $$
 \boxed{\delta_{w|K}=p\thinspace s_\sigma-m(d-r_\sigma)},
-\qquad \sigma=\operatorname{Frob}_w .
-\tag{973}
+\qquad \sigma=\mathop{\mathrm{Frob}}\nolimits_w .
+\qquad\text{(973)}
 $$
 
 Use arithmetic Frobenius, inducing $b\mapsto b^p$ on the residue field. All the integers can be specified in characteristic zero.
@@ -160,15 +160,15 @@ The polar divisor argument above shows that the ideal is nonzero. Its generator 
 
 $$
 DF=B_0(P)H.
-\tag{974}
+\qquad\text{(974)}
 $$
 
 For each $a$ let $f_{a,\ell}$ be the irreducible factors of $P-a$ over $\bar K$. They have multiplicity one and disjoint zero sets. Define constants $c_{a,\ell,j}$ by
 
 $$
-F\equiv\sum_{0\le j<d_a}c_{a,\ell,j}(P-a)^j
+F\equiv\sum_{0\le j\lt d_a}c_{a,\ell,j}(P-a)^j
 \pmod{f_{a,\ell}^{d_a}}.
-\tag{975}
+\qquad\text{(975)}
 $$
 
 At the generic point of this component $P-a$ is a parameter, and $D$ induces a nonzero derivation of its function field. Thus $F$ restricts to a constant. Subtract and divide by $P-a$ locally and repeat. Divisibility by a power of a prime element can be tested at that prime, proving (975) in the polynomial ring. For each $a$ the constants $c_{a,\ell,0}$ cannot all agree. Otherwise subtract their common value and divide by $P-a$ globally to reduce $d$.
@@ -178,7 +178,7 @@ Take $L$ large enough to contain all these data. For each $\sigma$ seek polynomi
 $$
 \sum_{i=j}^{d-1}\binom{i}{j}\sigma^{-1}(a)^{i-j}G_i
 \equiv \sigma^{-1}(c_{a,\ell,j})\pmod{f_{a,\ell}}.
-\tag{976}
+\qquad\text{(976)}
 $$
 
 Keep the equations $f_{a,\ell}$ **unchanged**. Minimize the lexicographic maximum of $(\deg G_i,i)$ over nonzero terms. Call the minimum $(s_\sigma,r_\sigma)$.
@@ -195,14 +195,14 @@ $$
 DQ=H\quad\Longleftrightarrow\quad
 Z:=F-B_0(P)Q\in\ker D,\qquad
 Z=\sum_{i=0}^{p-1}P^iG_i^p
-\tag{977}
+\qquad\text{(977)}
 $$
 
 where the last expression is the unique expansion of a kernel element. Its nonzero terms have distinct degrees modulo $p$. In particular
 
 $$
 \deg Z=\max_{G_i\ne0}(mi+p\deg G_i).
-\tag{978}
+\qquad\text{(978)}
 $$
 
 Minimize $\deg Z$ subject to $Z\equiv F\bmod B_0(P)$. Replace powers $P^i$ for $i\ge d$ by their remainders modulo $B_0(P)$. The expansion still has the stated form by perfection, and its degree cannot increase by (978). Thus we may use $i<d$.
@@ -243,7 +243,7 @@ Interpolate $I_\sigma$ of degree at most $b$ sending $0$ to itself and $\alpha_j
 
 $$
 \delta_v=2p\deg I_\sigma-(2b+1).
-\tag{980}
+\qquad\text{(980)}
 $$
 
 For $f=z^2-2z-1$, fixing both roots gives degree one, while swapping them requires degree two since they are not negatives of each other. For large $p$ the minimum is $2p-5$ if $2$ is a square modulo $p$ and $4p-5$ otherwise.
@@ -278,7 +278,7 @@ The cited proof gives the submersion, the generic genus $h$ and the minimal deno
 
 $$
 \delta_v=(m-1)p-2m.
-\tag{981}
+\qquad\text{(981)}
 $$
 
 Indeed, (976) prescribes $G_j$ separately on the three components of $P=0$, with rational constants. The component $C=0$ is irreducible since $-(1+U^{2h})/U^{d-2}$ has simple nonzero zeros and $C=0$ avoids $U=0$ on the affine plane. On $C=0$ these are all zero, so $G_j=C L_j$. On $y=0$ and $V=0$, $C$ has nonzero constant values. If the prescribed values of $L_j$ differ, its minimum degree is three. An affine function of $V$ works, and subtracting the constant on $V=0$ gives a nonzero multiple of $V$.
@@ -300,7 +300,7 @@ Indeed $V=1+O(U^2)$ in the first case and $V=O(U)$ in the second. Use $P=U C_\ep
 $$
 \begin{aligned}
 [P^j]C^d
-&=\operatorname{res}_{U=0}
+&=\mathop{\mathrm{res}}\nolimits_{U=0}
 \frac{C_\epsilon^{d-j}+U C_\epsilon^{d-j-1}C_\epsilon'}{U^{j+1}}\thinspace dU\\
 &=\frac{d}{d-j}[U^j]C_\epsilon^{d-j}.
 \end{aligned}

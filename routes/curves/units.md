@@ -6,11 +6,11 @@ Fix a nonconstant $P\in\mathbb C[x,y]$ with all fibers $P-c$ irreducible. Put
 
 $$
 \begin{aligned}
-K&=\mathbb C(t),\quad \Gamma=\operatorname{Gal}(\bar K/K),\\
+K&=\mathbb C(t),\quad \Gamma=\mathop{\mathrm{Gal}}\nolimits(\bar K/K),\\
 U&=\lbrace P=t\rbrace\subset\mathbb A^2_K,\qquad
 M=\mathcal O(U_{\bar K})^\times/\bar K^\times .
 \end{aligned}
-\tag{1023}
+\qquad\text{(1023)}
 $$
 
 Consider a regular function $q$ on an extension of $U$ with $dq$ nowhere zero. This defines an étale morphism to the affine line. We do not require it to be finite or surjective. When does its existence give a polynomial mate for the fixed $P$? All units remain constant after an abelian extension, or an extension whose normal closure has prime-power degree. For a noncritical $P$, constant units on the geometric generic fiber give a descent criterion for a polynomial mate. Other extensions can introduce nonconstant units.
@@ -19,9 +19,9 @@ Consider a regular function $q$ on an extension of $U$ with $dq$ nowhere zero. T
 
 * **Over $K$.** The curve $U$ is smooth and geometrically integral. Each component of the critical locus of $P$ lies in a single level, in characteristic zero. Factorization at bounded degree is a constructible condition, so a geometric generic factorization would give reducible complex fibers. Unique factorization on the plane and the irreducibility assumption give
   $\mathcal O(U)=\mathbb C[x,y]_{\mathbb C[P]\setminus\lbrace0\rbrace}$,
-  $\mathcal O(U)^\times=K^\times$ and $\operatorname{Pic}(U)=0$. Compare [Daigle, (18)](fibers.md#daigle) for the rank over the original base in his setting.
+  $\mathcal O(U)^\times=K^\times$ and $\mathop{\mathrm{Pic}}\nolimits(U)=0$. Compare [Daigle, (18)](fibers.md#daigle) for the rank over the original base in his setting.
 * **Over $\bar K$.** A rational function on the smooth projective completion is a unit on $U_{\bar K}$ exactly when its divisor is supported on the boundary. Two such functions with the same divisor differ by a scalar, since a regular function on a complete integral curve is constant. This identifies $M$ with the principal divisors supported on that finite boundary. Compare [Chen, Vemulapalli and Zhang, §3](generic.md#cvzunits) for curves embedded as closed subvarieties of a torus. Even $P=x$ gives a curve outside that setting. Thus $M$ is free of finite rank with action through a finite group. Taking norms shows $M^\Gamma=0$ since a fixed class has a positive multiple represented by a unit over $K$. This does not force $M=0$. Compare [Harpaz, Wei and Wittenberg, proof of Corollary 4.7](#hwwunits), where vanishing of geometric first étale cohomology with finite cyclic coefficients gives divisibility of units by Kummer theory, forcing a finitely generated free quotient to vanish. We have no such vanishing assumption.
-* **Over finite extensions.** Which subgroups of $\Gamma$ can fix a nonzero vector of $M$? For an extension $L/K$, a nonzero fixed vector for $\operatorname{Gal}(\bar K/L)$ gives a nonconstant unit over $L$ by taking a norm. We give two obstructions and then a family with nonconstant geometric units.
+* **Over finite extensions.** Which subgroups of $\Gamma$ can fix a nonzero vector of $M$? For an extension $L/K$, a nonzero fixed vector for $\mathop{\mathrm{Gal}}\nolimits(\bar K/L)$ gives a nonconstant unit over $L$ by taking a norm. We give two obstructions and then a family with nonconstant geometric units.
 
 ## Two cases in which units stay constant
 
@@ -40,7 +40,7 @@ Resolve the pencil of $P$ by point blowups at infinity. The boundary is a tree o
 
 $$
 L_\chi=\mathbb C(s),\qquad s^r=t-c .
-\tag{1025}
+\qquad\text{(1025)}
 $$
 
 Indeed the invariants of a rotation of order $r$ in a coordinate $u$ form $\mathbb C(u^r)$ and the generator $t$ must be affine linear in $u^r$.
@@ -49,7 +49,7 @@ Taking invariants under $\ker\chi$ commutes with extension of the coefficient la
 
 $$
 \mathbb C[x,y,s]/(s^r-P+c)
-\tag{1026}
+\qquad\text{(1026)}
 $$
 
 by nonzero polynomials in $s$. The [constant-unit theorem and localization argument](roots.md#passing-to-the-generic-fiber) rule this out. Hence the complexified lattice has no one-dimensional constituent. A nonconstant unit over a finite abelian extension would give just such a constituent by taking the span of its translates.
@@ -61,14 +61,14 @@ The continuous cohomology groups satisfy
 $$
 H^1(\Gamma,\mathcal O(U_{\bar K})^\times)=0,\qquad
 H^2(\Gamma,\bar K^\times)=0,\qquad H^1(\Gamma,M)=0 .
-\tag{1027}
+\qquad\text{(1027)}
 $$
 
-For the first equality a unit cocycle gives descent data on the trivial line bundle, and the descended line bundle is trivial by $\operatorname{Pic}(U)=0$. For the second apply [the consequence of Tsen's theorem](#tsenunits) to $K=\mathbb C(t)$. The last equality follows from the unit exact sequence. As $M^\Gamma=0$, multiplication by any prime $\ell$ now gives
+For the first equality a unit cocycle gives descent data on the trivial line bundle, and the descended line bundle is trivial by $\mathop{\mathrm{Pic}}\nolimits(U)=0$. For the second apply [the consequence of Tsen's theorem](#tsenunits) to $K=\mathbb C(t)$. The last equality follows from the unit exact sequence. As $M^\Gamma=0$, multiplication by any prime $\ell$ now gives
 
 $$
 (M/\ell M)^\Gamma=0 .
-\tag{1028}
+\qquad\text{(1028)}
 $$
 
 If a nonzero sublattice carries an action through an $\ell$-group, replace it by the intersection of its rational span with $M$. The action still factors through that group, and reduction of the saturated lattice injects into $M/\ell M$. The number of fixed points in this nonzero representation over $\mathbb F_\ell$ is a multiple of $\ell$ by counting orbits. It includes zero, hence includes a nonzero vector. This contradicts (1028). The translates of a class defined over $L$ give such a lattice if the normal closure has degree a power of $\ell$.
@@ -94,14 +94,14 @@ Use $D=J(P,-)$ and $\omega(D)=1$. An étale function $q$ gives the unit $dq/\ome
 $$
 h+c\ \text{is never a }d\text{th power for }c\in\mathbb C
 \text{ and }d\text{ prime dividing }m .
-\tag{1029}
+\qquad\text{(1029)}
 $$
 
 Solve $h(A)=x^{-m}$ for a Laurent series with leading term $x^{-k}$. After multiplication of the equation by $x^m$ the unknown $x^kA$ has simple initial root $1$. Write $A_0$ for the truncation through degree $m-k-1$, and $\lambda$ for the next coefficient. Set
 
 $$
 X=1/x,\qquad w=A_0(x)+x^{m-k}y,\qquad P=X^m-h(w).
-\tag{1030}
+\qquad\text{(1030)}
 $$
 
 This gives a polynomial on the plane without critical points, with every fiber irreducible, and with **no rational mate**. Yet for $B=\lbrace b\in\bar K:h(b)=-t\rbrace$ there is a $\Gamma$-equivariant description
@@ -112,7 +112,7 @@ u_b&=(w-b)/X^k,\qquad \prod_{b\in B}u_b=1,\\
 \mathbb Z^B/\mathbb Z\mathbf1&\simeq M,\qquad
 (a_b)\longmapsto\Big[\prod_b u_b^{a_b}\Big].
 \end{aligned}
-\tag{1031}
+\qquad\text{(1031)}
 $$
 
 The geometric rank is $n-1$. Over a finite extension $L$ a nonconstant unit exists exactly when $h(w)+t$ factors nontrivially over $L$.
@@ -124,7 +124,7 @@ The geometric rank is $n-1$. Over a finite extension $L$ a nonconstant unit exis
 $$
 C_{\bar K}\setminus U_{\bar K}=\lbrace p_b:b\in B\rbrace
 \amalg\lbrace r_\zeta:\zeta\ne1\rbrace.
-\tag{1032}
+\qquad\text{(1032)}
 $$
 
 Riemann–Hurwitz gives $2g-2=-2m+n(m-1)+n(k-1)$, or $g=(n-1)(kn-2)/2$. There are $2n-1\ge5$ punctures. Compare the three punctures in [Artal Bartolo, Cassou-Noguès and Luengo Velasco, Figure 2](../elliptic/models.md#acl). Their construction and the [rational changes of plane](../elliptic/models.md#rationalchange) illustrate the importance of specifying which points of a complete curve remain in the affine chart.
@@ -132,8 +132,8 @@ Riemann–Hurwitz gives $2g-2=-2m+n(m-1)+n(k-1)$, or $g=(n-1)(kn-2)/2$. There ar
 **All units.** In the divisor of any unit the order at every $r_\zeta$ vanishes. A norm to $K$ gives a constant and would multiply the order at a rational point by the extension degree. The rotations of $X$ by elements of $\mu_m$ on $C$ fix every $p_b$. They therefore preserve the divisor of the unit and act on it by scalars, even though they need not preserve $U$. The eigenbasis $1,X,\ldots,X^{m-1}$ over $\bar K(w)$ gives the unit up to a scalar as $X^j\prod_b(w-b)^{a_b}$, since the rational factor has no other finite zeros or poles. The order at $r_\zeta$ is zero exactly for $j=-k\sum_b a_b$. This proves generation. The formula
 
 $$
-\operatorname{div}(u_b)=m p_b-k\sum_{b'\in B}p_{b'}
-\tag{1033}
+\mathop{\mathrm{div}}\nolimits(u_b)=m p_b-k\sum_{b'\in B}p_{b'}
+\qquad\text{(1033)}
 $$
 
 gives all relations, proving (1031). A proper orbit in $B$ gives a nonconstant unit by multiplying its generators. In the transitive case every coefficient of an invariant divisor is the same on $B$ and the divisor has degree zero, so it vanishes.
@@ -142,7 +142,7 @@ gives all relations, proving (1031). A proper orbit in $B$ gives a nonconstant u
 
 $$
 J(P,w)=-mX^{k+1},\qquad \omega=-\frac{dw}{mX^{k+1}} .
-\tag{1034}
+\qquad\text{(1034)}
 $$
 
 The order of $\omega$ at $p_b$ is $m-k-2\ge0$, at each $r_\zeta$ it is zero and it has neither zeros nor poles elsewhere. A nonzero regular differential on a complete curve cannot be the differential of a rational function in characteristic zero. Thus $J(P,Q)=1$ has no rational solution.
@@ -156,7 +156,7 @@ The order of $\omega$ at $p_b$ is $m-k-2\ge0$, at each $r_\zeta$ it is zero and 
 $$
 q=R(w),\qquad R:\mathbb P^1_{\bar K}\setminus B\longrightarrow
 \mathbb A^1_{\bar K}\quad\text{étale}.
-\tag{1035}
+\qquad\text{(1035)}
 $$
 
 In particular one may take $1/(w-b)$. The least degree of a field extension admitting an étale function is then $n$ or $n/2$. Each alternative occurs.
@@ -166,7 +166,7 @@ The ratio $dq/\omega$ is a unit. After rescaling, (1031) and (1034) give
 $$
 dq=F\thinspace dw,\quad F=X^{-j}\prod_b(w-b)^{a_b},\quad
 j=k+1+k\sum_b a_b .
-\tag{1036}
+\qquad\text{(1036)}
 $$
 
 Project $q$ in the function field to the character $\xi\mapsto\xi^{-j}$ for the action $X\mapsto\xi X$ of $\mu_m$. The differential is unchanged, so the projection changes $q$ by at most a constant. Write $q$ for the projection from now on. Then $S=q/F$ belongs to $\bar K(w)$. Logarithmic differentiation of $X^m=\prod_b(w-b)$ gives
@@ -176,7 +176,7 @@ $$
 S'+\sum_b\frac{\alpha_b}{w-b}S&=1,\\
 \alpha_b&=a_b-j/m,\qquad \sum_b\alpha_b=-1-1/k.
 \end{aligned}
-\tag{1037}
+\qquad\text{(1037)}
 $$
 
 This asks for a primitive in the same function field. [Combot, Definition 1](#combint) discusses the broader question of elementary integration, which allows logarithms.
@@ -189,7 +189,7 @@ If $q$ is defined over $L$ so is $R$, by uniqueness. On the complete line the di
 
 $$
 n\mid 2[L:K].
-\tag{1038}
+\qquad\text{(1038)}
 $$
 
 The extension $K(b)$ has degree $n$ and suffices, which gives the alternatives for the minimum.
@@ -202,7 +202,7 @@ The extension $K(b)$ has degree $n$ and suffices, which gives the alternatives f
 $$
 L=K(b^2),\qquad R(w)=\frac{w}{w^2-b^2},\qquad
 R'(w)=-\frac{w^2+b^2}{(w^2-b^2)^2}.
-\tag{1039}
+\qquad\text{(1039)}
 $$
 
 The finite poles of $R$ and the finite zeros of $R'$ lie in $B$, and $R$ has a simple zero at infinity. The degree $[L:K]=n/2$ follows from $t=-H((b^2)^2)$. This attains the smaller bound.
@@ -217,14 +217,14 @@ Y&=\lbrace(x,y,b):P(x,y)=-h(b)\rbrace,\\
 \pi&:Y\to\mathbb A^2,\qquad (x,y,b)\mapsto(b,q),\\
 q&=x/u_b,\qquad u_b=x(w-b).
 \end{aligned}
-\tag{1040}
+\qquad\text{(1040)}
 $$
 
 The integral smooth affine surface $Y$ has an étale map $\pi$ of function-field degree $n$ with image
 
 $$
 \Phi(b,q)=q^n\big(h(b+1/q)-h(b)\big)\ne0 .
-\tag{1041}
+\qquad\text{(1041)}
 $$
 
 There is no dominant morphism from the plane to $Y$.
@@ -233,7 +233,7 @@ Indeed $Y$ is smooth over the $b$-line with geometrically integral generic fiber
 
 $$
 Dq=n/u_b^2 .
-\tag{1042}
+\qquad\text{(1042)}
 $$
 
 This proves étaleness. Moreover $\Phi=u_b^{-n}$. For $q\ne0$, $\Phi\ne0$, each of the $n$ roots of $T^n=\Phi$ gives $x=q/T$, $w=b+1/q$ and a unique $y$ by (1030). At $q=0$ we have $\Phi=1$ and just one point $x=0$, $y=\lambda+h(b)/n$. This proves the image and degree assertions. The unit $u_b$ is nonconstant. Its pullback under a dominant morphism from the plane would remain nonconstant, an impossibility.

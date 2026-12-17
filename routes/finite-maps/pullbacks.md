@@ -10,7 +10,7 @@ Let $F=(P,Q)$ be a plane Keller map over $\mathbb C$, let $X,Y$ be polynomial co
 
 $$
 \mathbb A^2\hookrightarrow Z_F\xrightarrow{\ \pi_F\ }\mathbb A^2.
-\tag{1080}
+\qquad\text{(1080)}
 $$
 
 An irreducible curve $D$ in the complement of the open plane has valuation $\nu_D$ and ramification index $e_D$ over its image. An **unramified boundary curve** has $e_D=1$, equivalently $\pi_F$ is étale at its generic point. The condition that every boundary curve ramify includes the case of empty boundary.
@@ -33,7 +33,7 @@ Every polar curve of any $\psi$ in 2 dominates an unramified boundary curve. In 
 
 $$
 1=e_C(H)=e(C/D)e_D.
-\tag{1081}
+\qquad\text{(1081)}
 $$
 
 Factoriality supplies a polar curve whenever a coordinate is nonpolynomial. The same argument works on a smooth irreducible surface with a rational map to the plane which fails to extend and whose composite is everywhere étale. Normality suffices for detecting a pole there.
@@ -45,11 +45,11 @@ Factoriality supplies a polar curve whenever a coordinate is nonpolynomial. The 
 $$
 \begin{aligned}
 X&=a+u^{-p},& Y&=B(u)+u^{p+e}v,\\
-B(u)&=\sum_{j<p+e}b_j u^j,& b_p&=0,\\
+B(u)&=\sum_{j\lt p+e}b_j u^j,& b_p&=0,\\
 H&=F(X,Y)\in\mathbb C[u,v]^2,&
 J_{u,v}(H)&=-pJ_{X,Y}(F)u^{e-1}.
 \end{aligned}
-\tag{1082}
+\qquad\text{(1082)}
 $$
 
 The order along $u=0$ restricts to $\nu_D$ on $L$. If $e=1$ then $p\ge2$.
@@ -60,7 +60,7 @@ $$
 dX\wedge dY=-p u^{-p-1}Y_w\thinspace du\wedge dw,
 $$
 
-we get $\operatorname{ord}_uY_w=p+e$. In a small neighborhood avoiding the other poles the Laurent expansion of $Y$ has finite principal part. Its coefficients below $p+e$ are constant. At $p+e$ the coefficient has nonzero derivative at a general point. Thus $v=(Y-B)/u^{p+e}$ is a new second coordinate.
+we get $\mathop{\mathrm{ord}}\nolimits_uY_w=p+e$. In a small neighborhood avoiding the other poles the Laurent expansion of $Y$ has finite principal part. Its coefficients below $p+e$ are constant. At $p+e$ the coefficient has nonzero derivative at a general point. Thus $v=(Y-B)/u^{p+e}$ is a new second coordinate.
 
 This computes the order of every rational function in $X,Y$. Substitution into either output gives a Laurent polynomial in $u$ with polynomial coefficients in $v$. Its negative coefficients vanish on an open set, hence identically. The determinant follows by differentiation. The closed polynomial form $P\thinspace dQ-J_{X,Y}(F)X\thinspace dY$ is exact on the input plane. After substitution its residue at $u=0$ with $v$ fixed is zero. Since $H$ is polynomial, this gives $p b_p=0$. If $e=p=1$, $B$ would be a polynomial in $u^{-1}$. Then $H(u,0)$ would be polynomial in both $u$ and $u^{-1}$ separately and therefore constant, contradicting quasi-finiteness.
 
@@ -68,7 +68,7 @@ This computes the order of every rational function in $X,Y$. Substitution into e
 
 ## Rational symmetry and composition
 
-A rational symmetry is a birational map $\sigma$ with $F\circ\sigma=F$. Its group identifies via inverse pullback with $\operatorname{Aut}_K L$. This group is finite. We do not assume that the extension is Galois.
+A rational symmetry is a birational map $\sigma$ with $F\circ\sigma=F$. Its group identifies via inverse pullback with $\mathop{\mathrm{Aut}}\nolimits_K L$. This group is finite. We do not assume that the extension is Galois.
 
 **Lemma 375.** A nonidentity rational symmetry must have a pole. Otherwise its finite order makes its inverse polynomial. A suitable power has prime order $\ell$ and has a fixed point by [Serre, Theorem 1.2](#serrefixed). But $F$ is locally invertible near a fixed point. The power would coincide with the identity on an open set.
 
@@ -82,7 +82,7 @@ $$
 (u,v)\longmapsto
 \left(\zeta u,\zeta^{-1}\big(v+u^{-p-1}(B(u)-B(\zeta u))\big)\right),
 \qquad\zeta^p=1.
-\tag{1083}
+\qquad\text{(1083)}
 $$
 
 These are all the symmetries fixing $L$. To see when they are the entire group over $K$ requires control of the other embeddings.
@@ -101,7 +101,7 @@ For $j\mid d$ write $L_j=L(u^{d/j})$. Throughout this section a single finite ex
 
 $$
 w_\sigma(\sigma X-a)=1,\qquad w_\sigma(\tau X-a)=0\quad(\tau\ne\sigma).
-\tag{1084}
+\qquad\text{(1084)}
 $$
 
 By [Makar-Limanov, lemma on the second coordinate](../polynomials/newton.md#mlpolytope), $L=K(X)$, valid in any polynomial coordinate system. Thus all conjugates of $X$ are distinct. Use the inclusion as one embedding and normalize the **input** plane in $M$. Avoid lines $X=a$ that are components of the branch locus or images of polar divisors of $\tau X$ or zero or polar divisors of $X-\tau X$ for $\tau$ different from the inclusion. Only finitely many lines are excluded. Any prime over a remaining line works for the inclusion, and conjugation gives the others.
@@ -110,10 +110,10 @@ By [Makar-Limanov, lemma on the second coordinate](../polynomials/newton.md#mlpo
 
 $$
 C_d\wr_\Omega G=(C_d)^\Omega\rtimes G.
-\tag{1085}
+\qquad\text{(1085)}
 $$
 
-In addition $\operatorname{Aut}_K L_d=\operatorname{Aut}_L L_d=C_d$, and every field $K\subseteq T\subseteq L_d$ either lies in $L$ or equals one of the $L_j$.
+In addition $\mathop{\mathrm{Aut}}\nolimits_K L_d=\mathop{\mathrm{Aut}}\nolimits_L L_d=C_d$, and every field $K\subseteq T\subseteq L_d$ either lies in $L$ or equals one of the $L_j$.
 
 [Barquero-Sanchez and Calvo-Monge, Theorem 1.11 and Corollary 1.13](#bcmwreath), give the inclusion into this wreath product for a Kummer tower. Here each lift of an element of $G$ permutes the sets of $d$ roots and acts by a rotation relative to chosen roots since it fixes the roots of unity. For equality adjoin to $M$ the $d$-th roots of all $\sigma X-a$. This gives the normal closure, taking inverses for images of $u$. At $w_\sigma$ adjoining the other roots is unramified since their radicands are units and the residue characteristic is zero. Thus the remaining radicand still has valuation one, so adjoining its root has degree $d$. This works at each step in any order. The kernel has order $d^{|\Omega|}$ and the restriction to $G$ is onto.
 
@@ -137,7 +137,7 @@ Assume 1. Minimize $N(F)$ **among the maps with an unramified boundary curve**. 
 $$
 K\subsetneq T\subsetneq L_p,\qquad
 N(A)=[T:K],\qquad N(B)=[L_p:T].
-\tag{1086}
+\qquad\text{(1086)}
 $$
 
 If $T\supseteq L$ then $L_p/T$ is cyclic Galois, making $B$ an automorphism by Campbell. Hence $T\subsetneq L$ by Proposition 378. This gives $N(A)<N(F)$, so $A$ has no unramified boundary curve. Write the two components of $B$ as elements of $L$, obtaining $F=A\circ R$ with $R$ rational. By Theorem 373, $R$ is polynomial and hence Keller. It has field degree $N(F)/N(A)<N(F)$, so it too has no unramified boundary curve. Composition now contradicts the choice of $F$. Thus $H$ works in 4, and (1082) provides the factorization in 3.
@@ -153,7 +153,7 @@ Say $T$ **realizes** the fixed outputs if $T=\mathbb C(s,t)$ for independent $s,
 $$
 \mathcal D_d=\lbrace D:e_D=1,\ d\mid p_D\rbrace\ne\varnothing,\qquad
 \gcd_{D\in\mathcal D_d}p_D=d.
-\tag{1087}
+\qquad\text{(1087)}
 $$
 
 On the realizing plane $u$ has no polar curve. Indeed such a curve would give $X-a$ positive order divisible by $d$. Its image in $Z_F$ must be a curve. It cannot be on the boundary since $X$ would have a pole. Over the input line $X=a$ the order must be one by (1081). Thus $u$ is a nonconstant polynomial. Each irreducible component of its zero set maps to some $D$ in $\mathcal D_d$ with multiplicity of the factor in $u$ equal to $p_D/d$, again by (1081). These multiplicities have gcd one. Otherwise unique factorization makes $u$ a proper power, impossible in $L_d=\mathbb C(u,Y)$ by the valuation at $u=0$ in these independent variables. Enlarging the set of curves preserves gcd one after division by $d$. A sufficient condition is $p_D=d$ for some unramified curve by (1082). Sufficiency of the gcd condition alone remains open here.
@@ -167,14 +167,14 @@ $$
 W_m=\lbrace b^m=a(1+aY)\rbrace&\hookrightarrow T_m=\lbrace4b^mY=z^2-1\rbrace,\\
 z&=1+2aY
 \end{aligned}
-\tag{1088}
+\qquad\text{(1088)}
 $$
 
 omits just $E=\lbrace z=-1,Y=0\rbrace$. The inverse uses $a=(z-1)/(2Y)$ or $a=2b^m/(z+1)$. A unit restricts on $a\ne0$ to a constant times a power of $a$, hence is constant since $a=0$ occurs. An étale map from $W_m$ to the plane would therefore give regular functions with
 
 $$
 dP\wedge dQ=c a^{-2}da\wedge db=c\thinspace db\wedge dY/z,\qquad c\in\mathbb C^\times.
-\tag{1089}
+\qquad\text{(1089)}
 $$
 
 The last form is nowhere zero on $T_m$, using $db\wedge dz/(2b^m)$ in place of $db\wedge dY/z$ near $z=0$. Both outputs would extend across $E$, or both would have poles of order at least two. Moreover if $P\in\mathbb C[b,Y]$, (1089) requires two distinct monomials $b^jY^k$ in $P$ with the same $j-mk$, in particular $\deg_b P\ge m$.
@@ -183,7 +183,7 @@ The last form is nowhere zero on $T_m$, using $db\wedge dz/(2b^m)$ in place of $
 
 $$
 Z=1+x^m y,\qquad a=x^m,\quad b=xZ,\quad Y=(Z^m-1)/x^m .
-\tag{1090}
+\qquad\text{(1090)}
 $$
 
 This map has generic degree $m$ since $x^m=a$, $Z=b/x$, and the form pulls back to $cm\thinspace dx\wedge dy$. The pulled-back pair is therefore a nonautomorphic Keller pair. Each component is nonconstant on both axes. Constancy on an axis would force a nonzero constant tangential derivative of the other component there and contradict the [line criterion](../curves/fibers.md#oneline).
@@ -195,7 +195,7 @@ $$
 x&=t^{-1},\qquad y=t^m(bt-1),\\
 a&=t^{-m},\qquad Y=b^m t^{2m}-t^m,\qquad z=2b^m t^m-1 .
 \end{aligned}
-\tag{1091}
+\qquad\text{(1091)}
 $$
 
 The order of either output is $m$ times its order along $E$ since $Y$ is transverse there. A bounded component and a pole cannot coexist. Here is the argument of [Q0061](../../cases/Q0061.md), Proposition 278, for this branch. Write $y=f(t)+t^\lambda w$ with $f(t)=t^m(bt-1)$. If the bounded component depends on $x$, then in its Taylor expansion in $y-f(t)$ some positive-degree coefficient has a pole, since $f$ is bounded. Choose $\lambda>0$ maximal among the pole orders divided by their positive degrees. The leading terms now have the form $A(w)$ and $t^{-q}C(w)$ with $A$ nonconstant, $C\ne0$, $q\ge1$. The Jacobian in $t,w$ has order $-q-1$ by these terms and $\lambda-2$ by the chain rule, a contradiction. A component in $y$ alone must be linear by the constant determinant, forcing a triangular automorphism up to exchanging outputs.

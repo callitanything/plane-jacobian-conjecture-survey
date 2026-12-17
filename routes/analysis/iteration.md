@@ -14,7 +14,7 @@ For example, with the same group $M$ acting on the children of each parent, the 
 
 $$
 M_1=M,\qquad M_n=M^{N^{n-1}}\rtimes M_{n-1}.
-\tag{1278}
+\qquad\text{(1278)}
 $$
 
 The same group is obtained using just loops in the punctured chart disc of [Lemma 424](escape.md#why-a-single-disc-sees-the-whole-cover). This asserts equality with the product formed from $M$. It imposes no assumption that $M=S_N$.
@@ -22,7 +22,7 @@ The same group is obtained using just loops in the punctured chart disc of [Lemm
 Put
 
 $$
-B_n=\bigcup_{0\le j<n}G^j\Gamma,\qquad
+B_n=\bigcup_{0\le j\lt n}G^j\Gamma,\qquad
 U_n=\mathbb C^2\setminus B_n .
 $$
 

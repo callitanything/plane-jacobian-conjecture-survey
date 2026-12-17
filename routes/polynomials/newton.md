@@ -27,7 +27,7 @@ A useful normal form for the existence question is a pair with supports in recta
 
 $$
 (ad,bd),\qquad(ae,be),\qquad
-a>b\ge1,\quad \gcd(a,b)=1,\quad 1<d<e,\quad d\nmid e .
+a>b\ge1,\quad \gcd(a,b)=1,\quad 1\lt d\lt e,\quad d\nmid e .
 $$
 
 Both corners occur, and we scale their coefficients to one. This uses more than proportionality. The reductions by leading forms, changes of variables and the exclusion of a diagonal vertex are discussed in [Abhyankar, (18.13)–(19.4)](#abh), [Guccione, Guccione and Valqui, §§2–5](#ggvshape) and [Guccione and collaborators, Introduction](#gghvalg), the last with axes reversed. They suffice to look for **some** counterexample in this form. A change putting the pair in this form need not preserve a chosen branch, axis or degree minimization.
@@ -115,7 +115,7 @@ There is a useful **converse with a shorter test**. Look only at coefficients of
 
 [Moh, pp. 141–142](#moh) organizes Puiseux roots over $x^{-1}$ by discs, using their counts and approximate roots. The monic direction and the level of truncation matter. To see why, substitute a common initial segment of the roots followed by $\pi x^\delta$, with $\pi$ an indeterminate. Write $\tau$ for this substitution and $f_{P,\tau}$ for the coefficient of the largest $x$-power in the substituted $P$. When this polynomial in $\pi$ is squarefree of degree greater than one, the branches in the cluster separate at that level.
 
-[Guccione, Guccione, Horruitiner and Valqui, §§2–3](#gghvint) work with the particular minimal standard pair of [GGV, Corollary 5.21](#ggvshape) after rescaling, the shear $x\mapsto x+y$ and generic choices of constants. In particular at degree-zero clusters they impose simplicity and coprimality of the two initial polynomials. Their final clusters are *major* or *minor* according as the substituted $P$ has positive or zero $x$-degree. Put $I(P,Q)=\deg_x\operatorname{Res} _ y(P,Q)$ and let $D^P _ \tau$ be the roots of $P$ with this approximation. Theorems 3.15 and 3.25 give
+[Guccione, Guccione, Horruitiner and Valqui, §§2–3](#gghvint) work with the particular minimal standard pair of [GGV, Corollary 5.21](#ggvshape) after rescaling, the shear $x\mapsto x+y$ and generic choices of constants. In particular at degree-zero clusters they impose simplicity and coprimality of the two initial polynomials. Their final clusters are *major* or *minor* according as the substituted $P$ has positive or zero $x$-degree. Put $I(P,Q)=\deg_x\mathop{\mathrm{Res}}\nolimits _ y(P,Q)$ and let $D^P _ \tau$ be the roots of $P$ with this approximation. Theorems 3.15 and 3.25 give
 
 $$
 \begin{aligned}

@@ -11,7 +11,7 @@ Let $C$ be a smooth projective curve over an algebraically closed field $k$ of c
 $$
 (2h-2)\dim\rho +2\thinspace\mathbf 1_{\rho=\mathbf 1}
 +\sum_j(\dim\rho-\dim\rho^{I_j}).
-\tag{1002}
+\qquad\text{(1002)}
 $$
 
 [Broughton, (2.11)–(2.12)](#broughact) writes the character on first homology as a combination of the trivial, regular and coset permutation characters. Frobenius reciprocity gives (1002). In [Kopeliovich and Zemel, Proposition 7.1](#kzdiv), use the complexification of the **rational** representation. The action on just the holomorphic differentials has a different formula. The data descend to a finitely generated field that embeds in $\mathbb C$. Comparison with integral singular cohomology shows that the character is integer valued and dualizing preserves these multiplicities.
@@ -28,8 +28,8 @@ $$
 Assume all residues of $\omega$ vanish and
 
 $$
-\operatorname{Hom}_G(W,\mathcal H)=0 .
-\tag{1001}
+\mathop{\mathrm{Hom}}\nolimits_G(W,\mathcal H)=0 .
+\qquad\text{(1001)}
 $$
 
 The map taking a differential of the second kind to its class is equivariant. Thus $\omega$ is exact. Descend a primitive from a finite extension by normalized trace, then [clear and remove the vertical poles](../polynomials/exactness.md#the-form-that-measures-time). This gives a polynomial $Q$ with $J(P,Q)=1$. Write $q=Q|_C$.
@@ -52,21 +52,21 @@ Suppose $P$ is a noncoordinate. The pair just obtained cannot be invertible or e
 
 $$
 k[S]\longrightarrow
-(\operatorname{Pic}(C_k)\otimes_{\mathbb Z}k)/k\mathcal K .
-\tag{996}
+(\mathop{\mathrm{Pic}}\nolimits(C_k)\otimes_{\mathbb Z}k)/k\mathcal K .
+\qquad\text{(996)}
 $$
 
 It suffices to prove injectivity over $\mathbb Q$ before scalar extension. Clearing denominators and torsion, a relation would give
 
 $$
-\operatorname{div}(f)=\sum_{a\in S}m_a a-n\operatorname{div}(dq).
+\mathop{\mathrm{div}}\nolimits(f)=\sum_{a\in S}m_a a-n\mathop{\mathrm{div}}\nolimits(dq).
 $$
 
 The right side is defined over $L$. Taking a norm allows us to assume $f\in L(C)^\times$ after multiplying the relation by a positive integer. Since $dq$ has neither zeros nor poles on the affine fiber, $f$ is a unit there. But
 
 $$
 (\mathbb C[x,y]\otimes_{\mathbb C[P]}L)^\times=L^\times .
-\tag{998}
+\qquad\text{(998)}
 $$
 
 Indeed, every irreducible factor made invertible by this localization divides some $P-c$, which is irreducible. Thus the displayed divisor is zero. Since $dq$ has poles and degree $2g-2>0$, it has a zero away from $S$. This gives $n=0$ and then all $m_a=0$.
@@ -75,7 +75,7 @@ In particular, for **any** finite group with rational quotient, no entire orbit 
 
 **[Q0072](../../cases/Q0072.md), Corollary 345.** In the permutation module $k[GS]$ on the union of the orbits of $S$, project onto the isotypic components whose types occur in $\mathcal H$. The restriction of this projection to $k[S]$ is injective.
 
-To see this, map each point $a$ to $(2g-2)a-\mathcal K$ in $\operatorname{Pic}^0(C_k)$ and extend linearly after tensoring with $k$. This equivariant map is injective on $k[S]$ by (996). The sum $e_0$ of the central idempotents for types missing from $\mathcal H$ lies in $\mathbb Q[G]$ since the character of $\mathcal H$ is integer valued. After clearing denominators it acts by an endomorphism of the Jacobian with zero differential. Indeed $H^1(\mathcal O)$ is a quotient of $\mathcal H$. In characteristic zero the endomorphism is zero. Hence the missing types contribute nothing to the image.
+To see this, map each point $a$ to $(2g-2)a-\mathcal K$ in $\mathop{\mathrm{Pic}}\nolimits^0(C_k)$ and extend linearly after tensoring with $k$. This equivariant map is injective on $k[S]$ by (996). The sum $e_0$ of the central idempotents for types missing from $\mathcal H$ lies in $\mathbb Q[G]$ since the character of $\mathcal H$ is integer valued. After clearing denominators it acts by an endomorphism of the Jacobian with zero differential. Indeed $H^1(\mathcal O)$ is a quotient of $\mathcal H$. In characteristic zero the endomorphism is zero. Hence the missing types contribute nothing to the image.
 
 ## Proof of the restrictions on the orbits
 
@@ -85,7 +85,7 @@ For each indicated orbit $O$ take the order $b$ polar coefficient at every point
 
 $$
 E=\bigoplus_{a\in O}\mathfrak m_a^{-b}/\mathfrak m_a^{1-b}.
-\tag{1003}
+\qquad\text{(1003)}
 $$
 
 Here $\mathfrak m_a$ is the maximal ideal of the local ring at $a$. Let $w\in E$ be the image of $q$. Its support is nonempty and contained in $S$. The coefficient map annihilates constants, and differentiation identifies the span of translates of $q$ modulo its constants with $W$. Thus $k[G]w$ is a quotient of $W$ and shares no irreducible type with $\mathcal H$. The point stabilizer $I$ is cyclic and acts faithfully on the tangent line by a character $\theta$. With our convention the module $E$ is induced from $\theta^b$.

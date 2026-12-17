@@ -14,14 +14,14 @@ q&=a(t)s^2+p(t)s+q_0(t),\qquad z=b(t)s^D+\cdots,\\
 \deg a&=2A,\quad\deg b=DA,\\
 J_{t,s}(q,z)&=cG(t,s)^r,\qquad D a'b-2ab'=c\ne0 .
 \end{aligned}
-\tag{716}
+\qquad\text{(716)}
 $$
 
 The last identity is the Davenport equation in [Makar-Limanov's conclusion](../polynomials/newton.md#mlpolygon), up to scaling. It forces $a,b$ to be coprime and squarefree. At infinity take $Y=\sqrt a\sim t^A$. Integrating $(b/Y^D)'=-c/(2Y^{D+2})$ with constant term one gives
 
 $$
 b-Y^D=\frac{c}{2((D+2)A-1)}t^{1-2A}+O(t^{-2A}).
-\tag{724}
+\qquad\text{(724)}
 $$
 
 Thus $\deg(a^D-b^2)=(D-2)A+1$, exactly $2DA+1-(2A+DA)$. In the terminology of [Pakovich and Zvonkin, Definition 1.2](../foundations/existence.md#dztrees), $(a^D,b^2)$ is a Davenport–Zannier pair. Compare [the existence theorem for prescribed multiplicities](../foundations/existence.md#dz). Any further exclusion must use more information than minimal degree of the difference.
@@ -32,7 +32,7 @@ Let $m$ denote the intersection multiplicity with the special fiber **at** the b
 
 $$
 p\ne0,\qquad \deg p\le2A,\qquad \deg(p^2-4a q_0)\le2A .
-\tag{717}
+\qquad\text{(717)}
 $$
 
 To see why these bounds appear, write $U=1/t$ and $s=U^A s_1+C(U)$ with $C$ polynomial. Regularity of $q$ gives $p+2aC=O(t^A)$ and the discriminant in $s_1$ is $U^{2A}(p^2-4a q_0)$. If $p=0$, then $C$ is divisible by $U^A$ and $s=0$ extends to a complete section disjoint from the ample boundary.
@@ -41,7 +41,7 @@ To see why these bounds appear, write $U=1/t$ and $s=U^A s_1+C(U)$ with $C$ poly
 
 $$
 i a' B_i-2a B_i'-(i+2)\tau' B_{i+2}=cR_{i+1}.
-\tag{723}
+\qquad\text{(723)}
 $$
 
 Take $i=D,D-1,D-2$. The respective right sides divided by $c$ are $1,-(D+1)e,\binom{D+1}2e^2+r u_2$. The middle identity gives $p=L a'H-aH'$ with $H=-4aB_{D-1}/(c(D+1))$ polynomial. Subtract a multiple of $a^L$ to remove the exceptional degree $2AL$. Degree comparison gives $\deg H\le1$.
@@ -57,7 +57,7 @@ The denominators from translating $s$ cancel. Using (717), obtain, for a constan
 $$
 aG_0'-\frac{D+2}2a'G_0
 =D(D+1)p^2+D(p^2\bmod a)+8r u_2a^2+\kappa a .
-\tag{722}
+\qquad\text{(722)}
 $$
 
 Subtracting a multiple of $ab$ changes only $\kappa$ and permits $\deg G_0\le2A+1$. Reducing modulo $a$ gives $G_0=-2DL^2a'H^2+a\psi$ with $\deg\psi\le1$. Substitution and $2a''-(a')^2/a=4YY''$ yield
@@ -65,7 +65,7 @@ Subtracting a multiple of $ab$ changes only $\kappa$ and permits $\deg G_0\le2A+
 $$
 4DL^2H^2Y''+D\psi Y'
 +\left(D(D+1)(H')^2+8r u_2-\psi'\right)Y=O(t^{-A}).
-\tag{725}
+\qquad\text{(725)}
 $$
 
 Here the discarded part of $(a'H)^2/a$ has negative powers and the free constant contributes at order $-A$ after division by $Y$.
@@ -81,7 +81,7 @@ B&=j-A+\beta/t,\\
 (i-A)(i+j)Y_i+\beta(i+1)Y_{i+1}&=0
 && (i>-A),\quad Y_i=[t^i]Y .
 \end{aligned}
-\tag{728}
+\qquad\text{(728)}
 $$
 
 The homogeneous equation has the shape of [Krall and Frink, (2)](#besselold) with their parameter $a=1+j-A$. This is a nonpositive integer, exactly a case they set aside in §11. Applying the general orthogonality theory here would need separate justification.
@@ -112,7 +112,7 @@ On translating back, the three leading coefficients of $z$ are polynomials. Inde
 
 $$
 \deg_s\bigl(J_{t,s}(q,z)-cG^r\bigr)\le D-2 .
-\tag{737}
+\qquad\text{(737)}
 $$
 
 This agrees at $s^{D+1},s^D,s^{D-1}$. The remaining coefficients change the outcome.
@@ -179,14 +179,14 @@ $$
 +L(L-1)\frac{p q_0}{a^{L+1}}
 -(L-1)\rho_2\frac{p}{a^L}
 +\frac{\rho_3}{a^{L-1}} .
-\tag{756}
+\qquad\text{(756)}
 $$
 
 Let $C=[(\Theta a)^2/a] _ +$. Modulo derivatives one may replace $(\Theta a)f/a^{n+1}$ by $(\Theta+1)f/(n a^n)$ for $n>0$ by differentiating $tf/a^n$. Substitute $p=L\Theta a-a$ and $4q_0=L^2 C-2L\Theta a+a+\text{constant}$. Applying the replacement twice to the cubic term cancels the $\Theta^2 a$ terms of (756). The result, up to the nonzero factor $L^3(L-1)/12$, is $(3\Theta C-4\Theta^3a+E_0 a)/a^L$ with $\deg E _ 0\le\mathbf 1 _ {k=3}$. A primitive must have denominator dividing $a^{L-1}$ by squarefreeness. Thus
 
 $$
 3\Theta C-4\Theta^3a+E_0 a=aG_1'-(L-1)a'G_1 .
-\tag{755}
+\qquad\text{(755)}
 $$
 
 Removing a multiple of $a^{L-1}$ from $G_1$ to avoid equal leading degrees gives $\deg G_1\le1+\mathbf 1_{k=3}$.

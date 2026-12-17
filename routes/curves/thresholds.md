@@ -13,7 +13,7 @@ $$
 R_1&=\inf\lbrace R:U_R\text{ contains another point at infinity}\rbrace,\\
 R_2&=\inf\lbrace R:\deg(Q\rvert_{U_R})>e_A\rbrace.
 \end{aligned}
-\tag{1353}
+\qquad\text{(1353)}
 $$
 
 Until another point enters, this is a connected cyclic cover after puncturing at the central value, since $Q$ is unramified in the affine part. Hence $R_1\le R_2$. The degree test asks whether a loop avoiding branch values in the disc moves one of the $e_A$ sheets outside that group. The preimage component stays connected after removing finitely many points. These are the thresholds to compare with the [disc generators](transport.md) for a prescribed projection.
@@ -24,11 +24,11 @@ For [Q0092](../../cases/Q0092.md) take a rectangular $P$ with exponents bounded 
 
 $$
 \begin{aligned}
-X&=u^{-r},\quad Y=a(u)+u^kv,\quad \deg a<k,\\
+X&=u^{-r},\quad Y=a(u)+u^kv,\quad \deg a\lt k,\\
 \gcd(r,k,\lbrace i:[u^i]a\ne0\rbrace)&=1,\qquad f=P(X,Y),\quad g=Q(X,Y),\\
 f,g&\in\mathbb C[u,v],\qquad p(t)=f(0,t),\quad n=\deg p>0 .
 \end{aligned}
-\tag{1367}
+\qquad\text{(1367)}
 $$
 
 For large general $t$, $u=0,v=t$ gives a point $A_t$ at infinity on $P=p(t)$. Make any required translation of $X$ to put the sole root of $[Y^N]P$ at zero **before** taking the chart. The gcd condition prevents a repeated parametrization. Indeed two parameters giving the same point near this branch must differ in $u$ by a root of unity of order dividing $r$ that preserves the terms of $a$ and the leading $t u^k$.
@@ -39,7 +39,7 @@ $$
 \sigma=\max_{\substack{i>0\\
 f_{ij}\ne0}}\frac{j-n}{i},\qquad
 R_1(A_t)\asymp |t|^{1-n-e\sigma}.
-\tag{1369}
+\qquad\text{(1369)}
 $$
 
 The exponent $\sigma$ is positive exactly when $n<N$. At $n=N$ it is zero when $[Y^N]P$ has at least two different roots and negative when the latter equals $X^{A_0}$ after translation. Here and below $\asymp$ allows fixed positive upper and lower factors.
@@ -70,10 +70,12 @@ The zero count in the original estimate is at most $p$. The first $p+1$ coeffici
 For [Q0093](../../cases/Q0093.md) resolve $P$ at infinity. On the tree of boundary curves put
 
 $$
-m_E=\max(0,-\operatorname{ord}_E P),\qquad
-b_E=1+\operatorname{ord}_E(dx\wedge dy),\qquad
-\lambda_E=-b_E/m_E\quad(m_E>0).
-\tag{1382}
+\begin{gathered}
+m_E=\max(0,-\mathop{\mathrm{ord}}\nolimits_E P),\quad
+b_E=1+\mathop{\mathrm{ord}}\nolimits_E(dx\wedge dy),\quad
+\lambda_E=-b_E/m_E\quad(m_E>0). \\
+\text{(1382)}
+\end{gathered}
 $$
 
 Keep the connected pole tree and the horizontal curves $H$ where $P$ varies, each attached to its unique neighboring pole $E(H)$. A general fiber meets $H$ in $m_{E(H)}$ points. Give $H$ the label $-\infty$ if $Q$ is generically finite-valued there and $+\infty$ if it has a pole. Denote the former by $H_+$.
@@ -88,7 +90,7 @@ N_W&=\frac1{h_W}\sum_{H_+\in W}m_{E(H)},\\
 D_W&=\frac1{h_W}\sum_{E\to F}|\delta_{EF}|,\qquad
 B_W=\frac1{h_W}\sum_{E\to F}g_{EF}.
 \end{aligned}
-\tag{1383}
+\qquad\text{(1383)}
 $$
 
 If $N_W>0$ and $A$ is one of these points, this describes $U_R$ for $R=C|p|^{s-1}$, with $C>0$ fixed and $|p|$ sufficiently large. A piece with $N_W=0$ has $D_W=B_W=1$.
@@ -97,7 +99,7 @@ At an edge choose parameters with $P=u^{-m}v^{-n}$ and $dx\wedge dy=u^b v^{b'}L\
 
 $$
 (mv\partial_v-nu\partial_u)Q=-c\thinspace u^{m+b}v^{n+b'}L.
-\tag{1386}
+\qquad\text{(1386)}
 $$
 
 The lowest monomial forces $mb'-nb\ne0$. With $g=\gcd(m,n)$ the resonant terms form a function of $u^{m/g}v^{n/g}$, constant on each local annulus of the fiber. The remaining leading term winds $|\delta_{EF}|/g$ times on each of the $g$ annuli. To pass from local degrees to (1383) one must also glue sheets across the tree and control shifts of the disc centers. Counting annuli alone omits both steps.
@@ -109,7 +111,7 @@ The lowest monomial forces $mb'-nb\ne0$. With $g=\gcd(m,n)$ the resonant terms f
 $$
 R_i(A)\asymp |p|^{\alpha_i-1},\qquad
 0\ne\alpha_i\in\lbrace\lambda_E:m_E>0\rbrace,\qquad\alpha_1\le\alpha_2 .
-\tag{1395}
+\qquad\text{(1395)}
 $$
 
 Indeed each change must take place at a distance $|Q(B)-Q(A)|$ to another point at infinity, with a ramified point available for the second threshold. Such distances have only finitely many Puiseux exponents. There is no term of exponent $-1$ in $Q(B)$ along a horizontal where $Q$ is finite. There $P,Q$ are polynomial in the horizontal parameter and $Q\thinspace dP$ has zero residue at infinity. Moving $s$ just below and above each label identifies the exponents. Formula (1383) says nothing about a prescribed constant multiplier **at** a transition.
@@ -127,7 +129,7 @@ $$
 
 $$
 T=\sum_H m_H e_H-(A-B)=c_0(2g+N+\ell-2).
-\tag{1403}
+\qquad\text{(1403)}
 $$
 
 If $N=1$, there is only one possible ramification point in each such connected disc cover under $Q$. Puncturing at its value gives a cyclic cover, so $g=0$ and $\ell=1$. Conversely $T=0$ forces $N=\ell=1$ and $g=0$ in (1403). Thus (V) is equivalent to $N=1$, also to a single $H$ with $m_H\mid d$. Failure requires $T\ge d$, with equality exactly for $g=0,N=2$. The corresponding [rational family](onepole.md) explains why simple ramification and large monodromy alone need not force (V).

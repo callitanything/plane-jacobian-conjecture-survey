@@ -10,7 +10,7 @@ Two constructions meet the [hypotheses for attaching a line](cylinder.md#adding-
 
 $$
 R=x^{-k},\qquad T=v .
-\tag{1293}
+\qquad\text{(1293)}
 $$
 
 Normalize $\mathcal E$ in this cyclic extension of degree $k$. Over the affine chart one gets the plane with coordinates $1/x,v$. On $x\ne0$ the volume coefficient in [Lemma 470](cylinder.md#adding-a-line-to-the-cylinder) is $-k x^{-k-1}$. The extra line $1/x=0$ maps isomorphically to $R=0$, finite over $c$, so it stays closed and disjoint from $O$. The regular values ensure transversality there and exclude the nodes. At $O$ take a local $k$-th root of a unit in $x^k=1/R$. Each sheet is unramified with $x$ a simple zero. The sheets along the section split globally because the complex affine line has no nontrivial connected finite étale cover. This proves all requirements.
@@ -30,12 +30,12 @@ The right side has degree exactly $3m$ since $m+1\ne6m$. Thus the expression in 
 $$
 \begin{aligned}
 \deg f&=2m,\qquad \deg g=3m,\qquad 3f'g-2fg'=1,\\
-A&=\operatorname{lc}f,\quad B=\operatorname{lc}g,\quad B^2/A^3=\beta .
+A&=\mathop{\mathrm{lc}}\nolimits f,\quad B=\mathop{\mathrm{lc}}\nolimits g,\quad B^2/A^3=\beta .
 \end{aligned}
-\tag{1294}
+\qquad\text{(1294)}
 $$
 
-Here $\operatorname{lc}$ denotes leading coefficient. In this construction $\deg(\beta f^3-g^2)=m+1$, whereas $\Delta=f^3-g^2$ has **full degree** $6m$.
+Here $\mathop{\mathrm{lc}}\nolimits$ denotes leading coefficient. In this construction $\deg(\beta f^3-g^2)=m+1$, whereas $\Delta=f^3-g^2$ has **full degree** $6m$.
 
 [Pinchuk, Theorem 4.1](#pinquasi), with exponents two and three already gives the constant-Jacobian identity for $x^{-2}f(x^6y),x^{-3}g(x^6y)$. This is the equivalence of (1) and (3). The degree comparison in (2) uses leading-term cancellation, as in the monic setup at the start of §4. It cannot be applied to $\Delta$ for $\beta\ne1$. The translation used below is polynomial in the cylinder coordinate $v$, while in $y$ its amount has negative powers of $x$.
 
@@ -50,7 +50,7 @@ P&=\tfrac12+x^{-2}f(v),\qquad Q=x^{-3}g(v),\\
 H&=\tfrac12+16x^{-6}\Delta(v)-3x^{-2}f(v),\\
 H(0,y)&=\tfrac12+16\Delta'(v_0)y .
 \end{aligned}
-\tag{1295}
+\qquad\text{(1295)}
 $$
 
 When $6\mid m$, the normal closure has permutation group $A_N$ in its natural action. In this case the extension of degree $N$ has no proper intermediate field.
@@ -60,7 +60,7 @@ When $6\mid m$, the normal closure has permutation group $A_N$ in its natural ac
 $$
 \frac{w^2}{z^3}=\rho(v)=\frac{g(v)^2}{f(v)^3},\qquad
 x=\frac{z g(v)}{w f(v)},\qquad \rho'=-g/f^4 .
-\tag{1296}
+\qquad\text{(1296)}
 $$
 
 Adjoining $w/z$ as a free variable to $\mathbb C(v)/\mathbb C(\rho)$ gives exactly the field extension, of degree $6m$. Indeed $w/z$ and $\rho$ recover $z,w$. We have $\rho(\infty)=\beta$, so the points above one are finite and simple.
@@ -69,7 +69,7 @@ Adjoining $w/z$ as a free variable to $\mathbb C(v)/\mathbb C(\rho)$ gives exact
 
 $$
 z=a^{2m}f(b/a),\qquad w=a^{3m}g(b/a)
-\tag{1297}
+\qquad\text{(1297)}
 $$
 
 have no common zero off the origin. They give a finite morphism since the quotient by both is finite-dimensional, and lifting a homogeneous basis generates the whole ring as a module by induction on degree. The scalar quotient $\mathbb A^2_{a,b}/\mu_m$ is normal and finite over the target. For $a\ne0$ its coordinates are $x=a^{-m}$ and $v=b/a$, giving precisely the cylinder. The reduced image of $a=0$ in this quotient is a line with coordinate $s=b^m$, on which
@@ -77,7 +77,7 @@ have no common zero off the origin. They give a finite morphism since the quotie
 $$
 z=As^2,\qquad w=Bs^3,\qquad
 e=\tfrac12-3As^2+16A^3(1-\beta)s^6 .
-\tag{1298}
+\qquad\text{(1298)}
 $$
 
 The line is finite over $c$, hence closed in the total normalization and disjoint from the part above $O$. At $s=0$ the value is $1/2$. At nonzero critical points $(e-1/2)^2=1/(4(1-\beta))$. Thus zero and one are regular values, and the surface is smooth there since the scalar action is free away from the origin. The line avoids preimages of both nodes.

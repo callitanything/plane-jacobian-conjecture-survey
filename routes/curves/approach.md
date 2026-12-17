@@ -21,10 +21,10 @@ Write $\mathcal B(z)\subset\overline K$ for the **finite** branch values of $Q:X
 $$
 \begin{aligned}
 \lambda_v&=\max_{\beta\in\mathcal B(a),\ \beta\ne b}
-\operatorname{ord}_v(b-\beta),\\
+\mathop{\mathrm{ord}}\nolimits_v(b-\beta),\\
 \sum_{v\in S}\lambda_v&\ge\epsilon_{X,Q}\deg(a:B\to\mathbb P^1).
 \end{aligned}
-\tag{1092–1093}
+\qquad\text{(1092–1093)}
 $$
 
 The maximum is independent of the extension. Exclude equality of functions, retain **negative** contributions and omit finite places. A place in $S$ need not be a pole of $a$.
@@ -41,7 +41,7 @@ $$
 \mathcal B(z)=A(z)+h\thinspace\Lambda,\qquad
 A\in\mathbb C[z],\quad h^d=H(z)\in\mathbb C[z]\setminus\lbrace0\rbrace,\quad
 \Lambda\subset\mathbb C.
-\tag{1094}
+\qquad\text{(1094)}
 $$
 
 The mean is rational and integral. Conjugation scales $h$ by constants, forming a finite group of order $d$. Integrality gives the assertion for $H$, possibly constant.
@@ -55,7 +55,7 @@ Choose the pole of a coordinate $t$ of $X_0/G$ at the image of a **ramification 
 $$
 u^d=U_1(t)/V(t),\qquad
 (Q-A(P))^d V(t)=H(P)U_1(t)
-\tag{1095}
+\qquad\text{(1095)}
 $$
 
 with coprime complex polynomials $U_1,V$. The ratio is nonconstant and finite at infinity, so $V$ is nonconstant.
@@ -71,25 +71,25 @@ For $D=J(P,-)$ we have $D(Q)=1$. This derivation preserves $L$ by uniqueness of 
 $$
 f_s(T)=\sum_{j\ge0}c_jT^j,\qquad
 c_j=\left.\frac{D^jf}{j!}\right|_C\in\mathbb C[C].
-\tag{1098}
+\qquad\text{(1098)}
 $$
 
-The coefficients are regular at every affine place. Write $D_B=\sum_{v\in S}\lambda_v[v]$. At $v\in S$ use the completed algebraic closure for $|\cdot|_v=\exp(-\operatorname{ord}_v)$ and apply [the radius bound (1096)](../arithmetic/radius.md#a-bound-from-the-cover) in residue characteristic zero with $\delta=\exp(-\lambda_v)$. The Gauss norms of $f_s$ for radii $r<\delta$ are uniformly bounded by its monic equation over $M[T]$. Indeed the coefficients have bounded norms for $r<\delta$ and the leading term would otherwise dominate. Thus $|c_j|_v\delta^j$ is bounded independently of $j$. For a fixed effective divisor $E$,
+The coefficients are regular at every affine place. Write $D_B=\sum_{v\in S}\lambda_v[v]$. At $v\in S$ use the completed algebraic closure for $|\cdot|_v=\exp(-\mathop{\mathrm{ord}}\nolimits_v)$ and apply [the radius bound (1096)](../arithmetic/radius.md#a-bound-from-the-cover) in residue characteristic zero with $\delta=\exp(-\lambda_v)$. The Gauss norms of $f_s$ for radii $r<\delta$ are uniformly bounded by its monic equation over $M[T]$. Indeed the coefficients have bounded norms for $r<\delta$ and the leading term would otherwise dominate. Thus $|c_j|_v\delta^j$ is bounded independently of $j$. For a fixed effective divisor $E$,
 
 $$
-\operatorname{div}(c_j)+jD_B+E\ge0\qquad(c_j\ne0).
-\tag{1099}
+\mathop{\mathrm{div}}\nolimits(c_j)+jD_B+E\ge0\qquad(c_j\ne0).
+\qquad\text{(1099)}
 $$
 
 The series is nonrational since $f$ generates a degree $N>1$ extension. Infinitely many $c_j$ are nonzero, giving $\deg D_B\ge0$.
 
 ### The equality case with torsion
 
-**Lemma 387.** No positive integral multiple of $D_B$ is principal. Otherwise on a finite cover $\rho:B'\to B$ we can take $\rho^\ast D_B=\operatorname{div}(h)$ by extracting a root. All coefficients $c_j h^j$ lie in the fixed finite-dimensional space of sections of $\mathcal O(\rho^\ast E)$. For a basis $b_1,\ldots,b_l$,
+**Lemma 387.** No positive integral multiple of $D_B$ is principal. Otherwise on a finite cover $\rho:B'\to B$ we can take $\rho^\ast D_B=\mathop{\mathrm{div}}\nolimits(h)$ by extracting a root. All coefficients $c_j h^j$ lie in the fixed finite-dimensional space of sections of $\mathcal O(\rho^\ast E)$. For a basis $b_1,\ldots,b_l$,
 
 $$
 f_s(hU)=\sum_{i=1}^l b_i g_i(U),\qquad g_i\in\mathbb C[[U]] .
-\tag{1100}
+\qquad\text{(1100)}
 $$
 
 Evaluate at $l$ points of $B'$ avoiding the poles of the basis and the monic equation, with invertible evaluation matrix. Such evaluations span the dual since a section vanishing on a dense open is zero. Each specialization on the left is algebraic, so solving the system makes every $g_i$ algebraic over $\mathbb C(U)$. After extension of constants to $\mathbb C(B')$, their fixed finite extension contains the field of $X$ with $U=(Q-b)/h$. Its branch values include those of this intermediate field by multiplicativity. Thus $(\mathcal B(a)-b)/h$ consists of complex constants, contradicting Theorem 385.
@@ -106,7 +106,7 @@ $$
 
 Complete the total space of $\mathcal O_{B'}(-D')$ by an infinity section to get a ruled surface $W$. With rational fiber coordinate $T$, uniformizer $\pi$ at a base point and coefficient $d$ of $D'$ there, use $T=\pi^d U$ in a local trivialization. Normalize $W$ in the function field of the base-changed curve, obtaining $Z$. The chosen zero lifts generically, hence gives a section by properness.
 
-At the point of the zero section on $W$, let $R$ be the local ring, $\widehat R=\mathbb C[[\pi,U]]$ and $A$ the finite integral closure of $R$ upstairs. By (1099) the series $f_s(\pi^d U)$ lies in $\pi^{-e}\widehat R$ for a fixed $e\ge0$. As $f$ generates the field, expansion on this branch embeds that field into $\operatorname{Frac}(\widehat R)$. Integral closure places $A$ inside $\widehat R$. The resulting surjection
+At the point of the zero section on $W$, let $R$ be the local ring, $\widehat R=\mathbb C[[\pi,U]]$ and $A$ the finite integral closure of $R$ upstairs. By (1099) the series $f_s(\pi^d U)$ lies in $\pi^{-e}\widehat R$ for a fixed $e\ge0$. As $f$ generates the field, expansion on this branch embeds that field into $\mathop{\mathrm{Frac}}\nolimits(\widehat R)$. Integral closure places $A$ inside $\widehat R$. The resulting surjection
 
 $$
 A\otimes_R\widehat R\longrightarrow\widehat R
@@ -131,7 +131,7 @@ The birational map $Y\dashrightarrow Y_1$ is a morphism. Otherwise the last exce
 $$
 (\deg\rho)\deg D_B=-E_s^2
 \ge -E_1^2\ge\frac{\deg(B'/B_0)K_0^2}{4g(g-1)} .
-\tag{1101}
+\qquad\text{(1101)}
 $$
 
 The first inequality uses the effect of blowing up a point of a section. The second also follows by applying the Hodge index theorem to $K_1,E_1$ and a fiber, with $K_1\cdot E_1=-E_1^2$. Take $\epsilon_{X,Q}=K_0^2/(4g(g-1)d_0)$.
@@ -146,7 +146,7 @@ Let $d_u,d_v$ be the degrees of the two maps to $X_0$, using degree zero for a c
 
 $$
 -E_s^2=(2g-2)d_u+k,\qquad k\ge\Gamma_u\cdot\Gamma_v .
-\tag{1106}
+\qquad\text{(1106)}
 $$
 
 Each common center removes just one unit of intersection. For a horizontal constant section $H$ and a fiber $G$, the class $\Gamma_u-H-d_uG$ is orthogonal to both and has square $-2gd_u$. Likewise for $v$. The Hodge index theorem gives
@@ -161,7 +161,7 @@ $$
 (\deg\rho)\deg D_B
 \ge g d_u+\frac{d_v}{2g}-\sqrt{d_ud_v}
 \ge\frac{d_v}{4g}.
-\tag{1107}
+\qquad\text{(1107)}
 $$
 
 Since $d_v=\deg(B'/B_0)\deg v_0$, take $\epsilon_{X,Q}=\deg v_0/(4gd_0)$. The constant uses the map as well as the curve. Variation of the curve at the top of a tower alone would not justify using the nonisotrivial estimate downstairs.

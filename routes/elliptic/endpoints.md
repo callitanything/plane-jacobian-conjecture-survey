@@ -14,10 +14,10 @@ $$
 
 The criterion is the vanishing of **every** diagonal coefficient $[X^iY^i]g$. Indeed, off the diagonal divide by the nonzero integer $i-j$ to solve, preserving convergence. Compare [León and Scárdua, Corollary 2.2](#leonscardua) with $p=q=1$ in their notation. They use $\eta\wedge\omega_0=dh\wedge\omega_0$ with $\omega_0=d(XY)$ in this case. After the constant term vanishes, any $g$ is in $(X,Y)$, so its two-form has the required expression on the left.
 
-In the original coordinates one can detect the first nonconstant diagonal term without solving for the coordinates. With $H=\operatorname{Hess}q$ at the critical point and $W_0=H^{-1}\nabla G$, one needs
+In the original coordinates one can detect the first nonconstant diagonal term without solving for the coordinates. With $H=\mathop{\mathrm{Hess}}\nolimits q$ at the critical point and $W_0=H^{-1}\nabla G$, one needs
 
 $$
-\operatorname{tr}\big(H^{-1}(\operatorname{Hess}G-\partial_{W_0}H)\big)=0 .
+\mathop{\mathrm{tr}}\nolimits\big(H^{-1}(\mathop{\mathrm{Hess}}\nolimits G-\partial_{W_0}H)\big)=0 .
 $$
 
 Differentiate $G=W\cdot\nabla q$ with $W=(-z_v,z_u)$. One derivative gives $W(p)=W_0$. Two derivatives followed by contraction with $H^{-1}$ leave twice the divergence of $W$ after the displayed subtraction.
@@ -40,14 +40,14 @@ $$
 
 $$
 \deg\big(G-\xi^{t+1}A(S)^t\big)\le d-6 .
-\tag{427}
+\qquad\text{(427)}
 $$
 
 If there exists a polynomial $z$ with $J_{u,v}(z,q)=G$, then
 
 $$
 r=0\qquad\text{or}\qquad \lambda=c=B=C=0 .
-\tag{428}
+\qquad\text{(428)}
 $$
 
 **Corollary 166.** The [construction (407)](descent.md#a-change-in-reverse) has no polynomial solution. In fact, with $P_0$ of degree $N\ge1$ vanishing at zero, its right side before scaling is
@@ -70,7 +70,7 @@ N_w&=[\chi^w]\Delta^{-k_w-1/2}
 \sum_{j=0}^1\alpha_j\chi^{3j}Z_\ast^{m-2j}(1-C\chi^2/Z_\ast)^{D-j},\\
 N_w&\in T_{k_w}\mathbb C[Y],\qquad T_k=(Y^2-1)\partial_Y-2kY .
 \end{aligned}
-\tag{429}
+\qquad\text{(429)}
 $$
 
 For nonintegral $k$ write $\Pi_{n,k}(r)=L_k(W^n)$ using the quotient functional with $L_k(1)=1$. Weight zero requires $\Pi_{m,k_0}(r)=0$, so $r$ is algebraic and $Q_0\ne0$. Write $z_1=c-r\lambda$. The next conditions are
@@ -81,7 +81,7 @@ $$
 B&=(2-t)\lambda^2/3+m z_1^2/Q_0,\\
 C&=m(r\lambda^2+2\lambda z_1+r z_1^2/Q_0)/3 .
 \end{aligned}
-\tag{430}
+\qquad\text{(430)}
 $$
 
 Indeed $m-2k_w-1=(t+2w)/3$. In [the calculation](weights.md#the-next-two-weights) of $N_2$ change $m/2-t$ to $m/2-D=(t+1)/2$. The integral $k_2$ gives the two basis elements $[W^m],[W^{m-1}]$ after eliminating $[W^{m-2}]$.
@@ -93,7 +93,7 @@ $$
 \lambda&=h-r,\qquad c=rh-1,\\
 B&=(2-t)(h-r)^2/3+m Q_0,\qquad C=m(r(h^2+1)-2h)/3 .
 \end{aligned}
-\tag{431}
+\qquad\text{(431)}
 $$
 
 We keep the homogeneous equations for $l_0=0$.
@@ -116,14 +116,14 @@ $$
 E=\frac{m(m-1)Q_0}{18r}\big(& (2t+3)(rh^3-3h^2+3rh-r^2)\\
 &+(6m+3)Q_0\big) .
 \end{aligned}
-\tag{432}
+\qquad\text{(432)}
 $$
 
 After eliminating $E$ and dividing by the nonzero factors in [(449)](#quintics), the last three rows give
 
 $$
 F=J_1=J_2=0 .
-\tag{433}
+\qquad\text{(433)}
 $$
 
 Here $J_1,J_2$ are names of polynomials. All three are quintics in $h$ homogenized in $h_0,l_0$. In (429) the weights of $\lambda,c,B,C,E$ are $1,1,2,2,3$ and the functional at weight four contributes one. Hence even at $l_0=0$ the top coefficients of the quintics must vanish.
@@ -142,7 +142,7 @@ m\bmod3 &\rho\\
 \end{array}
 \qquad
 \rho=1\ \Longrightarrow\ m\text{ odd}.
-\tag{434}
+\qquad\text{(434)}
 $$
 
 In fact the coefficient of $r^{m-2i}$ is
@@ -150,7 +150,7 @@ In fact the coefficient of $r^{m-2i}$ is
 $$
 (-1)^m3^i\frac{\prod_{b=0}^{2i-1}(m-b)}
 {2^i i!\prod_{k=1}^i(6k-3-2d)} .
-\tag{435}
+\qquad\text{(435)}
 $$
 
 The final product consists of units. A sole leading minimum excludes $\rho<1/2$, also equality when $3\mid m(m-1)$. If $3\mid m$ the stronger bound follows from [(425)](leading.md#what-a-nonzero-correction-would-require), which only needs the unit property for that product. For $\rho\ge1$ the [digit sum test (368)](weights.md#a-uniform-interval-for-the-roots) leaves $m-2i=0$ for even $m$ and at most $1,3$ for odd $m$, since $(3^j-1)/2>j$ for $j\ge2$. Moving from $1$ to $3$ lowers the digit sum of $i$ by at most one. A tie requires $\rho=1$ and $3\nmid(m-1)/2$.
@@ -162,7 +162,7 @@ $$
 \chi_0&=(t+4)r^2,\qquad V_0=(J_2-J_2|_{m=0})/m,\\
 U&=\big((\chi_0-3)J_1-r(\chi_0-9)J_2\big)/(3m).
 \end{aligned}
-\tag{436}
+\qquad\text{(436)}
 $$
 
 Both are polynomials, and $U=0$ is necessary. The columns give lower bounds for the valuations of the coefficients of $h^j$. An unstarred bound is exact. See [the computation](#reproducing-the-calculation) for the coefficient test.
@@ -216,7 +216,7 @@ $$
 \widehat F|_{m=1}&=-3tr^2\big((t-1)r^2-(t+2)x+3\big)g^2,\\
 \widehat V|_{m=1}&=135t(t+2)r^2 Q_0 x g^2 .
 \end{aligned}
-\tag{437}
+\qquad\text{(437)}
 $$
 
 Subtract these values and divide each difference by $m-1$. The first quotient reduces to $x^5$ in the residue field, the second has valuation at least three. Since $m>1$, $\widehat F=0$ gives $1+2\rho+2\nu(g)=\nu(m-1)$. Thus the second value in (437) has valuation $2+\nu(m-1)$, too small for $\widehat V=0$.
@@ -230,7 +230,7 @@ At $\rho=1$ start from the lowest power of $r$ in (435). At $\rho=1/2$ start fro
 $$
 a_{ji}=\frac{3^i\prod_{k=1}^i(m-2k+1)(t+3-6k+2j)}{(2i+1)!},
 \qquad H_j=F_j+2\zeta F'_j .
-\tag{438}
+\qquad\text{(438)}
 $$
 
 * At $\rho=1/2$, $m$ has residue two. Divide by $(-r)^m$, set $z_\ast=3/r^2$ and use
@@ -239,7 +239,7 @@ $$
 a_{ji}=\frac{\prod_{b=0}^{2i-1}(m-b)}
 {2^i i!\prod_{k=1}^i(6k-3-2d+2j)},\qquad
 H_j=mF_j-2\zeta F'_j .
-\tag{439}
+\qquad\text{(439)}
 $$
 
 These are finite sums at the original integers. In both cases $F_0(z_\ast)=0$ and the logarithmic derivative $r\Pi' _ {m,k_1}/\Pi_{m,k_1}$ equals $H_1(z_\ast)/F_1(z_\ast)$ wherever defined.
@@ -256,7 +256,7 @@ $$
 (438),\ a=2 &1+\zeta&1-\zeta\\
 (439),\ a=2 &1-\zeta&1+\zeta
 \end{array}
-\tag{440}
+\qquad\text{(440)}
 $$
 
 In particular $F_1(z_\ast)$ is a unit. If $l_0=0$, (430) would force $\lambda=0$, so we may use $h$. In rows one and three iterate $\zeta\mapsto\zeta+F_0(\zeta)$ starting at one. Its divided difference is divisible by three. This gives a unique root in the unit disk even in a complete extension field, and constructs it as a series in $T,M$. Reverse the signs for row two.
@@ -269,7 +269,7 @@ Using $\Pi' _ {m,k_1}=-m\Pi_{m-1,k_1}$, (430) gives
 
 $$
 x=rh/3=3z_\ast-\frac{(9z_\ast-1)H_1(z_\ast)}{(t+2)F_1(z_\ast)}.
-\tag{441}
+\qquad\text{(441)}
 $$
 
 For $m\equiv2\bmod3$ one has $z_\ast\equiv x\equiv-1$ and $h$ is a unit. At this endpoint the terms of $J_2$ in columns zero, two and three start with coefficients $-27,27,9r$ and all other coefficients have valuation greater than three. Thus $J_2/27$ reduces to $-1+h^2(1+x)=-1$.
@@ -279,7 +279,7 @@ For $3\mid m$ substitute $r=3\sqrt{z_\ast},\ h=x/\sqrt{z_\ast}$ into $P=U,J_2,F$
 $$
 \frac{1}{3^4}(U^\circ,J_2^\circ,F^\circ)
 \equiv(1-M,\ T^2-T,\ M^2-T^2)\pmod3 .
-\tag{442}
+\qquad\text{(442)}
 $$
 
 Thus $T\equiv M\equiv1$, with invertible Jacobian of the first two equations. At the exact point $T=M=1$ we have $t=2,m=3,d=2$. The values $r=3,\ h=-1$ satisfy (438), (441) and all three equations. Uniqueness leaves only this point, contrary to $m\ge5t+1$.
@@ -291,7 +291,7 @@ Here $m=3M+2$. Use (439) and
 $$
 s=r^2=3/z_\ast,\qquad
 x=h/r=1-\frac{(3-z_\ast)H_1(z_\ast)}{(t+2)F_1(z_\ast)}.
-\tag{443}
+\qquad\text{(443)}
 $$
 
 Write $a_\ast=F/r,\ b_\ast=J_1/r,\ c_\ast=J_2$ evaluated at $h=rx,\ r^2=s$. By parity they belong to $\mathbb Z_3\langle T,M\rangle$. Testing finitely many residues alone encounters an entire line of common zeros.
@@ -325,7 +325,7 @@ $$
 \frac{1}{T+M+1}
 \left(\frac{a_\ast}{3^6},\frac{b_\ast+c_\ast}{3^8},
 \frac{b_\ast+3a_\ast}{3^8}\right).
-\tag{444}
+\qquad\text{(444)}
 $$
 
 Divisibility by powers of three is checked at finite precision. For the linear factor Lemma 167 is essential. The remainder at $T=-M-1$ vanishes identically as a series, since otherwise its lowest nonzero term would dominate for $M$ sufficiently small and nonzero. Divide by the monic factor at every precision to obtain restricted series for all three quotients. At the original integers $t+m+2>0$, so the three quotients must vanish.
@@ -338,7 +338,7 @@ R_1&\equiv -T^2-T+M^2,\\
 R_2&\equiv -T^2M+TM^2+TM-M^3+M^2-M,\\
 R_3&\equiv -T^3-T^2M-T^2-TM+M^2\pmod3 .
 \end{aligned}
-\tag{445}
+\qquad\text{(445)}
 $$
 
 Since $T,M\in\mathbb Z_3$, $T\equiv1$ would give $M^2\equiv2$, impossible. The only remaining pairs modulo three are $(0,0),(-1,0)$. At the first the linear terms of $R_1,R_2$ are $-T,-M$, giving uniqueness.
@@ -351,7 +351,7 @@ R_1/9&\equiv X+Y^2-Y,\\
 R_2/27&\equiv X-Y^3-Y^2+Y,\\
 R_3/9&\equiv -X+Y^2-Y\pmod3 .
 \end{aligned}
-\tag{446}
+\qquad\text{(446)}
 $$
 
 Vanishing forces $X\equiv Y^2-Y\equiv Y^3\equiv0$. The Jacobian of the first and third rows in $X,Y$ is invertible at zero.
@@ -373,7 +373,7 @@ Let $\mathcal R$ be the resultant in $u$ of $q_v,q_u$ on $v=ru+c$, both taken as
 
 $$
 z_\ast^3\mathcal R/9\equiv-(T-M)^2\pmod3 .
-\tag{447}
+\qquad\text{(447)}
 $$
 
 Now $T=fN/3,\ M=f((2f+1)N-2)/3$, hence $T-M\equiv2f/3\ne0$. In particular $\xi$ is nonzero at every critical point. There are at most four such points. For $C\ne0$ eliminate $v=C/(2u)$ to obtain $4u^2(3u^2+4\lambda u+B)=C^2$. For $C=0$ use the two axes. The pairs $(s_i,\xi_i)=(S(p_i),\xi(p_i))$ are distinct since we can recover $u,v$ with $\xi_i\ne0$.
@@ -398,7 +398,7 @@ In (429) put $\omega=r(\sqrt\Delta-1)-c\chi+C\chi^2/2$, so $Z_\ast=\sqrt\Delta W
 $$
 \binom{D-j}a(-C)^a\binom{m-s}p
 [\chi^n]\omega^p\Delta^{((t+2w)/3-i)/2} .
-\tag{448}
+\qquad\text{(448)}
 $$
 
 Sum for $a,p\ge0,\ p\le n$. Compute the powers by $\Delta(\Delta^e)'=e\Delta'\Delta^e$. In the recurrence [(361)](weights.md#one-or-two-linear-conditions) each step multiplies all existing values by the denominator for the new value. Call the cleared rows $v_i+E b_i$. With
@@ -419,7 +419,7 @@ b_3v_4-v_3b_4&=K m(m-3)(m-2)L Q_0^3 F/157464,\\
 b_3v_5-v_3b_5&=-K(m-4)(t+1)L'Q_0 J_1/7085880,\\
 b_3v_6-v_3b_6&=-K(m-4)(m-3)L'Q_0^2 J_2/2361960 .
 \end{aligned}
-\tag{449}
+\qquad\text{(449)}
 $$
 
 All the factors removed are nonzero by $m\ge5t+1,\ t\ge2,\ rQ_0\ne0$. Exact division produces the integral polynomials. The program tests (432), the identities at $m=0,1$, $h=r$, the point of (442), divisibility in Lemma 167 and the two centers after (446).

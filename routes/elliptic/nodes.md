@@ -17,15 +17,17 @@ J(z,q)&=j,\quad \deg q=2n,\quad \deg z=dn,\quad d\ge3\text{ odd},\\
 N=[M:\mathbb C(z,q)]=\sum_i d_i,\qquad 2\le l\le4,\\
 d_i&=d/(2f_i+1),\qquad f_i\in\mathbb Z_{\ge0},\qquad \max_i f_i>0 .
 \end{aligned}
-\tag{617}
+\qquad\text{(617)}
 $$
 
 Call a pole of order $d$ maximal. Take [the polynomial](../curves/differentials.md#a-polynomial-space-on-the-plane) $H\in M$ with $q$ first. Since it vanishes at the poles of $z$, it is nonconstant. Write
 
 $$
+\begin{gathered}
 H\thinspace dz\text{ nowhere zero and regular on } C',\quad
-G=1/H,\qquad b=\deg H>0,\qquad K=d+1 .
-\tag{618}
+G=1/H,\quad b=\deg H>0,\quad K=d+1 . \\
+\text{(618)}
+\end{gathered}
 $$
 
 ## Passing to the central fiber
@@ -34,7 +36,7 @@ Introduce
 
 $$
 q=\varepsilon^{-2},\qquad v=\varepsilon^d z .
-\tag{619}
+\qquad\text{(619)}
 $$
 
 Normalize $\mathbb P^1_v\times\mathbb A^1_\varepsilon$ in $M(\varepsilon)$ and work near $\varepsilon=0$. Denote the resulting finite cover by $\mathcal C$. The extension of $M$ is quadratic since $\mathbb C(q)$ is algebraically closed in $M$. The involution $\iota$ taking $\varepsilon$ to $-\varepsilon$ covers $v\mapsto-v$.
@@ -43,7 +45,7 @@ Normalize $\mathbb P^1_v\times\mathbb A^1_\varepsilon$ in $M(\varepsilon)$ and w
 
 $$
 \mathbb C[[\varepsilon,U,V]]/(UV-\varepsilon^m)
-\tag{620}
+\qquad\text{(620)}
 $$
 
 with the same integer $m>0$. Use $V=0$ for $A$ and $U=0$ for $B$. We call $m$ the thickness of the node.
@@ -74,7 +76,7 @@ $$
 
 A blowup adds one component of multiplicity one at each such point, two at each end of the chain. In the $w$ chart use $s=w(t/w)^2$. All intersections are transverse. Intersection with the full fiber gives self-intersection $-2$ for each component. The quotient resolution has function field $M$ and is relatively minimal. [Uniqueness for positive genus](#minmodel) identifies it with the minimal regular model here.
 
-Use [Schütt and Shioda](../curves/differentials.md#ellipticsurfaces). Figure 4 identifies type $I_m^\ast$. In the short minimal Weierstrass equation, Table 1 gives orders $2,m+6$ for $a_4,\Delta$. Thus $\operatorname{ord}_\infty\mathfrak j=3\cdot2-(m+6)=-m$ by §2.6. The surface is dominated by a plane, hence rational by [Castelnuovo's criterion in characteristic zero](#rationality5). Take the relatively minimal elliptic surface over $\mathbb P^1_q$ with one [rational pole](../curves/genus.md#statement-and-implications) as zero section. Its Néron–Severi lattice has rank ten and determinant $-1$ by §8.8. The zero section, general fiber and the $m+4$ components at infinity away from the zero section give independent classes by Proposition 6.6. Hence $m+6\le10$.
+Use [Schütt and Shioda](../curves/differentials.md#ellipticsurfaces). Figure 4 identifies type $I_m^\ast$. In the short minimal Weierstrass equation, Table 1 gives orders $2,m+6$ for $a_4,\Delta$. Thus $\mathop{\mathrm{ord}}\nolimits_\infty\mathfrak j=3\cdot2-(m+6)=-m$ by §2.6. The surface is dominated by a plane, hence rational by [Castelnuovo's criterion in characteristic zero](#rationality5). Take the relatively minimal elliptic surface over $\mathbb P^1_q$ with one [rational pole](../curves/genus.md#statement-and-implications) as zero section. Its Néron–Severi lattice has rank ten and determinant $-1$ by §8.8. The zero section, general fiber and the $m+4$ components at infinity away from the zero section give independent classes by Proposition 6.6. Hence $m+6\le10$.
 
 Equality leaves no other reducible fiber. The zero section meets a multiplicity-one component. The remaining eight give the negative Cartan matrix of $D_8$ of determinant four. Their classes are orthogonal to the zero section and general fiber, which give a block of determinant $-1$. This sublattice therefore has index two. Theorem 6.3 identifies the quotient with the group of rational points.
 
@@ -85,18 +87,18 @@ Write $N_A,N_B$ for the degrees of $v$ and $l_A,l_B$ for the numbers of poles on
 $$
 N_A+N_B=N,\qquad l_A+l_B=l,\qquad
 2a\le N_A+l_A,\quad 2c\le N_B+l_B .
-\tag{621}
+\qquad\text{(621)}
 $$
 
 **Lemma 229.** The generic direction at infinity of the input plane specializes via (619) to one node. The two square root choices exchange the nodes. With $\varepsilon=T^n$ put
 
 $$
 \begin{aligned}
-\alpha&=\operatorname{ord}_T(U)/n,\qquad
-\beta=\operatorname{ord}_T(V)/n,\\
+\alpha&=\mathop{\mathrm{ord}}\nolimits_T(U)/n,\qquad
+\beta=\mathop{\mathrm{ord}}\nolimits_T(V)/n,\\
 \alpha,\beta&>0,\quad\alpha+\beta=m,\qquad \Delta_0=n-b-2\ge0 .
 \end{aligned}
-\tag{622}
+\qquad\text{(622)}
 $$
 
 For $r$ the reduced denominator of $\alpha$, a least weight $L$ and a root multiplicity $M_0\ge0$ defined below satisfy
@@ -106,7 +108,7 @@ $$
 K+b/n&\le L+M_0\Delta_0/n,\quad L\le\min(a\alpha,c\beta),\\
 M_0&\le\left\lfloor\frac{L/\alpha+L/\beta}{r}\right\rfloor .
 \end{aligned}
-\tag{623}
+\qquad\text{(623)}
 $$
 
 ### Extending the differential
@@ -117,7 +119,7 @@ $$
 \eta=\varepsilon^{-1}H\thinspace dz,\qquad
 \mathcal D R=\frac{dR}{\eta}=\frac{\varepsilon J(R,q)}{jH},
 \qquad \mathcal Dv=\varepsilon^K G .
-\tag{624}
+\qquad\text{(624)}
 $$
 
 At smooth points of the central fiber $\eta$ extends as a regular relative differential without zeros. At (620) it has the form $h\thinspace dU/U=-h\thinspace dV/V$ for a unit $h$. To see this, there are no zeros or poles on the generic curve. At a pole on each component write $s=z^{-1/d_i}=\varepsilon^{2f_i+1}\xi$ and $H\thinspace dz=h_i(s,q)\thinspace ds$. By [Theorem 113](../curves/differentials.md#recovering-an-exact-degree-from-a-period),
@@ -125,7 +127,7 @@ At smooth points of the central fiber $\eta$ extends as a regular relative diffe
 $$
 \eta=\varepsilon^{2f_i} h_i(\varepsilon^{2f_i+1}\xi,\varepsilon^{-2})\thinspace d\xi,
 \qquad \deg_q h_i(0,q)=f_i .
-\tag{625}
+\qquad\text{(625)}
 $$
 
 At $\xi=0$ this coefficient has order zero in $\varepsilon$. Locally its divisor could only be supported on the special fiber, so its order on that component is zero too. At a node use continuous relative differentials. Completing the finite presentation gives generators $dU,dV$ with relation $V\thinspace dU+U\thinspace dV=0$. Off the closed point $dU/U=-dV/V$ generates. Height-one primes of the completion contract to points of height at most one by flatness. Thus both the ratio and its inverse are regular in codimension one, hence regular by normality of (620).
@@ -134,8 +136,8 @@ Use $x=T_0^{-1},\ y=\zeta T_0^{-1}$ with $\zeta$ transcendental and coefficients
 
 $$
 \mathcal D=\frac{\varepsilon J(\zeta,q)}{jH}\partial_\zeta,
-\qquad \operatorname{ord}_T(\mathcal D R)\ge\operatorname{ord}_T R-\Delta_0 .
-\tag{626}
+\qquad \mathop{\mathrm{ord}}\nolimits_T(\mathcal D R)\ge\mathop{\mathrm{ord}}\nolimits_T R-\Delta_0 .
+\qquad\text{(626)}
 $$
 
 Indeed $q,\zeta$ are algebraically independent, and adjoining the input functions and $\varepsilon$ gives a finite separable extension of $\mathbb C(q,\zeta)$. The derivation at fixed $q$ is determined by its value on $\zeta$. Now $J(y/x,q)=-(xq_x+yq_y)/x^2$ has degree $2n-2$, and coefficient differentiation does not lower order. This gives continuity in the valuation. At a closed center the identity extends to the completed local ring after substitution, since high powers of its maximal ideal map to series of arbitrarily high order.
@@ -151,7 +153,7 @@ Equation (620) gives the assertions about $\alpha,\beta$. Use $\mathcal D U=U/h$
 $$
 h\mathcal Dv=\sum_{i\ge1}A_i(\varepsilon)U^i+
 \sum_{j'\ge1}B_{j'}(\varepsilon)V^{j'} .
-\tag{627}
+\qquad\text{(627)}
 $$
 
 The first indices with nonzero constant coefficients are $a,c$. Substitute $U=\varepsilon^\alpha Z,\ V=\varepsilon^\beta/Z$ and let $L$ be the least exponent of $\varepsilon$ with Laurent coefficient $F(Z)\ne0$. Each exponent has only finitely many contributions, and the two sums use disjoint signs of the $Z$ exponent. Thus $L\le\min(a\alpha,c\beta)$. The exponents $i$ in $F$ satisfy
@@ -179,7 +181,7 @@ With $p_0$ as origin, $p_1$ is of order two. The involution of $X$ is inversion,
 $$
 Y^2=X(X^2+A(q)X+B(q)),\qquad
 \deg A\le1,\quad\deg B\le2,\quad X(p_1)=0 .
-\tag{628}
+\qquad\text{(628)}
 $$
 
 Here $A(q),B(q)$ denote coefficients. Translating to a short Weierstrass equation gives
@@ -194,7 +196,7 @@ On the input plane we now obtain the impossible identity
 
 $$
 X=\text{nonzero constant}\cdot H^2 .
-\tag{629}
+\qquad\text{(629)}
 $$
 
 Indeed on the general curve $X$ vanishes only at $p_1$ and $H$ vanishes only at poles of $z$. Every prime zero of either polynomial on the plane is therefore vertical, in some $q=\lambda$. Pass to the closure of its image in the finite normalization of $\mathbb P^1_z\times\mathbb A^1_q$ in $M$. The constant Jacobian ensures that $z$ varies on it, so the closure covers the sphere. The order of $q-\lambda$ is one on the plane and hence also at the image divisor. Thus all orders of functions in $M$ are preserved. Above $z=\infty$ the image meets one of the two [pole charts (256)](../curves/differentials.md#why-a-single-parameter-works-at-a-pole). At $p_0$, with $s=z^{-1/d}$, both $s^2 X$ and $H/s^{d+1}$ are units. No vertical zero can go there.
@@ -216,20 +218,20 @@ $$
 \alpha&=\beta=1/2,\qquad D_0=2t+1=\min(a,c)=2L=M_0,\\
 n&=2k,\qquad k\ge(D_0+1)b+2D_0 .
 \end{aligned}
-\tag{630}
+\qquad\text{(630)}
 $$
 
 As $0<\alpha<1$, the denominator $r$ is at least two. We have $L\le\alpha\beta(a+c)$ and $M_0\le(a+c)/r$. For $r=3$ use $\alpha\beta=2/9$ and for $r\ge4$ use $\alpha\beta\le1/4$. At least one pole has order at most $d/3$, so in both cases (621)–(623) give
 
 $$
 d+1<(\alpha\beta+1/r)(a+c)
-\le(5/9)(5d/3+2)<d+1 .
+\le(5/9)(5d/3+2)\lt d+1 .
 $$
 
 Hence $r=2$, both orders are $1/2$ and $n=2k$. Then
 
 $$
-d+1<L+M_0\le3L\le\tfrac32\min(a,c).
+d+1\lt L+M_0\le3L\le\tfrac32\min(a,c).
 $$
 
 By (621), a side with just one pole would give an upper bound $(d+1)/2$ for its branch order. A side with no maximal pole would give $d/3+1$. Both are impossible. A pole of order at most $d/5$ would give $d\ge5$ and $\min(a,c)\le3d/5+1$, again impossible. Thus the smaller order is $t=d/3$ and occurs, giving $\min(a,c)\le2t+1$. The integers $M_0\le2L\le2t+1$ must both reach $2t+1$ by the strict inequality. Substitution into (623) gives the bound on $k$.
@@ -243,7 +245,7 @@ $$
 \varepsilon R_A&=\lambda_A U+O((U,V)^2),\\
 \varepsilon R_B&=\lambda_B V+O((U,V)^2),\qquad\lambda_A\lambda_B\ne0 .
 \end{aligned}
-\tag{631}
+\qquad\text{(631)}
 $$
 
 Choose a maximal pole on each side, $p_A,p_B$, and denote the others by $p' _ A,p' _ B$. Use [the quartic construction through (550)](quartic.md#a-double-cover-with-bounded-coefficients). Only the later argument about the two signs there uses connectedness. Equations [(306), (317)](../curves/restriction.md#what-is-being-extended) and [(310)](../curves/restriction.md#recovering-growth-from-either-expansion) lift the two pole spaces for $p_A+p_B$ and twice that divisor into $A _ {1/d},A _ {2/d}$. Extra polar terms at the other poles have constant coefficients, so vanishing on one general curve suffices. We get simple and double poles for $X,Y$ at the selected points only, with respective signs $+1,-1$ for $Y/X^2$ and
@@ -253,7 +255,7 @@ $$
 Y^2=F(X,q)&=X^4+c_3 X^3+c_2 X^2+c_1 X+c_0\\
 &\quad+q(b_2 X^2+b_1 X+b_0)+\delta q^2 .
 \end{aligned}
-\tag{632}
+\qquad\text{(632)}
 $$
 
 The differential $dX/Y$ is regular and nowhere zero on the general curve. At $p_A$ the leading coefficients of $X,Y$ and $h_i(0,q)$ in (625) are constants, so $dX/(H\thinspace dz)=\kappa Y$ with $\kappa\in\mathbb C^\times$.
@@ -271,7 +273,7 @@ By [(310)](../curves/restriction.md#recovering-growth-from-either-expansion) the
 $$
 R_A=\frac{Y+Y_A}{X-X_A}+X,\qquad
 R_B=\frac{Y+Y_B}{X-X_B}-X.
-\tag{633}
+\qquad\text{(633)}
 $$
 
 On the general curve a quotient $R=(Y+Y_i)/(X-X_i)$ can have poles only at $p_A,p_B,p'_i$. As in [the vertical argument for (607)](sections.md#the-lower-bound-from-three-quotients),
@@ -292,14 +294,14 @@ $$
 W&=R_A-\sigma R_B,\qquad \sigma=\lambda_A Z_0^2/\lambda_B,\\
 \tau W&=\lambda_A Z-\sigma\lambda_B/Z+O(\tau).
 \end{aligned}
-\tag{634}
+\qquad\text{(634)}
 $$
 
 The constant term in $\tau$ has a simple zero at $Z_0$. We may use $\tau,\tau W$ as formal coordinates in place of $\tau,Z-Z_0$. Since $\mathcal D=h^{-1} Z\partial_Z$ at fixed $\tau$, $\mathcal D(\tau W)$ is a unit. Equations (624) and (631) yield
 
 $$
-\deg J(W,q)=3k+b,\qquad -b\le w=\deg W<k .
-\tag{635}
+\deg J(W,q)=3k+b,\qquad -b\le w=\deg W\lt k .
+\qquad\text{(635)}
 $$
 
 Indeed $HW$ is a nonzero polynomial and $\tau W$ specializes to zero. If $w=0$ with constant input leading term, subtract it from both $W$ and $R_A$ and recalculate $w$. Since $\varepsilon=UV$, this leaves the linear terms of (631) unchanged. Equations (634) and (635) still hold.
@@ -310,7 +312,7 @@ $$
 G=\tau^{-(2D_0-1)}
 \sum_{i,l\ge0}g_{il}(\tau W)^i\tau^l,\qquad
 \min\lbrace i:g_{i0}\ne0\rbrace=D_0 .
-\tag{636}
+\qquad\text{(636)}
 $$
 
 Expand before substituting the input. The greatest degree before cancellation is
@@ -331,7 +333,7 @@ $$
 -b&\ge (D_0-1)k+D_0 w-p(k+w-b-2)\\
 &\ge\tfrac12(D_0-1)k+\tfrac12(D_0+1)w>0 .
 \end{aligned}
-\tag{637}
+\qquad\text{(637)}
 $$
 
 Here $D_0\ge3,\ w\ge-b$ and $k\ge(D_0+1)b+2D_0$. This contradiction excludes thickness one and proves Theorem 226.
@@ -342,7 +344,7 @@ Here $D_0\ge3,\ w\ge-b$ and $k\ge(D_0+1)b+2D_0$. This contradiction excludes thi
 
 $$
 V=p(x)+\phi(x)y,\quad q=x^2V^2+2\beta V-x,\quad Y=\beta+x^2 V .
-\tag{638}
+\qquad\text{(638)}
 $$
 
 The general curve of $q$ has genus one and its invariant has a pole of order three at infinity. For $p=0,\ \phi=(x^3-2\beta^2)^2$ there are no affine critical points. Yet for **every** choice of $p,\phi$ even a rational mate $P$ with $J(P,q)=1$ is impossible.
@@ -353,7 +355,7 @@ A mate would give $dP=dx/(2\phi Y)$ over $K_0$. Writing $P=A(x)+YB(x)$ with $A,B
 
 $$
 A'=0,\qquad 2F B'+F'B=1/\phi .
-\tag{639}
+\qquad\text{(639)}
 $$
 
 At a finite pole of $B$ of order $k>0$ over $\overline K_0$, the left side of the second equation has order of pole $k+1$ where $F\ne0$, and $k$ at a simple root of $F$ since $1-2k\ne0$. Thus the reduced denominator of $B$ has degree at most $\deg\phi$. For $u$ the numerator degree minus the denominator degree, the leading coefficient at infinity has factor $2u+3\ne0$. Consequently $u=-\deg\phi-2$, impossible.

@@ -11,7 +11,7 @@ There are three useful precedents. [Neumann and Norbury, Theorem 1.4](#nnvan), d
 Let $P,H\in\mathbb C[x,y]$, $d=\deg P\ge2$, $D=J(P,-)$ and $C_t=\lbrace P=t\rbrace$. Assume that $P$ has only finitely many affine critical points. In [general coordinates](paths.md#choosing-the-endpoints) take $P$ monic of degree $d$ in $y$, using a diagonal change of determinant one to normalize the leading coefficient. Write
 
 $$
-\Delta(x,t)=\operatorname{disc}_y(P(x,y)-t)
+\Delta(x,t)=\mathop{\mathrm{disc}}\nolimits_y(P(x,y)-t)
 =\sum_{j=0}^l\Delta_j(t)x^j,\qquad \Delta_l\ne0 .
 $$
 
@@ -21,21 +21,21 @@ At $a\in\Sigma$ put $T=t-a$. At each affine critical point $(x_0,y_0)$ above $a$
 
 $$
 DR=H,\qquad R\in\mathbb C[\negthinspace[x-x_0,y-y_0]\negthinspace] .
-\tag{1154}
+\qquad\text{(1154)}
 $$
 
 At infinity put $z=1/x$, $w=y/x$, and
 
 $$
 G=z^d(P(1/z,w/z)-a-T),\qquad U=z^{d-3} H(1/z,w/z).
-\tag{1152}
+\qquad\text{(1152)}
 $$
 
 Every point at infinity occurs in this chart. At a root $b$ of $P_d(1,w)$, form the monic factor $G_b$ consisting of the roots near $b$. Its coefficients are holomorphic by the contour formulas for power sums. Write
 
 $$
-\operatorname{disc}_w G_b=z^{m_b}u_b(z,T),\qquad u_b(0,T)\not\equiv0.
-\tag{1153}
+\mathop{\mathrm{disc}}\nolimits_w G_b=z^{m_b}u_b(z,T),\qquad u_b(0,T)\not\equiv0.
+\qquad\text{(1153)}
 $$
 
 Different factors have unit resultants, and the discriminant of $G$ is $z^{d(d-1)}\Delta(1/z,a+T)$. Thus it is enough to select the points with $u_b(0,0)=0$. These are precisely the groups of sheets with moving branch values tending to $z=0$. There can only be such points if $\Delta_l(a)=0$.
@@ -47,7 +47,7 @@ $$
 \mathcal A_{a,b}&=\big(\mathbb C[\negthinspace[z,w-b,T]\negthinspace]/(G)\big)[1/z],\\
 V_G R&=U,\qquad V_G=G_w\partial_z-G_z\partial_w,\quad R\in\mathcal A_{a,b}.
 \end{aligned}
-\tag{1155}
+\qquad\text{(1155)}
 $$
 
 Complete **before** inverting $z$. A solution has a finite bound on the order of the pole in $z$. Negative powers of $T$ have not been allowed.
@@ -57,7 +57,7 @@ Complete **before** inverting $z$. A solution has a finite bound on the order of
 $$
 \lbrace A\in\mathbb C[t]:A(P)H\in D\mathbb C[x,y]\rbrace
 =\left(\prod_{a\in\Sigma}(t-a)^{\max_b k_{a,b}}\right),
-\tag{1156}
+\qquad\text{(1156)}
 $$
 
 with empty maximum zero. The test involves finitely many **points**. Formal solvability at one point is still a condition on infinitely many coefficients.
@@ -69,7 +69,7 @@ Take a small closed disc $B_a$ at each exceptional value, put $Y_a=P^{-1}(B_a)$ 
 $$
 W_a=\ker(H_1(C_t,\mathbb Z)\to H_1(Y_a,\mathbb Z)),\qquad
 H_1(C_\ast,\mathbb Z)=\bigoplus_{a\in\Sigma} W_a .
-\tag{1157}
+\qquad\text{(1157)}
 $$
 
 This is the homological statement in [Neumann and Norbury](#nnvan). It need not identify each kernel with the image of one minus monodromy. For a direct argument, retract the plane of values to the discs and tree and lift outside the discs by local triviality. Apply Mayer–Vietoris to the inverse images of the tree and discs with collars. Since the source plane is contractible, the sum of the first homologies of the attaching fibers maps isomorphically to the sum of those of $C_\ast$ and the $Y_a$. Take the kernel of projection onto the terms for $Y_a$.
@@ -86,7 +86,7 @@ For the affine case take $z=x-x_0,w=y-y_0,b=0$, $G=P-a-T$ in the translated coor
 
 $$
 \omega_H=-H\thinspace dx/P_y=U\thinspace dz/G_w,\qquad dR=(V_G R)\thinspace dz/G_w .
-\tag{1159}
+\qquad\text{(1159)}
 $$
 
 Use the full $G$ in the derivative even when working on one factor.
@@ -95,7 +95,7 @@ Use the full $G$ in the derivative even when working on one factor.
 
 $$
 |U-V_G R_N|\le C_N |z|^{-m-1}(|z|+|T|)^N .
-\tag{1160}
+\qquad\text{(1160)}
 $$
 
 Indeed the analytic remainder of $z^{m+1}(U-V_G R_N)$ upon division by the factor has vanishing terms below order $N$. All these remainders are defined on a common small polydisc by monic polynomial division. No convergence of $R$ is needed.
@@ -104,7 +104,7 @@ Indeed the analytic remainder of $z^{m+1}(U-V_G R_N)$ upon division by the facto
 
 $$
 |\beta_i|\le C|\sigma|,\qquad
-|\operatorname{Re}(\beta_i-\beta_j)|\ge c|\sigma|^L\quad(i\ne j)
+|\mathop{\mathrm{Re}}\nolimits(\beta_i-\beta_j)|\ge c|\sigma|^L\quad(i\ne j)
 $$
 
 with $L\ge1$. From height $2(C+1)|\sigma|$ run horizontally and then vertically to circles of radius $c'|\sigma|^L$ about the values, taking $c'$ small. The corresponding meridians generate the fundamental group of the punctured disc with these values removed. They have length $O(|\sigma|)$, and on them
@@ -112,7 +112,7 @@ with $L\ge1$. From height $2(C+1)|\sigma|$ run horizontally and then vertically 
 $$
 c'|\sigma|^L\le |z|\le C'|\sigma|,\qquad
 |G_w|^{-1}=O(|\sigma|^{-A})
-\tag{1162}
+\qquad\text{(1162)}
 $$
 
 for some $A$. To see the latter inequality use the discriminant. Up to a unit it is a product of the nearby factors with multiplicities. All roots of the monic polynomial stay bounded and the product of the values of $G_w$ on them gives the discriminant up to sign.
@@ -121,7 +121,7 @@ Perturb loops away from the preimages of the marked values. A finite set of gene
 
 $$
 O_N\big(|\sigma|^{N+1-(m+1)L-A}\big).
-\tag{1163}
+\qquad\text{(1163)}
 $$
 
 The period vector $p(\sigma)$ is multivalued holomorphic. Near any nonzero parameter, one can fix the projected paths avoiding the moving branch values and lift holomorphically. If $M$ is the monodromy, choose a complex matrix $B$ with $\exp(2\pi i B)=M$. Then $\exp(-B\log\sigma)p(\sigma)$ is single-valued and holomorphic. The matrix factor grows at most as a fixed negative power on one turn. The sector bounds make the product vanish to every order at zero. Removable singularities and the identity theorem give zero. For comparison with the treatment of cycles and half-cycles for a boundary singularity see [Kourliouros, §§1–2](#kourboundary).
@@ -141,8 +141,8 @@ Given a rational solution, subtract its local principal part to get (1154) at ea
 **Proposition 416.** Given a global rational solution, let $E$ run through connected components of the selected outer piece at $(a,b)$ on a nearby general fiber. Let $I(E)$ collect the labels on its outer circle. Use pole order zero for a regular difference. Then
 
 $$
-k_{a,b}=\max_E\max_{i,j\in I(E)}\operatorname{pole}_0(B_i-B_j).
-\tag{1164}
+k_{a,b}=\max_E\max_{i,j\in I(E)}\mathop{\mathrm{pole}}\nolimits_0(B_i-B_j).
+\qquad\text{(1164)}
 $$
 
 The minimum also has a convergent solution in the localized analytic ring. This assertion assumes a rational primitive.

@@ -7,9 +7,11 @@ For a dominant complex polynomial pair with connected general fiber in the state
 Use the same elliptic pencil as in [the four-point argument](chebyshev.md),
 
 $$
+\begin{gathered}
 f(U)=U(U-3/4)^2,\qquad e=16(f(U)-W^2),\qquad
-E_c:\ W^2=f(U)-c/16 .
-\tag{1315}
+E_c:\ W^2=f(U)-c/16 . \\
+\text{(1315)}
+\end{gathered}
 $$
 
 Include the origin $O$ at infinity. The symbol $[m]$ on the plane denotes the rational map preserving $c$ induced by multiplication by $m$ on the smooth fibers. Let $F=(P,Q)$ be **any dominant complex polynomial pair** for which $H=e(F)$ has connected general fiber. Write $C_c$ for its smooth completion and $\phi_c:C_c\to E_c$ for the induced map.
@@ -19,14 +21,14 @@ Include the origin $O$ at infinity. The symbol $[m]$ on the plane denotes the ra
 $$
 \phi_{c\ast} H_1(C_c,\mathbb Z)=kH_1(E_c,\mathbb Z),
 \qquad k\in\lbrace1,2\rbrace.
-\tag{1316}
+\qquad\text{(1316)}
 $$
 
 The case $k=2$ occurs precisely when there is a polynomial pair $\psi=(R,S)$ with
 
 $$
 F=[2]\psi,\qquad S\mid 3(R-1/4)(R-3/4).
-\tag{1317}
+\qquad\text{(1317)}
 $$
 
 Then $H$ or $H-1$ has a repeated factor, and $J(F)$ has a zero. An example below shows that this case occurs. In particular, isolated critical points of $H$ suffice for $k=1$. This controls homology of completed fibers. [Theorem 477](chebyshev.md) controls the fundamental group of affine fibers under the Keller hypothesis.
@@ -40,7 +42,7 @@ Resolve the pencil, its boundary and the map to the cubic family. On a cofinite 
 $$
 T_i\alpha_i=\alpha_i,\qquad
 T_i\alpha_{1-i}=\alpha_{1-i}\pm\alpha_i,\qquad i=0,1 .
-\tag{1318}
+\qquad\text{(1318)}
 $$
 
 The image is stable under both. Subtract a vector $(a,b)$ from its transforms to obtain $(b,0),(0,a)$ up to sign and then the same vectors on the opposite axes. The gcd of all coordinates gives $k$.
@@ -50,14 +52,14 @@ Assume $m\mid k$. Over $X=H^{-1}B$ take the finite étale cover
 $$
 \lbrace(x,Z):x\in X,\ Z\in E_{H(x)},\ [m]Z=F(x)\rbrace
 \longrightarrow X .
-\tag{1319}
+\qquad\text{(1319)}
 $$
 
 Here $x$ is a point of the plane. Multiplication on the proper smooth family is finite étale since on each torus it has finite kernel and differential $m$. Choosing a lift identifies a fiber of (1319) with $A=L/mL$. A loop in one $H$-fiber acts by translation by its image class modulo $m$, hence trivially. The bundle sequence and connectedness give an action through $\pi_1(B)$. Differences transform as torsion points, so on a free system of meridians we have
 
 $$
 z\longmapsto T_i z+v_i,\qquad z\in A .
-\tag{1320}
+\qquad\text{(1320)}
 $$
 
 Choose the two paths of (1318) with detours at any extra excluded points. At these extra points $T_i=1$.
@@ -86,7 +88,7 @@ Set $c=t^{-6}$, $U=1/2+t^{-2}X$, $W=t^{-3}Y$. Then
 
 $$
 16Y^2=16X^3-3t^4 X+t^6/2-1 .
-\tag{1321}
+\qquad\text{(1321)}
 $$
 
 At $t=0$ this is a smooth elliptic curve. Thus the sixth power of local monodromy at infinity fixes every torsion point. Just $(\pm1,b)$ for all $b$ modulo $m$ and $(0,1)$ give $2m+1>6$ points of exact order $m$. Their set cannot fit in one orbit. Distinct orbits correspond to distinct points above infinity on the completed normalization. Compare [Bartsch, Lemma 3.2](#barttors), which concerns disjointness from the zero section at prime order.
@@ -102,7 +104,7 @@ For $k=2$ the tangent line formula gives
 $$
 a=\frac{f'(R)}{2S},\qquad
 P=a^2+\tfrac32-2R,\qquad Q=a(R-P)-S .
-\tag{1322}
+\qquad\text{(1322)}
 $$
 
 Thus $a^2$ is polynomial, hence so is $a$ by integral closedness. This gives (1317). Conversely the divisibility makes (1322) polynomial and the factorization forces $k=2$.
@@ -111,7 +113,7 @@ Along any prime of the nonconstant $S$, the value of $R$ equals $1/4$ or $3/4$. 
 
 $$
 J(P,Q)=2 J(R,S).
-\tag{1323}
+\qquad\text{(1323)}
 $$
 
 Indeed $dU\wedge dW=de\wedge dU/(32W)$, and multiplication preserves $e$ and multiplies the fiber differential by the integer.

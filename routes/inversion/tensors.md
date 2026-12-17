@@ -31,7 +31,7 @@ We call $H$ a *price* following the manuscript. Prices add on products and do no
 $$
 H\left(\sum_{i=1}^m T_i\right)
 \le \max_i H(T_i)+w(S)\log_2 m .
-\tag{2159}
+\qquad\text{(2159)}
 $$
 
 We put $H(0)=-\infty$. The sum bound entails a cost for remembering which term was used. It is small per copy for a polynomial number of terms in a tensor power.
@@ -59,13 +59,13 @@ P(M)&=H(T(M)).
 \end{aligned}
 $$
 
-At height zero the matrix between the two remaining sites has rank $\operatorname{rank}M$. The price is $W\log\operatorname{rank}M$, since a matrix of rank $r$ and $\Delta_{\lbrace A,B\rbrace}(r)$ restrict to each other. Collapsing the **width** instead gives a diagonal matrix and price $L\log|\operatorname{supp}M|$ when $L>0$. These rank calculations are elementary.
+At height zero the matrix between the two remaining sites has rank $\mathop{\mathrm{rank}}\nolimits M$. The price is $W\log\mathop{\mathrm{rank}}\nolimits M$, since a matrix of rank $r$ and $\Delta_{\lbrace A,B\rbrace}(r)$ restrict to each other. Collapsing the **width** instead gives a diagonal matrix and price $L\log|\mathop{\mathrm{supp}}\nolimits M|$ when $L>0$. These rank calculations are elementary.
 
 **Inputs to the conditional result.** Assume the geometric rules above, with one compatible price on the whole plane. In addition assume [379d, Price on a rectangle](#oa379d) for the full complex character table $C_G=(\chi(g))_{g\in G,\chi\in\widehat G}$ of every finite abelian group, written additively.
 
 $$
 P(C_G)=(L+D)\log |G|.
-\tag{2160}
+\qquad\text{(2160)}
 $$
 
 For comparison, a permutation matrix of size $N$ uses a single label at the four corners, of price $(L+W)\log N$. A permutation of the **rows of a character table** still has the full character table price.
@@ -90,21 +90,21 @@ $$
 &\le a\log\frac{N}{\sum_{y\in Y}s_y^\theta}\\
 &\le \delta(f)\le (L+W)\log\frac NR .
 \end{aligned}
-\tag{2161}
+\qquad\text{(2161)}
 $$
 
 In particular, equality with the full table price detects bijectivity. For $Y$ a coset of a subgroup and all multiplicities equal,
 
 $$
 \delta(f)=(D-L)\log(N/R).
-\tag{2162}
+\qquad\text{(2162)}
 $$
 
 **Proof.** Take $n$ copies, identifying the product with the matrix for $f^n\colon X^n\to G^n$ acting coordinatewise. Partition words in $Y^n$ by the counts $n_y$ of their letters. For one such class write $r$ for the number of words and $s=\prod_y s_y^{n_y}$ for the number of input rows per word. Keep the rows of this class and set all others to zero. The resulting price is at most
 
 $$
 L\log s+a\log r+an\log N .
-\tag{2163}
+\qquad\text{(2163)}
 $$
 
 Indeed, share the word among $A,A'$ and the center $O$, and its preimage number between $A,A'$ alone. Share the column character among $B,B',O$. Each of the two triangles has half perimeter $a$. At $O$ apply the linear functional sending each word and character basis pair to the corresponding character value. The two left sites send the word and preimage number to the prescribed row basis vector. The numbering is independent of the column. The operations also work when $L=0$, since duplicating a basis label at a single site is a local linear map on the basis.
@@ -137,8 +137,8 @@ Finally translate a coset to its subgroup $U$. Restriction from $\widehat G$ ont
 $$
 s_{m,y}=s_{1,\bar y},\qquad
 \frac{R_m}{N_m}=\frac{R_1}{N_1},\qquad
-\operatorname{rank}_{\mathbb C} M_{f_m}=R_m .
-\tag{2164}
+\mathop{\mathrm{rank}}\nolimits_{\mathbb C} M_{f_m}=R_m .
+\qquad\text{(2164)}
 $$
 
 Indeed, any lift $z$ of an input modulo $\pi^m$ can be corrected by $\pi^m v$. The change in output modulo $\pi^{m+1}$ is $\pi^m DF(z)v$. There is exactly one choice of the residue vector $v$ for a prescribed next digit. Each residue output lifts in $q^{2(m-1)}$ ways. This multiplies both $R_1$ and $\sum_{y\in Y_1}s_{1,y}^{\theta}$ by the same factor. Distinct rows of the full character table are orthogonal, since multiplying the character index by a character separating the two elements preserves the sum and multiplies the inner product by a scalar different from one.
@@ -165,7 +165,7 @@ Let $\mathcal P$ be the pointwise supremum over compatible ordinary complex spec
 $$
 \begin{aligned}
 &(1-\alpha-\beta)(\mathcal P(Y)-\mathcal P(Z))\\
-&\qquad\le(\alpha+\beta)\operatorname{diam}(S)\log_2 D_Y
+&\qquad\le(\alpha+\beta)\mathop{\mathrm{diam}}\nolimits(S)\log_2 D_Y
 +w(S)\log_2 3 .
 \end{aligned}
 $$
@@ -202,7 +202,7 @@ One specific distinction in [the sections on joint capacity and polynomial windo
 
 $$
 (f-\beta/r)_+,\qquad
-\beta=\min_{\nu\ne0}\lim_b b\thinspace\operatorname{val}(c_{\nu,b}),
+\beta=\min_{\nu\ne0}\lim_b b\thinspace\mathop{\mathrm{val}}\nolimits(c_{\nu,b}),
 $$
 
 where $c_{\nu,b}$ are the coefficient sequences, $r$ the radial parameter and $t_+=\max(t,0)$. Both $x$ and $x^m$ with $m>1$ have $\beta=0$. This single reading loses a distinction crucial to inversion. The formula concerns a limit system and gives no corresponding count of fibers over a fixed finite field.
@@ -222,7 +222,7 @@ A Keller pair of degree at most $d$ sending $a$ and $b$ to the same value exists
 
 $$
 B_d(f\wedge g-4k\wedge y)=f'(6x-1)-4k'=1 .
-\tag{2158}
+\qquad\text{(2158)}
 $$
 
 The four vectors are independent modulo constants. The square of this two-vector under the exterior product is $-8 f\wedge g\wedge k\wedge y\ne0$, so it has rank four. Solvability of the linear system alone is automatic in this range. Also $f\wedge k$ is a nonzero decomposable element of the **kernel**, which matters for attempts to project a Grassmannian. Even a certificate that this fiber misses the simple vectors would need [coefficients of growing degree](../foundations/existence.md#degree-needed-to-prove-emptiness).

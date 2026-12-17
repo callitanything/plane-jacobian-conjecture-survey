@@ -16,7 +16,7 @@ Take a dominant quasi-finite polynomial map $F:\mathbb A^2_{\mathbb C}\to\mathbb
 $$
 K=\mathbb C(\lambda,t),\qquad \ell=\lbrace z+\lambda q=t\rbrace,\qquad
 U=F^{-1}(\ell).
-\tag{1005}
+\qquad\text{(1005)}
 $$
 
 The slope parameter $\lambda$ and intercept $t$ are algebraically independent. Write $C$ for the smooth projective completion of $U$ and $q$ also for the function $Q$ on $C$. The coordinates satisfy the following properties by Lemma 347 ([Q0073](../../cases/Q0073.md)).
@@ -60,20 +60,20 @@ Resolve the rational map from the projective source plane to the projective targ
 Here $J(X)=0$, so the quotient of the generic Jacobian by the image of $J(X)$ is the full Jacobian. In (1.1) the spectrum of the tensor square of the source field over the target field has $s$ points, since the two embeddings are classified up to simultaneous $G$-action. The correction is one because the linear space of sections has dimension three. Thus (4.15) with equality yields
 
 $$
-\operatorname{rank}_{\mathbb Z}\operatorname{End}_K(\operatorname{Jac} C)=s-1 .
+\mathop{\mathrm{rank}}\nolimits_{\mathbb Z}\mathop{\mathrm{End}}\nolimits_K(\mathop{\mathrm{Jac}}\nolimits C)=s-1 .
 $$
 
 The subscript $K$ matters. Mori's Theorem 1.3 treats endomorphisms after algebraic closure with the additional condition $(SR)$ on singular members. We have made no such check. [Mori's later Proposition 3](#morihyper) also has an orbit count, this time an upper bound from two-torsion for the hyperelliptic curve associated to a separable irreducible polynomial of odd degree in characteristic different from two. There the point stabilizer acts on the remaining roots.
 
 ## The integral ring
 
-Write $B=\operatorname{End}_{\mathbb ZG}(\mathbb Z^N)$, the integral matrices commuting with the permutations. Let $T$ be the all-ones matrix. Its span is a two-sided ideal since all row sums and all column sums of each such matrix agree by transitivity.
+Write $B=\mathop{\mathrm{End}}\nolimits_{\mathbb ZG}(\mathbb Z^N)$, the integral matrices commuting with the permutations. Let $T$ be the all-ones matrix. Its span is a two-sided ideal since all row sums and all column sums of each such matrix agree by transitivity.
 
 **[Q0073](../../cases/Q0073.md), Theorem 350.** With the preceding coordinates,
 
 $$
-B/\mathbb Z T\ \simeq\ \operatorname{End}_K(\operatorname{Jac} C)
-\tag{1013}
+B/\mathbb Z T\ \simeq\ \mathop{\mathrm{End}}\nolimits_K(\mathop{\mathrm{Jac}}\nolimits C)
+\qquad\text{(1013)}
 $$
 
 as rings. For $N>1$ and doubly transitive $G$ this ring is $\mathbb Z$. Over $\mathbb Q$ the general answer is the endomorphism ring of the sum-zero subrepresentation as a $\mathbb QG$-module.
@@ -84,7 +84,7 @@ The proof separates the rank calculation from integral generation and the produc
 
 $$
 \lambda=(P_2-P_1)/(Q_1-Q_2),\qquad t=P_1+\lambda Q_1.
-\tag{1014}
+\qquad\text{(1014)}
 $$
 
 The coordinate ring here is the localization of a polynomial ring in four variables over $\mathbb C$, inverting $Q_1-Q_2$ and the nonzero elements of $\mathbb C[\lambda,t]$ under (1014). Dominance gives the independence of the two recovered parameters. This ring is factorial, so the prime divisors above $Q_1=Q_2$ generate the required group over $\mathbb Z$.
@@ -120,19 +120,19 @@ with the factorization on the affine source. The sets $\Omega_i$ are disjoint an
 
 $$
 \prod_j H_{ij}^{m_{ij}}\ \sim\ \prod_{w\in\Omega_i}(q-b_w)
-\tag{1008}
+\qquad\text{(1008)}
 $$
 
-for each $i$, where $\sim$ denotes equality up to a nonzero constant. On $U_{\bar K}$ all units are constant. The classes of the points of $C_{\bar K}\setminus U_{\bar K}$ are integrally independent in $\operatorname{Pic}(C_{\bar K})$. Deleting the inverse image of a single $w$ from $U_{\bar K}$ adds exactly the generator $q-b_w$.
+for each $i$, where $\sim$ denotes equality up to a nonzero constant. On $U_{\bar K}$ all units are constant. The classes of the points of $C_{\bar K}\setminus U_{\bar K}$ are integrally independent in $\mathop{\mathrm{Pic}}\nolimits(C_{\bar K})$. Deleting the inverse image of a single $w$ from $U_{\bar K}$ adds exactly the generator $q-b_w$.
 
 ### Detecting relations at affine points
 
 Equation (1008) follows from restricting $A_i$ to the generic line. For every $i,j$ the curve $H_{ij}=0$ dominates $D_i$ by quasi-finiteness. It has an affine point over each generic $w\in\Omega_i$. There the map between the two curves is étale, and the line meets $D_i$ transversally. Thus $H_{ij}$ vanishes simply on $U$, the other factors are units there and $q-b_w$ has order $m_{ij}$. In a rational combination
 
 $$
-\sum_{i,j}u_{ij}\operatorname{div}H_{ij}
-+\sum_{i,w\in\Omega_i}v_{iw}\operatorname{div}(q-b_w)
-\tag{1009}
+\sum_{i,j}u_{ij}\mathop{\mathrm{div}}\nolimits H_{ij}
++\sum_{i,w\in\Omega_i}v_{iw}\mathop{\mathrm{div}}\nolimits(q-b_w)
+\qquad\text{(1009)}
 $$
 
 the coefficient at such a point is $u_{ij}+m_{ij}v_{iw}$. If all the affine coefficients vanish, the $v_{iw}$ are constant in $w$ for each $i$, and we have only combinations of (1008). For integral coefficients these combinations are integral.
@@ -153,7 +153,7 @@ Fix two points $w,w'$ of $\Omega_i$. There is a Galois element interchanging the
 Represent an integral principal divisor by (1009) with rational coefficients. Subtract its conjugate. The result is the principal divisor
 
 $$
-(v_{iw}-v_{iw'})\operatorname{div}
+(v_{iw}-v_{iw'})\mathop{\mathrm{div}}\nolimits
 \left(\frac{q-b_w}{q-b_{w'}}\right).
 $$
 
@@ -166,10 +166,10 @@ Let $b$ now be transcendental over $\bar K$, and $p_1,\ldots,p_N$ the points of 
 $$
 \begin{aligned}
 \lbrace(n_i)\in\mathbb Z^N:\ \sum_i n_i=0\rbrace
-&\longrightarrow \operatorname{Jac}(C)(\overline{K(b)}),\\
+&\longrightarrow \mathop{\mathrm{Jac}}\nolimits(C)(\overline{K(b)}),\\
 (n_i)&\longmapsto [\textstyle\sum_i n_i p_i]
 \end{aligned}
-\tag{1012}
+\qquad\text{(1012)}
 $$
 
 is injective. Its image meets the subgroup generated by differences of boundary points only at zero.

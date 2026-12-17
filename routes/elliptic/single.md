@@ -16,7 +16,7 @@ J_{x,y}(z,q)&=j\in\mathbb C^\times,\qquad
 \deg q/\deg z=3/d<1,\qquad 3\nmid d,\\
 \mathbb C(z,q)&\subsetneq M\subseteq\mathbb C(x,y).
 \end{aligned}
-\tag{492}
+\qquad\text{(492)}
 $$
 
 Suppose the smooth projective curve $C'$ of $M/\mathbb C(q)$ has genus one.
@@ -31,7 +31,7 @@ For the theorem suppose $p_0$ is the unique pole of order $d$. Write $a_i$ for t
 
 $$
 a_i=t_i,\qquad d=(3f_i+1)t_i,\qquad f_i,t_i\in\mathbb Z_{>0}.
-\tag{493}
+\qquad\text{(493)}
 $$
 
 The proof uses two comparisons of leading terms. The first comes from scaling the **curve** and determines the two possible sections for the small poles. The second compares the resulting Laurent polynomials with degrees on the **input plane**. The two degree functions need not agree.
@@ -47,7 +47,7 @@ R&=Y+(q-\lambda X)/2,\qquad S=Y-(q-\lambda X)/2,\\
 RS&=F(X),\qquad q=R-S+\lambda X,\\
 \deg X&\le2n/3,\quad \deg R,\deg S\le n,\qquad n=\deg q .
 \end{aligned}
-\tag{494}
+\qquad\text{(494)}
 $$
 
 At each smaller pole $X$ is a root of $F$ and exactly one of $R,S$ vanishes on the generic fiber. Different small poles use different choices.
@@ -58,14 +58,14 @@ Use $1,X,Y,X^2,XY,X^3$ as a basis of $\mathcal L(6p_0)$. Eliminate the terms of 
 
 $$
 Y^2=X^3+A(q)X+B(q),\qquad \deg A\le1,\quad\deg B\le2 .
-\tag{495}
+\qquad\text{(495)}
 $$
 
 The new $X,Y$ stay in the same filtration steps, giving the plane degree bounds. The generic cubic has simple roots, since otherwise its smooth model is rational. At each small pole, [(310)](../curves/restriction.md#recovering-growth-from-either-expansion) gives constants with
 
 $$
 X(p_i)=a,\qquad Y(p_i)=bq+c,\qquad b^2=[q^2]B.
-\tag{496}
+\qquad\text{(496)}
 $$
 
 Why must $b$ be nonzero? Set $q=\tau^3$ for large positive $\tau$, and use
@@ -89,9 +89,11 @@ Call a pole with $S=0$ the plus pole and one with $R=0$ the minus pole. Write $a
 By [Theorems 110 and 113](../curves/differentials.md#recovering-an-exact-degree-from-a-period) there is a nonzero input polynomial $H\in M$ with, along the general curve,
 
 $$
+\begin{gathered}
 \frac{dX}{R+S}=H\thinspace dz=h_i(s,q)\thinspace ds,\qquad
-s=z^{-1/a_i},\quad A_i(q)=h_i(0,q),\quad \deg A_i=f_i .
-\tag{497}
+s=z^{-1/a_i},\quad A_i(q)=h_i(0,q),\quad \deg A_i=f_i . \\
+\text{(497)}
+\end{gathered}
 $$
 
 Indeed $dX/(2Y)$ is a nowhere zero regular differential, and comparison at $p_0$ makes its ratio to the differential supplied by [Theorem 110](../curves/differentials.md#a-polynomial-space-on-the-plane) a nonzero constant. Near $s=0$ and any finite base value $h_i$ is $A_i(q)$ times a holomorphic unit, since its zero divisor is vertical. For $G=1/H$ we get
@@ -102,7 +104,7 @@ dz\wedge dq&=G\thinspace dX\wedge dR/R,\\
 J_{x,y}(X,R)&=jRH,\qquad
 G=-a_i s^{-a_i-1}/h_i(s,q).
 \end{aligned}
-\tag{498}
+\qquad\text{(498)}
 $$
 
 Use $dX\wedge dq=(R+S)dX\wedge dR/R$ for the first identity.
@@ -112,14 +114,14 @@ Use $dX\wedge dq=(R+S)dX\wedge dR/R$ for the first identity.
 $$
 L=\sum_i g_i(X)R^i,\qquad g_i\in\mathbb C(X),\qquad
 \max_i(2\deg_X g_i+3i)=k .
-\tag{499}
+\qquad\text{(499)}
 $$
 
 Here and below degree for a fraction is numerator degree less denominator degree. Finite poles of $g_i$ can occur only at the plus value $a$ and have order at most $r_+$. The range of nonzero terms is contained in
 
 $$
 -\frac{k+2r_-}{3}\le i\le\frac{k+2r_+}{3}.
-\tag{500}
+\qquad\text{(500)}
 $$
 
 If the plus pole is present, the upper endpoint occurs for $z$ with coefficient proportional to $(X-a)^{-t_+}$.
@@ -131,7 +133,7 @@ $$
 D_0 L&=\sum_{j\ge0,\ \epsilon=0,1} c_{j\epsilon}(q) X^jY^\epsilon,\\
 c_{j\epsilon}&\in\mathbb C[q],\qquad 3\deg c_{j\epsilon}+2j+3\epsilon\le k+2E .
 \end{aligned}
-\tag{501}
+\qquad\text{(501)}
 $$
 
 Indeed these basis monomials have every nonnegative pole order except one, each once. In $s^K G=-d/h_0$ the coefficient of $s^l$ has degree at most $l/3$ in $q$, since [(253)](../curves/differentials.md#a-polynomial-space-on-the-plane) gives the strict bound $(l+1)/3$ before inversion and $A_0$ is a nonzero constant. The same bound holds for $s^2 X,s^3Y$ by [(310)](../curves/restriction.md#recovering-growth-from-either-expansion), and $s^d z=1$. Successive subtraction proves (501), with a nonzero constant coefficient at the largest pole order.
@@ -145,7 +147,7 @@ At the plus pole the linear coefficient of $X-a$ in $s$ is $(q-\lambda a)A_+(q)$
 $$
 \left.(X-a)^{t_+}z\right|_{X=a}
 =\big(R A_+(R+\lambda a)\big)^{t_+}.
-\tag{502}
+\qquad\text{(502)}
 $$
 
 The right side has degree $(f_++1)t_+=(d+2t_+)/3$ in $R$. Its last coefficient survives, and (499) and the finite pole bound force the asserted form.
@@ -162,14 +164,14 @@ Without the plus pole all $i\le\lfloor d/3\rfloor<d/3$, giving degrees strictly 
 
 $$
 r=r'=n=3k_0,\qquad D=2k_0,\qquad k_0\in\mathbb Z_{>0}.
-\tag{503}
+\qquad\text{(503)}
 $$
 
 Compare [the contact estimate (400)](descent.md#the-degree-estimates) and [Kuroda's inequality](descent.md#kuroda). Let $U,V$ be algebraically independent rational functions on the input plane of degrees $\alpha>0,\beta\in\mathbb Z$, with $\deg J(U,V)=h'$. Let $\Phi$ be Laurent polynomial in $V$ over $\mathbb C(U)$, of weighted degree $E'$ with weights $\alpha,\beta$. At a general point of the input line at infinity take $U=T^{-\alpha}$ and $V=(v_0+\cdots)T^{-\beta}$. Let $m$ be the multiplicity of $v_0\ne0$ in the highest weighted part at $U=1$, using leading terms of the rational coefficients. If $v_0$ varies then $m=0$. We have
 
 $$
 \deg\Phi(U,V)\ \ge\ E'-m(\alpha+\beta-h'-2).
-\tag{504}
+\qquad\text{(504)}
 $$
 
 Indeed $J(U,\Phi)=\Phi_V J(U,V)$ and each input partial derivative lowers degree by at least one, also for fractions. Thus formal differentiation in $V$ increases input degree by at most $\alpha-h'-2$. After $m$ derivatives the leading part survives and its degree is $E'-m\beta$. This proves (504) even when $\beta\le0$.
@@ -178,22 +180,22 @@ Apply this to $G$ with $U=X,V=R$. The leading exponents $i$ in (499) all have th
 
 $$
 -h\ge K k_0-m(2k_0-h-2),\qquad
-K/2<m\le(K+\ell_++\ell_-)/3 .
-\tag{505}
+K/2\lt m\le(K+\ell_++\ell_-)/3 .
+\qquad\text{(505)}
 $$
 
 Thus $2(\ell_++\ell_-)>K$. A single small pole would give at most $d/2+2\le K$. With two, put $\delta=d-2(t_++t_-)$. Then $0\le\delta<3$ and $2\delta=3\sum_{i=+,-}(f_i-1)t_i$. This forces $\delta=0$ and
 
 $$
 f_+=f_-=1,\quad t_+=t_-=t,\quad d=4t,\quad K=4t+1,\quad m=2t+1 .
-\tag{506}
+\qquad\text{(506)}
 $$
 
 The endpoints in (500) are $-m,m$. At $X=1$ multiplication of the leading part by $R^m$ gives a polynomial of degree at most $m$ in $R^2$ with a nonzero root of multiplicity $m$. Hence the leading part of $G$ is
 
 $$
 c_0 X^{-t-1}(R-\kappa X^3/R)^m,\qquad c_0\kappa\ne0.
-\tag{507}
+\qquad\text{(507)}
 $$
 
 ## Can the two poles use the same root?
@@ -202,7 +204,7 @@ Suppose $a=b$ and $F'(a)\ne0$. We claim in the input ring that
 
 $$
 X-a\mid H^2.
-\tag{508}
+\qquad\text{(508)}
 $$
 
 On a general curve the two points above $X=a$ are exactly the small poles. A prime divisor of $X-a$ on the input plane must therefore be vertical over $q$. Otherwise it would give a point of the general fiber with finite $z$ and $X=a$, via the affine normalization in $M$.
@@ -224,7 +226,7 @@ $$
 u&=R/(X-a),\qquad v=S/(X-b),\qquad X=uv+c,\\
 q&=u(X-a)-v(X-b)+\lambda X .
 \end{aligned}
-\tag{509}
+\qquad\text{(509)}
 $$
 
 Thus $M=\mathbb C(u,v)$, $dX\wedge dR/R=-du\wedge dv$ and $\deg u=\deg v=k_0$.
@@ -234,7 +236,7 @@ Thus $M=\mathbb C(u,v)$, $dX\wedge dR/R=-du\wedge dv$ and $\deg u=\deg v=k_0$.
 $$
 Hu,Hv\in\mathbb C[x,y],\qquad
 z\in\mathbb C[u,v],\qquad G=-J_{u,v}(z,q)\in\mathbb C[u,v].
-\tag{510}
+\qquad\text{(510)}
 $$
 
 Near the plus pole put $w=1/u$ and $F_1=F/(X-a)$. By (497),
@@ -250,7 +252,7 @@ Solve this holomorphic differential equation with parameter $q$ and $w(0,q)=0$. 
 
 $$
 w=s A_+(q)\cdot\text{a holomorphic unit}.
-\tag{511}
+\qquad\text{(511)}
 $$
 
 Here $v=(X-c)w$ is regular. At the minus pole use $1/v$ with the exchanged factors. At $p_0$ both $u,v$ are $s^{-1}$ times units.
@@ -263,13 +265,13 @@ To finish the theorem, substitution of $uv,u^2v$ for $X,R$ preserves algebraic i
 
 $$
 c_0(uv)^t(u-\kappa v)^m .
-\tag{512}
+\qquad\text{(512)}
 $$
 
 On the input plane $J(u,v)=-jH$ and $\deg G=-h$. Thus $u-\kappa v$ cancels at the top. Put $W=v-u/\kappa-c_1$, subtracting the constant leading term if the difference has degree zero and constant initial form. Now $HW$ is a nonzero polynomial by (510), and $J(u,W)=-jH$. Consequently
 
 $$
--h\le w:=\deg W<k_0,\qquad k_0+w-h-2\ge0 .
+-h\le w:=\deg W\lt k_0,\qquad k_0+w-h-2\ge0 .
 $$
 
 As a polynomial in $u,W$, $G$ has degree $K=2t+m$ with a nonzero term $u^{2t}W^m$. At weights $k_0,w$ the leading weight is at least $2tk_0+mw$, and no leading term has $W$-exponent greater than $m$. If $w\ne0$ then $-k_0<w<k_0$, so the reduced denominator of $w/k_0$ is at least two. The leading exponents of $W$ agree modulo this denominator. The multiplicity of a nonzero root at $u=1$ is at most $\lfloor m/2\rfloor=t$. If $w=0$, the input leading term of $W$ varies and no cancellation is possible. Now (504) gives
@@ -293,7 +295,7 @@ $$
 X&=uv,\quad R=u,\quad F=X^3+AX^2+BX,\\
 S&=v(X^2+AX+B),\qquad Q=R-S+\lambda X .
 \end{aligned}
-\tag{513}
+\qquad\text{(513)}
 $$
 
 For complex constants $A,B,\lambda$, the only case without critical points is $A=B=\lambda=0$. No case has a polynomial mate $P$ with $J(P,Q)=1$.

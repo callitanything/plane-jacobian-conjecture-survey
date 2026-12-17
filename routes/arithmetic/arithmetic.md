@@ -80,7 +80,7 @@ The bound is on a weighted geometric mean. The set $A$ is Galois invariant. For 
 **Mechanism.** Choose a primitive element $f$ for $K(Y)/K(T)$, multiply by a nonzero polynomial in $T$ to clear its poles over finite values, and expand on the branch at $a$. The resulting function is regular on the affine component, so it is a polynomial in $x,y$ with coefficients in $K$. Multiply by a fixed integer to clear these coefficients. Inverting $F$ at $a$ by degrees now gives $f=\sum a_jT^j$ with $a_j\in\mathcal O_K$. Form the Hankel determinants
 
 $$
-H_l=\det(a_{i+j})_{0\le i,j<l}.
+H_l=\det(a_{i+j})_{0\le i,j\lt l}.
 $$
 
 Infinitely many are nonzero. Otherwise let $m$ be the last nonzero index, allowing $H_0=1$. With $L(X^j)=a_j$, choose the monic polynomial $B$ of degree $m$ with $L(X^iB)=0$ for $i<m$. If $r\ge m$ is the first index with $L(X^rB)\ne0$, compute $H_{r+1}$ in the basis of monomials of degree below $m$ followed by $B,XB,\ldots,X^{r-m}B$. The blocks are orthogonal and the second block is zero before its nonzero antidiagonal. This contradicts the choice of $m$. The resulting recurrence would make $f$ rational.

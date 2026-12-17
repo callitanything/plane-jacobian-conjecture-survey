@@ -22,7 +22,7 @@ $$
 H(s;W,q)={}&8s^6-84Ws^4+176qs^3\\
 &+(81\tau^2/4-144W^2)s^2+48qWs-4q^2=0 .
 \end{aligned}
-\tag{1230}
+\qquad\text{(1230)}
 $$
 
 Indeed put $a=\tau(v-1/2)$, $b=\tau^2z$. Then $W=s^2+a+b/12$ and $q=s^3+3sa/2+sb/2$, so
@@ -30,7 +30,7 @@ Indeed put $a=\tau(v-1/2)$, $b=\tau^2z$. Then $W=s^2+a+b/12$ and $q=s^3+3sa/2+sb
 $$
 a=\frac{-2q-10s^3+12sW}{9s},\qquad
 b=\frac{8q+4s^3-12sW}{3s}.
-\tag{1231}
+\qquad\text{(1231)}
 $$
 
 Substitution gives $81s^2(s^2 b-a^2+\tau^2/4)=H$. On $q\ne0$ the variable $s$ is a unit on both sides. These [checkable identities](../../tools/check_cusp.py) give inverse ring maps, with the monic form of the sextic giving rank six. The ring is a domain since it is the coordinate ring of this open subset of the irreducible surface. Globally $s$ is integral over the target, and $a^2-\tau^2/4=12s^2(W-s^2-a)$ gives integrality of $a$, hence of $b$.
@@ -47,7 +47,7 @@ Since $Z=y(V+1)$, equation [(1228)](../polynomials/correction.md#the-cubic-equat
 
 $$
 x^2=\frac29 t(2V^2-1)(V^2-1)\frac{\alpha^3}{1-\alpha}.
-\tag{1232}
+\qquad\text{(1232)}
 $$
 
 A root in $K(x,V)$ would give a rational function of $x$ over $K(V)$ whose composition with a degree-three map has degree two. This is impossible, so the extension has degree three.
@@ -64,7 +64,7 @@ Write $F$ in lowest terms. After substitution the numerator and denominator are 
 
 $$
 f(p,q)=w^j G(h),\qquad j\in\mathbb Z,\quad G\in K(v)[h].
-\tag{1233}
+\qquad\text{(1233)}
 $$
 
 Use weights $(2,1)$ and let $f_i$ be the part of weight $i$, with top weight $n>0$. Put $u=v(v-1)$, $a=t^2u/12$, $b=t^2u/2$. Then
@@ -82,7 +82,7 @@ f_{n-2}(a,b)+tv\thinspace\partial_1 f_n(a,b)
 +\tfrac34t(2v-1)\partial_2 f_n(a,b)
 =\frac{lA(u)}{c(v)} .
 \end{aligned}
-\tag{1234}
+\qquad\text{(1234)}
 $$
 
 Take the part changing sign under $v\mapsto1-v$. Put $B=a\partial_1 f_n(a,b)$ and $C=b\partial_2 f_n(a,b)$. Since $(2v-1)^2=4u+1$, the odd part, the weighted Euler identity and the derivative in $u$ respectively give

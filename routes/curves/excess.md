@@ -13,7 +13,7 @@ $$
 H_j&=\sum_{i\to j}h_i,&R_j&=\sum_{i\to j}(e_i-1)h_i,&T_j&=R_j+H_j,\\
 k_q&=d_q-e_i h_q,&K_b&=\sum_{q\to b}k_q,&K_j&=\sum_{b\in D_j^\nu}K_b.
 \end{aligned}
-\tag{1120–1121}
+\qquad\text{(1120–1121)}
 $$
 
 Here $k_q$ counts the **additional** missing sheets at $q$, by moving the target point slightly along $b$. The [Euler characteristic calculation](boundary.md#comparing-totals-with-a-classical-calculation) of [Q0079](../../cases/Q0079.md), Proposition 398, gives
@@ -23,7 +23,7 @@ $$
 T(p)&=d-\lvert F^{-1}(p)\rvert=\sum_{p(b)=p}(T_{j(b)}+K_b),\\
 d-1&=\sum_j(T_j+K_j).
 \end{aligned}
-\tag{1122}
+\qquad\text{(1122)}
 $$
 
 [Orevkov, Lemma 4.2](boundary.md#orevthree), already has the total. [Adachi, Lemma 5.1(a)](boundary.md#adalocal), uses a total excess under condition (Cpt). [McCrary, p. 9](#mccrary), raises the possibility that shared escaping sheets at an intersection could make the correction negative. For a plane Keller map each omitted point lies on exactly one omitted line and maps to exactly one normalized branch. Hence $T(p)\ge\sum_{j:p\in D_j}T_j$, even counting each curve only once on the right. The formula also counts distinct branches on a single curve.
@@ -34,15 +34,15 @@ $$
 
 $$
 0\le k\le(e-1)h(m-1)-(h-1),\qquad k>0\ \Longleftrightarrow\ m>1.
-\tag{1123}
+\qquad\text{(1123)}
 $$
 
 For $m>1$ take a primitive parametrization $(t^m,B(t))$ with general first coordinate and center at zero. Define
 
 $$
 \begin{aligned}
-l&=\max_{\zeta^m=1,\ \zeta\ne1}\operatorname{ord}_t(B(t)-B(\zeta t)),\\
-C&=\sum_{\zeta^m=1,\ \zeta\ne1}\operatorname{ord}_t(B(t)-B(\zeta t))-(m-1).
+l&=\max_{\zeta^m=1,\ \zeta\ne1}\mathop{\mathrm{ord}}\nolimits_t(B(t)-B(\zeta t)),\\
+C&=\sum_{\zeta^m=1,\ \zeta\ne1}\mathop{\mathrm{ord}}\nolimits_t(B(t)-B(\zeta t))-(m-1).
 \end{aligned}
 $$
 
@@ -50,7 +50,7 @@ These give the last characteristic exponent in the parameter and the conductor. 
 
 $$
 k(m+l)>e\big(h(C-1)+1/a\big),
-\tag{1124}
+\qquad\text{(1124)}
 $$
 
 where $a$ is the local degree of the smooth cover constructed below, equal to one at a smooth point of $X$.
@@ -69,7 +69,7 @@ Choose a point over $q$ and take the finite germ of degree $a$ there, using the 
 
 $$
 J\phi=s^{e-1}L,\qquad f\circ\phi=s^eW,\qquad L(0,0)\ne0,\quad s\nmid W .
-\tag{1125}
+\qquad\text{(1125)}
 $$
 
 The Jacobian vanishes only along the boundary, with order determined generically. The residual curve $W=0$ is reduced since $\phi$ is étale away from the boundary. The following two steps only require this smooth local description with a finite germ and one boundary branch.
@@ -83,8 +83,8 @@ $$
 The two orders of the derivatives are $h'm-1$ and $h'(C+m-1)$ respectively. Hence
 
 $$
-\operatorname{ord}_u W(0,u)=h'(C-1)+1 .
-\tag{1126}
+\mathop{\mathrm{ord}}\nolimits_u W(0,u)=h'(C-1)+1 .
+\qquad\text{(1126)}
 $$
 
 The polar contribution is the [conductor formula of Granja, Proposition 10(b)](#granjapolar). Each difference in the definition of $C$ has order at least $m+1$. Thus (1126) is positive, so there is a residual branch over $b$ and $ak>0$. This proves the strictness assertion of (1123).
@@ -98,7 +98,7 @@ For a branch $\gamma$ of $W=0$ write $b_\gamma$ for its intersection number with
 
 $$
 e b_\gamma\le k_\gamma(m+l)-1.
-\tag{1127}
+\qquad\text{(1127)}
 $$
 
 Consider the map $(t,w)\mapsto(t^m,B(t)+t^l w)$. For $t\ne0$ and $|t|,|w|$ sufficiently small the only parameter mapping into $b$ has $w=0$. Indeed dividing the differences from the other conjugates by $t^l$ gives functions bounded away from zero. Compare [Neumann and Pichon, §§7–8](#npcarrousel), on lifting regions around the discriminant of a generic linear projection. They distinguish the rate of a wedge from the last characteristic exponent. Here the specific power $l$ separates the other conjugates.
@@ -113,7 +113,7 @@ Finiteness bounds the lifted functions and they extend across $\xi=0$ with both 
 
 $$
 h=1,\qquad d_q=1+m(e-1),\qquad k=(m-1)(e-1).
-\tag{1128}
+\qquad\text{(1128)}
 $$
 
 Choose a transverse first target coordinate whose pullback $v$ has nonzero differential. Complete it by a parameter $u$ so that the boundary has equation $v=u^r$ for $r=mh$. Choose $du$ independent of $dv$ and nonzero along the boundary tangent and absorb a unit into $u$. Subtract a function of $v$ from the second output. It now has the form
@@ -131,9 +131,9 @@ Use general linear output coordinates $x,y$ of determinant one. Write the normal
 Fix $j\in J$. Put $x=A_j(t)$, and take the following maxima over all finite branch values $\beta$ distinct as functions from $B_j(t)$, with orders normalized on the parameter line and then extended.
 
 $$
-\ell_b=\max_{\beta\ne B_j}\operatorname{ord}_b(B_j-\beta),\qquad
-L_j=-\max_{\beta\ne B_j}\operatorname{ord}_\infty(B_j-\beta).
-\tag{1129}
+\ell_b=\max_{\beta\ne B_j}\mathop{\mathrm{ord}}\nolimits_b(B_j-\beta),\qquad
+L_j=-\max_{\beta\ne B_j}\mathop{\mathrm{ord}}\nolimits_\infty(B_j-\beta).
+\qquad\text{(1129)}
 $$
 
 Here $\ell_b\ge0$ by integrality. It includes other local branches, unlike $l$ in (1124). The sign of $L_j$ is unrestricted. Let $L_j^0$ use just the other roots of $f_j$. Then $L_j^0\ge L_j$ and $L_j^0$ is integral. Indeed $A_j$ is totally ramified at infinity, and the other parameters there have Laurent expansions obtained by multiplying the chosen $a_j$-th root of $1/A_j(t)$ by roots of unity.
@@ -142,14 +142,14 @@ Here $\ell_b\ge0$ by integrality. It includes other local branches, unlike $l$ i
 
 $$
 S_j=-(d-T_j)L_j+\sum_{b\in D_j^\nu}(T(p(b))-T_j)\ell_b .
-\tag{1130}
+\qquad\text{(1130)}
 $$
 
 Indeed the base change of $F$ to the normalized curve is smooth over $\mathbb C$, finite over the affine preimage and generically its normalization, hence is the normalization. Every component dominates $D_j$ by quasi-finiteness. The total degree over the parameter line is $d-T_j>0$, since a nonconstant pullback of a defining polynomial has zeros. On completion, all points over $t=\infty$ are ends. Over a finite $b$ just $d-T(p(b))$ affine points remain, each of local degree one. The rest of the degree is carried by ends over **finite** parameters. Orders scale by the local degrees, giving (1130).
 
 ## When positivity is automatic
 
-**Theorem 402.** Suppose every nonproper value curve is a branch curve, so $I=J$, and above these curves the surface and boundary are smooth near the boundary, with $\operatorname{rank}d\pi\ge1$ there. Then $S_j>0$ already follows from local degrees, intersection numbers and the genus input. We derive the comparison first without the extra hypotheses.
+**Theorem 402.** Suppose every nonproper value curve is a branch curve, so $I=J$, and above these curves the surface and boundary are smooth near the boundary, with $\mathop{\mathrm{rank}}\nolimits d\pi\ge1$ there. Then $S_j>0$ already follows from local degrees, intersection numbers and the genus input. We derive the comparison first without the extra hypotheses.
 
 ### Projecting all branches
 
@@ -172,7 +172,7 @@ G&=2g-2+r=\sum_{l\in J} R_l a_l-d,\\
 T_l+K_l&=R_l a_l+H_l-W_l-\delta_l^\ast,\\
 \sum_{l\in J}(W_l+\delta_l^\ast)&=G+1+\sum_{l\in I}H_l .
 \end{aligned}
-\tag{1131}
+\qquad\text{(1131)}
 $$
 
 The first equality uses Riemann–Hurwitz with ramification $d-r$ over infinity. The second line follows from the definitions, and the third uses (1122). By [Theorem 242](../elliptic/four.md#which-genus-one-exclusion), $g\ge2$, so $G\ge3$.
@@ -184,7 +184,7 @@ For another branch $c$ at $p=p(b)$ on a branch curve, let $I(b,c)$ be the inters
 $$
 m_c\ell_b\ge I(b,c),\qquad
 (m_b-1)\ell_b\ge C_b+m_b-1\quad(m_b>1).
-\tag{1132}
+\qquad\text{(1132)}
 $$
 
 By (1122) and the definitions, with the sum over the other branches at $p$,
@@ -194,7 +194,7 @@ $$
 T(p)-T_j&=K_b+\sum_{c\ne b}(T_{j(c)}+K_c),\\
 T_l+K_c&=m_cR_l+H_l-\delta_c\qquad (j(c)=l).
 \end{aligned}
-\tag{1133}
+\qquad\text{(1133)}
 $$
 
 In the finite term of (1130) at $b$, set aside the subtraction $\ell_b\delta(p)$. For the branches of $D_j$ itself, (1132) leaves at least
@@ -233,7 +233,7 @@ S_j\ \ge{}&
 +R_j(a_j-1)(L_j^0-L_j)\\
 &-W_j-\sum_{b\in D_j^\nu}\ell_b\delta(p(b)).
 \end{aligned}
-\tag{1134}
+\qquad\text{(1134)}
 $$
 
 ### The sign test

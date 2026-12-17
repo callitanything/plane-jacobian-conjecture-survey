@@ -15,7 +15,7 @@ $$
 g(C')&=1,\qquad (z)_{\infty,C'}=d(p'_1+p'_2)+t p'_3,\\
 \deg Q/\deg P&=3/d,\qquad d=(3f+1)t,\quad f,t\ge1,\quad 3\nmid t .
 \end{aligned}
-\tag{389}
+\qquad\text{(389)}
 $$
 
 The points are distinct and $f,t$ are integers. For $f=1$ see the [exclusion by the cubic](weights.md#what-follows-from-each-theorem). Here take $f\ge2$.
@@ -28,14 +28,14 @@ q&=uv^2-Cv-u^3-2\lambda u^2-Bu,\qquad z\in\mathbb C[u,v],\\
 G&=J_{u,v}(z,q),\qquad \deg_{u,v}z=d,\quad \deg_{u,v}G=d+1,\quad H=1/G,\\
 u,H,Hv&\in\mathbb C[x,y],\quad \gcd(H,Hv)=1,\quad J_{x,y}(u,v)=jH,\quad j\ne0 .
 \end{aligned}
-\tag{390}
+\qquad\text{(390)}
 $$
 
 There is a monic $A_0$ of degree $f$ such that, for
 
 $$
 X=1/v,\qquad S=uv^2-Cv,\qquad Z=A_0(S)/X ,
-\tag{391}
+\qquad\text{(391)}
 $$
 
 $S,Z$ are polynomials on the input plane and $z,q\in\mathbb C[X,S,Z]$. Every prime factor of $H$ divides $Q-\alpha$ for a root $\alpha$ of $A_0$ with multiplicity in $H$ equal to the multiplicity $m_\alpha$ of that root. We do not assume $G$ irreducible or reduced.
@@ -47,14 +47,14 @@ Use [Theorems 110 and 113](../curves/differentials.md#recovering-an-exact-degree
 $$
 h_1(0,q),h_2(0,q)\in\mathbb C^\times,\qquad
 h_3(s,q)=A_0(q)\cdot\text{a holomorphic unit}.
-\tag{392}
+\qquad\text{(392)}
 $$
 
 In [the regularity argument on the model plane](models.md#regularity-on-the-model-plane) normalize $H=1/G$. Integrating $\partial_s X$, a unit times $h_3$ at the third point with initial value zero, gives
 
 $$
 X=s A_0(q)\cdot\text{a holomorphic unit}.
-\tag{393}
+\qquad\text{(393)}
 $$
 
 In particular $v$ still diverges at the third point for every finite $q$. The bounded-sequence argument there gives polynomiality of $z$ on the model. On a general line $|u|\asymp R,\ |q|\asymp R^3$ as $R\to\infty$, growth $R^d=o(|z|)$ would force $|u|/R\to\infty$ at the first two points or $|u|/R\to0$ at the third by those same pole estimates. The actual poles at the first two points give the opposite degree bound and the degree of $G$.
@@ -65,7 +65,7 @@ Let $T_\alpha$ be the component of the finite normalization over $q=\alpha$ thro
 
 $$
 XG=XJ_{X,S}(z,q)=c_\ast Z^t+\text{terms with exponent of }X>-t,\qquad c_\ast\ne0 .
-\tag{394}
+\qquad\text{(394)}
 $$
 
 ## Two changes that preserve the problem
@@ -79,7 +79,7 @@ z,q&\in\mathbb C[u,\xi]\cap\mathbb C[X,S,Z],\\
 G&=J_{u,\xi}(z,q)\ne0,\quad H=1/G,\quad b=H\xi,\\
 u,H,b,S,Z&\in\mathbb C[x,y],\quad \gcd(H,b)=1,\quad J_{x,y}(u,\xi)=jH .
 \end{aligned}
-\tag{395}
+\qquad\text{(395)}
 $$
 
 Then **one can make $H$ constant** by finitely many of the following changes, keeping (395), $z,q$ and the field $\mathbb C(u,\xi)$. For $p$ polynomial use
@@ -87,7 +87,7 @@ Then **one can make $H$ constant** by finitely many of the following changes, ke
 $$
 \tilde u=u,\quad \tilde\xi=\xi-p(u),\quad
 \tilde C=C,\quad \tilde A(T)=A(T+Cp(0)).
-\tag{396}
+\qquad\text{(396)}
 $$
 
 For a polynomial $P_0$ with $P_0(0)=0$ use
@@ -99,7 +99,7 @@ $$
 \tilde C&=C+P_0'(0)A(0),\qquad\tilde\xi=1/\tilde X,\qquad
 \tilde u=\tilde C\tilde X+\tilde S\tilde X^2 .
 \end{aligned}
-\tag{397}
+\qquad\text{(397)}
 $$
 
 Start (395) at $(u,v,A_0)$ for (389). At the end the two rational generators form a polynomial Keller pair on the input, and $z,q$ form a polynomial Keller pair in the generators. Take a counterexample of minimum field degree among **all** plane counterexamples. If it also satisfied (389), it would have $M=\mathbb C(x,y)$, since otherwise the degree factors into two smaller degrees greater than one. This consequence by itself allows the upper endpoint.
@@ -114,7 +114,7 @@ du\wedge d\xi&=dX\wedge dS,\qquad
 \frac{dX\wedge dS}{X}=\frac{dS\wedge dZ}{Z},\\
 J_{x,y}(S,Z)&=jbZ,\qquad XG=1/b\in\mathbb C[X,S,Z].
 \end{aligned}
-\tag{398}
+\qquad\text{(398)}
 $$
 
 For the last inclusion $XJ_{X,S}$ takes pairs of the three generators into the ring. By coprimality, $X=H/b$ has the full order of $H$ at each of its prime factors, so $H\mid u$. A Laurent polynomial in $X$ over $\mathbb C[S]$ lies in the surface ring precisely when substituting $X=wA(S)$ gives Laurent coefficients polynomial in $S$.
@@ -149,7 +149,7 @@ These estimates include multiplicity and cancel the pole of $\tilde u$. Converse
 
 $$
 \frac{d}{dS}\left(\sum_i i z_i(S)q_{-i}(S)\right).
-\tag{399}
+\qquad\text{(399)}
 $$
 
 The sum is divisible by $A(S)$ and $f\ge2$, so the derivative cannot be a nonzero constant. Thus $b$ is nonconstant. Also $\xi\nmid G$ in $\mathbb C[u,\xi]$, since otherwise $1/b$ would be polynomial in $u,\xi$ and regular off $H=0$ on the input, contrary to coprimality.
@@ -160,7 +160,7 @@ Use input degree, subtracting denominator degree for a rational function. For al
 
 $$
 \deg\Phi(U,V)\ge Dk+mw-\lfloor m/B_0\rfloor(k+w-h-2).
-\tag{400}
+\qquad\text{(400)}
 $$
 
 At a general point of input infinity take $x=1/w_0,\ y=\zeta/w_0$ and $U=T^{-k}$ with $T=w_0$ times a unit. The equality of two-forms shows the first coefficient of $V$ depending on $\zeta$ is at exponent $k-h-2$, so $k+w-h-2\ge0$. Compare each Puiseux root of $\Phi$ over $1/U$ with $V$. Its coefficients are constants, so contact order is at most $k-h-2$. To exceed $-w$ its leading term must agree. A term of exponent $a_0/B_0$ in $U$ has $B_0$ conjugates counting each with the same multiplicity. At most $\lfloor m/B_0\rfloor$ roots can agree. Taking the product gives (400), including repeated roots. If no initial terms agree, the loss is zero.
@@ -174,7 +174,7 @@ To see this ends with $w<0$, expand
 $$
 G=\sum_{i\le t_0+1}g_i(S)\xi^i,\qquad
 g_{t_0+1}\ne0,\qquad A(S)^{t_0}\mid g_{t_0+1}.
-\tag{401}
+\qquad\text{(401)}
 $$
 
 Here $t_0\ge0$ since $G$ has a pole along $H=0$ where $S$ is regular and $X$ vanishes. Divisibility follows from $XG$ in (398). For $m=\deg_\xi G,\ D=\deg_u[\xi^m]G$,
@@ -201,7 +201,7 @@ Write $h=\deg b=h_0-a>0$. The Jacobian inequality $k-a\ge h_0+2$ gives
 
 $$
 n=\deg S=k-2a\ge h+2,\qquad R=\deg Z=fn-a>0,
-\tag{402}
+\qquad\text{(402)}
 $$
 
 where $Z$ is nonconstant by (398). Reduce $n/R=A_1/B_1$. Over all monomials $u^i\xi^j$ in $G$ put $L=1+\max(2i-j)$ and take $s_\ast$ to be the greatest $i$ attaining the maximum. Then $L\ge1$ by $\xi\nmid G$, and $2s_\ast\ge L-1$. The highest power of $X$ in $XG$ is $L$ and its coefficient has $S$-degree $s_\ast$, by inserting $u=CX+SX^2$. Thus
@@ -209,7 +209,7 @@ where $Z$ is nonconstant by (398). Reduce $n/R=A_1/B_1$. Over all monomials $u^i
 $$
 F_0(S,Z)=Z^L XG=Z^L/b\in\mathbb C[S,Z],\quad
 D_\ast=\deg_S F_0\ge fL+s_\ast .
-\tag{403}
+\qquad\text{(403)}
 $$
 
 Indeed, evaluation at $Z=0$ gives the top coefficient times $A(S)^L$.
@@ -225,7 +225,7 @@ Hence
 $$
 LB_1>A_1(D_\ast-\lfloor D_\ast/B_1\rfloor)
 \ge A_1(fL+s_\ast)(1-1/B_1).
-\tag{404}
+\qquad\text{(404)}
 $$
 
 By (402), $e_\ast=fA_1-B_1$ is a positive integer. Now $e_\ast(B_1-1)<B_1$, so $e_\ast=1$ and $s_\ast A_1(B_1-1)<L\le2s_\ast+1$. For $s_\ast=0$ we have $L=1$. Substituting the lower bound $D_\ast=f$ in the middle expression contradicts the strict inequality both when $A_1\ge2$ (then $B_1>f$) and when $A_1=1$ (then $f=B_1+1$).
@@ -235,7 +235,7 @@ For $s_\ast\ge1$, $A_1(B_1-1)\le2$. Coprimality gives $A_1=1$ and $B_1=2,3$. For
 For $B_1=1$, $S$ must start with a multiple of $Z^{A_1}$, meaning their leading forms agree up to scale. Otherwise there is no contact gain and $LR-h\ge D_\ast n$, impossible. Choose this monomial in (397) to make $\tilde n=\deg\tilde S<n$. Thus $\deg\tilde X=f\tilde n-R<a$ and
 
 $$
-\deg\tilde u\le\max(\deg\tilde X,\tilde n+2\deg\tilde X)<n+2a=k .
+\deg\tilde u\le\max(\deg\tilde X,\tilde n+2\deg\tilde X)\lt n+2a=k .
 $$
 
 The new generators remain algebraically independent. Repeating lowers a positive integer. To complete the descent it remains to handle the exceptional ratio.
@@ -249,14 +249,14 @@ $$
 D_\ast&\ge(7L-1)/2,\qquad L\ge3,\\
 2Ln-h&\ge D_\ast n-\lfloor D_\ast/2\rfloor(n-h-2)\ge D_\ast(n+h+2)/2 .
 \end{aligned}
-\tag{451}
+\qquad\text{(451)}
 $$
 
 It follows that
 
 $$
 h/n<(4L-D_\ast)/(D_\ast+2)\le(L+1)/(7L+3)\le1/6 .
-\tag{452}
+\qquad\text{(452)}
 $$
 
 Let $D'$ be the $(1,2)$-weighted degree of $\Phi$. Since $D'\ge D_\ast>2L$, its top part vanishes on the leading forms of $S,Z$. Their ratio $Z_{\rm top}/S_{\rm top}^2$ satisfies a polynomial over $\mathbb C$, so equals some $c_0\ne0$. Put
@@ -276,7 +276,7 @@ the left side has degree $n+w>2n$ and the first difference has degree at most $2
 
 $$
 H\mid b^3 A(-c_0\Delta/b),\qquad n+h\le3(h+e),\qquad e\ge(n-2h)/3 .
-\tag{453}
+\qquad\text{(453)}
 $$
 
 The dividend has leading term from $(-c_0\Delta)^3$, so is nonzero.
@@ -288,7 +288,7 @@ $$
 2Ln-h&=\deg\Psi(S,W)\ge E'n-\frac{E'}{\rho B_0}(w-n-h-2)\\
 &\ge\frac{D'}2\left(w-\frac{e-h-2}{B_0}\right).
 \end{aligned}
-\tag{454}
+\qquad\text{(454)}
 $$
 
 If $B_0=2$, then $w=3n/2$ and the parentheses exceed $5n/4$. If $B_0\ge3$, they are at least $n+(2e+h+2)/3>(11n-h)/9>65n/54$ by (452)–(453). Both bounds exceed $4Ln/D'\le8Ln/(7L-1)\le6n/5$. This contradicts (454) and proves the descent.
@@ -297,7 +297,7 @@ One further consequence is
 
 $$
 (C,A(0))\ne(0,0).
-\tag{450}
+\qquad\text{(450)}
 $$
 
 Otherwise both vanish at every stage. On $u=0,\ \xi\ne0$ we have $S=Z=0$, so $z,q$ restrict to polynomials in both $\xi$ and $1/\xi$. Both are constant there, forcing $u\mid G$, impossible at the last stage.
@@ -308,7 +308,7 @@ Otherwise both vanish at every stage. On $u=0,\ \xi\ne0$ we have $S=Z=0$, so $z,
 
 $$
 u^{ft}(v-ru)^{(2f+1)t+1}.
-\tag{405}
+\qquad\text{(405)}
 $$
 
 Each irreducible factor other than $u$ gives a curve on whose completed normalization $q$ has just one pole, with $v/u\to r$. Compare [Chau's result](../curves/boundary.md#chau04) about components of the nonproperness set in the **target**. The curves here are critical components in the intermediate model.
@@ -321,12 +321,12 @@ $$
 
 For $K_i=\deg_{u,v}G_i$ we have $K_i\ge3e_i+\mu_i$ since a contribution to $S^e X^{-\mu}$ from $u^\ell v^j$ requires $\ell\ge e,\ j=\ell+e+\mu$. Summing forces equality for each $i$ and the presence of $u^{e_i}v^{2e_i+\mu_i}$. Every term $X^{-\mu}S^e$ satisfies $\mu\le\mu_i,\ 3e+\mu\le K_i$, so $2e+\mu\le2e_i+\mu_i$. This also bounds the $v$-degree. If $\deg_{x,y}v>k=\deg_{x,y}u$, the displayed monomial uniquely attains the maximal degree after substitution in each factor, impossible since $HG=1$. Therefore (396) can achieve negative degree using only a linear polynomial. Also $h_0=\deg H<k$ by the Jacobian inequality.
 
-Let $e_{i\alpha}=\operatorname{ord} _ \alpha g_i$. Along $T_\alpha$ the order of $X^{\mu_i}G_i$ is at most $e_{i\alpha}$ by restriction to $s=0$ in (393). The orders sum to $tm_\alpha=\sum_i e_{i\alpha}$, so each is exact. Write $F_\alpha$ for the reduced product of input primes over $T_\alpha$. Up to nonzero constants, comparison at every input prime gives
+Let $e_{i\alpha}=\mathop{\mathrm{ord}}\nolimits _ \alpha g_i$. Along $T_\alpha$ the order of $X^{\mu_i}G_i$ is at most $e_{i\alpha}$ by restriction to $s=0$ in (393). The orders sum to $tm_\alpha=\sum_i e_{i\alpha}$, so each is exact. Write $F_\alpha$ for the reduced product of input primes over $T_\alpha$. Up to nonzero constants, comparison at every input prime gives
 
 $$
 H=\prod_\alpha F_\alpha^{m_\alpha},\qquad
 G_i(u,v)=H^{-\mu_i}\prod_\alpha F_\alpha^{e_{i\alpha}}.
-\tag{406}
+\qquad\text{(406)}
 $$
 
 If $G_i$ is not proportional to $u$, substitution $u=0,\ S=-Cv$ gives a nonzero polynomial in $v$. Since $\mu+e\le\mu_i+e_i$ for every term above, this implies $\mu_i+e_i\ge0$, hence $e_i-\mu_i\le K_i$. Formula (406) now bounds the input degree of $G_i$ by $(e_i-\mu_i)h_0<K_i k$. Thus its leading form vanishes in direction $v=ru$.
@@ -339,7 +339,7 @@ Take the cubic in (390), let $\xi=v-ru-c$, and form $S,Z,\tilde S$ as in (395), 
 
 $$
 G=\frac{A(\tilde S)}{A(S)},\qquad t=f\deg P_0-1 .
-\tag{407}
+\qquad\text{(407)}
 $$
 
 This is a polynomial of degree $(3f+1)t+1$, since $Z\mid P_0(Z)$, $\deg S=3$ and $\deg Z=3f+1$. Use $\tilde u,\tilde\xi$ as independent inputs. Then $Q=q(u,v)$ is polynomial. A polynomial $z$ with $J_{u,v}(z,q)=G$ would give a counterexample.

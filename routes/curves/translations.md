@@ -13,7 +13,7 @@
 $$
 q:D\to\mathbb A^1\ \text{is finite},\qquad
 |p|\le B(1+|q|)^\alpha\quad\text{on }D
-\tag{1428}
+\qquad\text{(1428)}
 $$
 
 with $B,\alpha>0$. Take a finite set $E$ outside which the projection is étale. Choose an integer $n\ge3$, $n>\alpha$, and a monic $h$ of degree $n$ with simple critical points and distinct critical values, injective on $E$, with $h(E)$ disjoint from the critical values. For instance use $h(q)=(q-\beta)^n-n(q-\beta)$ avoiding finitely many $\beta$. The critical values are independent of $\beta$ and the value difference at any two distinct fixed points is a nonzero polynomial in $\beta$.
@@ -22,7 +22,7 @@ For all sufficiently large $|c|$ and **every** $s\in\mathbb C$, the graph
 
 $$
 L_s=\lbrace p=s-ch(q)\rbrace
-\tag{1429}
+\qquad\text{(1429)}
 $$
 
 contains $n-2$ pairwise disjoint closed topological discs $\Delta$, each with boundary off $D$, meeting $D$ transversely in the smooth locus, and with
@@ -30,7 +30,7 @@ contains $n-2$ pairwise disjoint closed topological discs $\Delta$, each with bo
 $$
 \pi_1(\Delta\setminus D)\longrightarrow \pi_1(V)
 \quad\text{surjective}.
-\tag{1430}
+\qquad\text{(1430)}
 $$
 
 **Proof.** A line $q=u$ for $u\notin E$, punctured by $D$, already surjects by the [vertical slice argument](transport.md#where-a-normal-image-comes-from). We will deform a compact disc containing its punctures.
@@ -39,7 +39,7 @@ Put $w=s/c$. For each fixed $w_0$ there are at least $n-2$ simple roots of $h(q)
 
 $$
 |p|\le R,\qquad q=q_j(p)=\psi_j(w-p/c).
-\tag{1431}
+\qquad\text{(1431)}
 $$
 
 These discs lie on $L_s$. Deform by $q_j(\tau p)$, $0\le\tau\le1$. By Rouché's theorem each $p=p_i(q_j(\tau p))$ has exactly one solution inside, counted with multiplicity. These are distinct simple punctures moving continuously. An isotopy of the disc following the punctures gives a homotopy of maps from one fixed punctured disc into $V$. At $\tau=0$ we have surjectivity, hence also at $\tau=1$. A finite subcover gives a common bound on $|c|$ over a bounded closed set of $w$.
@@ -52,21 +52,21 @@ For large $|w|$ take $t^n=w$ and $q=tv$. Then $h(tv)/t^n$ tends to $v^n$. Around
 
 $$
 P'=P+ch(Q).
-\tag{1432}
+\qquad\text{(1432)}
 $$
 
 Every fiber $P'=s$ is smooth irreducible in the affine plane and $Q$ has degree $d$ on its completion $C_s$. In every factorization of $Q$ through a smooth projective $Y$, with degrees $a,b$ in that order,
 
 $$
 2g(Y)\ge(n-4)(b-1),\qquad ab=d.
-\tag{1433}
+\qquad\text{(1433)}
 $$
 
 For any rational function $r$ on $C_s$ outside $\mathbb C(Q)$, taking $Y$ with field $\mathbb C(Q,r)$ gives
 
 $$
 \deg r\ge a(n-2)/2.
-\tag{1434}
+\qquad\text{(1434)}
 $$
 
 These conclusions also hold on the geometric generic fiber with the corresponding field of constants.
@@ -96,7 +96,7 @@ At a general point of $H$ take $P$ as one local coordinate. The order of $dP\wed
 $$
 e'_H=e_H,\qquad c'_0=\lambda c_0,\qquad
 T'=\lambda T,\qquad (N',\ell',g')=(N,\ell,g).
-\tag{1436}
+\qquad\text{(1436)}
 $$
 
 Indeed the integer generators defining $c_0$ all scale by $\lambda$. The rest follows from [(1403)](thresholds.md#one-side-of-a-rectangle).

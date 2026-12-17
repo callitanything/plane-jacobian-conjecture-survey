@@ -62,7 +62,7 @@ $$
 &t\in\mathbb Z_{>0},\qquad 3\nmid t,\qquad \gamma=\deg Q/\deg P=3/(4t),\\
 &g'=1,\qquad D'=4t(p'_1+p'_2)+tp'_3
 \end{aligned}
-\tag{319}
+\qquad\text{(319)}
 $$
 
 with three distinct points. We need no assumption on the other genus, the entire boundary graph, or equality of $M$ with the source field.
@@ -74,7 +74,7 @@ $$
 M&=\mathbb C(q,X,Y),\qquad [M:\mathbb C(q,X)]=2,\\
 Y^2&=aX^4+bX^3+cX^2+(d+\lambda q)X+\epsilon^2 .
 \end{aligned}
-\tag{320}
+\qquad\text{(320)}
 $$
 
 At $p'_3$ the values are $(0,\epsilon)$. The following give rational coordinates of $M$,
@@ -84,7 +84,7 @@ $$
 u&=X,\qquad v=(Y+\epsilon)/X,\\
 \lambda q&=uv^2-2\epsilon v-au^3-bu^2-cu-d .
 \end{aligned}
-\tag{321}
+\qquad\text{(321)}
 $$
 
 In particular $M=\mathbb C(u,v)$. The two polynomial rings have different roles.
@@ -121,7 +121,7 @@ $$
 H\thinspace dz&=h_j(s,q)\thinspace ds,\qquad h_1(0,q),h_2(0,q)\in\mathbb C^\times,\\
 h_3(0,q)&=c_0(q-\alpha),\qquad c_0\ne0.
 \end{aligned}
-\tag{323}
+\qquad\text{(323)}
 $$
 
 The coefficients $h_j$ are holomorphic in the filled disks at each finite $q$. All their zero divisors are vertical, since the differential is nowhere zero for general $q$. Thus near $(0,\alpha)$, $h_3$ is $q-\alpha$ times a unit.
@@ -131,7 +131,7 @@ The differentials $dX/Y$ and $H\thinspace dz$ on the general curve are proportio
 $$
 HG=2/(\kappa\lambda),\qquad
 J_{x,y}(u,v)=J(P,Q)/G .
-\tag{325}
+\qquad\text{(325)}
 $$
 
 At the first two poles $u$ is $s^{-1}$ times a unit for all finite $q$ by [(310)](../curves/restriction.md#recovering-growth-from-either-expansion). At the third, $u=0,Y=\epsilon$ on the section. For general $q$, $v$ has a simple pole there. If $\epsilon\ne0$ the zero of $X$ is simple. If $\epsilon=0$ then $X,Y$ vanish to orders two and one. We need control even at the exceptional value $\alpha$.
@@ -147,7 +147,7 @@ The right side is holomorphic in $s,q,w$ near each initial point. Local existenc
 
 $$
 w=s(q-\alpha)\cdot\text{unit}
-\tag{326}
+\qquad\text{(326)}
 $$
 
 near the section, including $(0,\alpha)$.
@@ -178,7 +178,7 @@ If $\epsilon=0$ there is only the zero at $p'_3$. This rules out horizontal pole
 
 Every prime of the original plane maps to a curve in the affine normalization, since a point image would also be contracted by $(P,Q)$. The normalization is smooth at the generic point of that image curve. The composite differential is invertible, so the map to the normalization preserves the orders along the corresponding divisors. At primes dominating $T$, $H$ has order one by (323). Away from these primes, $u,v$ are regular and $G,H$ are units by (325).
 
-Let $G_1$ be a nonconstant polynomial factor of $G$ on the model plane. Write $j=\operatorname{ord} _ T G_1$. Its pullback has order $j$ at each prime over $T$ and order zero at every other prime. Thus $G_1 H^{-j}$ is a unit on $\mathbb A^2 _ {x,y}$ and hence constant. Returning to the model via (325) gives $G_1$ proportional to $G^{-j}$. Divisibility and nonconstancy force $j=-1$. This proves irreducibility.
+Let $G_1$ be a nonconstant polynomial factor of $G$ on the model plane. Write $j=\mathop{\mathrm{ord}}\nolimits _ T G_1$. Its pullback has order $j$ at each prime over $T$ and order zero at every other prime. Thus $G_1 H^{-j}$ is a unit on $\mathbb A^2 _ {x,y}$ and hence constant. Returning to the model via (325) gives $G_1$ proportional to $G^{-j}$. Divisibility and nonconstancy force $j=-1$. This proves irreducibility.
 
 Moreover $H$ is nonconstant by (325), since $u,v$ are algebraically independent and $G$ is nonconstant. On any zero divisor of $H$ on the input plane, $G$ has a pole. Since $u$ is polynomial there and $G$ is polynomial in $u,v$, the function $v$ must have a pole along that divisor.
 
@@ -188,7 +188,7 @@ The quartic alone is easy to realize. For $f(0)=1,\ \deg f=4$ take
 
 $$
 X=x,\qquad Y=1+xy,\qquad Q=((1+xy)^2-f(x))/x.
-\tag{327}
+\qquad\text{(327)}
 $$
 
 The general double cover $Y^2=f(X)+qX$ has genus one since repeated roots require $f(X)-Xf'(X)=0$ and $q=-f'(X)$. But on $Y=0$ we have $Q_y=0$ and $Q_x=(f-xf')/x^2$. The numerator is quartic with constant term one, so a critical point is unavoidable in this construction.

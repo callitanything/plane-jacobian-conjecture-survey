@@ -9,7 +9,7 @@ Keep the conventions of [the degree bound](degree.md). Over $\mathbb C$, take a 
 $$
 \mathbb C(z,q)\subsetneq M\subseteq\mathbb C(x,y),\qquad
 N=[M:\mathbb C(z,q)].
-\tag{288}
+\qquad\text{(288)}
 $$
 
 Let $S$ be the minimal resolution of the normalization of the target projective plane in $M$, $\pi$ the map to that plane, $K$ a canonical divisor, $L$ the pullback of the line at infinity. Write $g,g'$ for the genera over $\mathbb C(z),\mathbb C(q)$ and $b_i,a_j$ for the orders of the poles of $q,z$ on the respective smooth projective curves. Write $k,l$ for their counts.
@@ -21,9 +21,9 @@ Let $S$ be the minimal resolution of the normalization of the target projective 
 $$
 \begin{aligned}
 (b_i)&=(N-1,1),\ (N-2,1,1)\ \text{or}\ (N-2,2),\\
-(a_j)&=(N-1,1),\qquad 1\le g'<g .
+(a_j)&=(N-1,1),\qquad 1\le g'\lt g .
 \end{aligned}
-\tag{289}
+\qquad\text{(289)}
 $$
 
 ## Where the affine plane matters
@@ -50,7 +50,7 @@ $$
 U_\ast&=C_0+C_1+\cdots+C_n+D,\qquad n\ge1,\\
 C_0^2&=D^2=-1,\qquad C_i^2=-2\quad(1\le i\le n).
 \end{aligned}
-\tag{290}
+\qquad\text{(290)}
 $$
 
 The ends map isomorphically to the line at infinity and to the closure of a line $q=\alpha$, respectively. All inner curves map to $o$ and $\pi^{-1}(o)\subset U_\ast$. Moreover
@@ -61,7 +61,7 @@ V&=\sum_{i=0}^n m_i C_i,\qquad m_0=N-\lambda,\quad m_i\ge1,\\
 m_n&=1,\qquad T\cdot D=0,\\
 n+1&=N-\lambda+\sum_{i=0}^n i(T\cdot C_i).
 \end{aligned}
-\tag{291}
+\qquad\text{(291)}
 $$
 
 Indeed the support of $L$ is connected. In a disjoint splitting both summands would have nonnegative square by nefness, one positive, contrary to the Hodge index theorem. By [the description over infinity](degree.md#counting-independent-divisors) each prime of $T$ can meet the rest only at its unique point over $o$. Every connected component of $V$ must attach there. If there are two horizontal primes, they meet either directly or via a connected component of $V$. Hence all attachments have one $u$-value.
@@ -89,7 +89,7 @@ $$
 g'&\le p_a(D')=g+\tfrac12 Z^2\\
 &=g-\tfrac12\sum_{i=0}^n(z_{i+1}-z_i)^2\le g-1,\qquad z_0=z_{n+1}=0 .
 \end{aligned}
-\tag{292}
+\qquad\text{(292)}
 $$
 
 [The genus-zero exclusion](genus.md#statement-and-implications) gives $g'\ge1$. This proves Proposition 124.
@@ -103,7 +103,7 @@ $$
 g&=2,\quad g'=1,\quad N=6,\quad \deg P/\deg Q=5/4,\\
 (b_i)&=(4,2),\qquad(a_j)=(5,1),\qquad T=2B_\ast,
 \end{aligned}
-\tag{293}
+\qquad\text{(293)}
 $$
 
 where $B_\ast$ is a section. This is Lemma 126.
@@ -119,16 +119,16 @@ $$
 The equality includes $g'=1$, when both maps are constant. A common linear factor has an affine zero curve on which $u$ takes the corresponding value generically, by [(282)](degree.md#the-conic-pencil) and its first consequence. If $q$ varied on such a curve we would have a common zero on a general $q$-fiber since $z$ is a local coordinate there. Thus the image lies on a line $q=\text{constant}$ whose closure meets $o$. The fiber of $u$ must therefore be $U_\ast$. By the dimension count,
 
 $$
-W=f^{g-g'}\operatorname{span}_{\mathbb C}
+W=f^{g-g'}\mathop{\mathrm{span}}\nolimits_{\mathbb C}
 \lbrace h^{g'-1-j}f^j:0\le j\le g'-1\rbrace.
-\tag{294}
+\qquad\text{(294)}
 $$
 
 At a pole of $z$ on the general $q$-curve, $dz$ has order $-a_j-1$ and $u$ has order one. Since the canonical series is free of base points, the minimum order of the coefficients is
 
 $$
 a_j+1=(g-1)\nu_j(h)+g-g'.
-\tag{295}
+\qquad\text{(295)}
 $$
 
 Taking differences gives $g-1\mid N-2$. At $C_0$ the full-field divisibility in [(282)](degree.md#the-conic-pencil) gives $g-1\mid N-\lambda+1$. Therefore $g-1\mid3-\lambda$.
@@ -149,19 +149,19 @@ On each fiber $q$ has pole order two at that section, while $z-tq$ has pole orde
 
 $$
 q=v^2+B(t),\qquad z=tq+A(t)v+C(t).
-\tag{296}
+\qquad\text{(296)}
 $$
 
 For general $q$, the double cover $v^2=q-B(t)$ has genus one and two points over infinity. Since the finite roots are simple, $\deg B=4$. At the two points $v$ has opposite leading coefficients. To give orders five and one for $z$, the terms $Av,C$ must have the same order five. Thus $\deg A=3,\deg C=5$. With $\beta a_3\ne0$, we have
 
 $$
 [t^4]B=-\beta^2,\qquad[t^3]A=a_3,\qquad[t^5]C=-a_3\beta .
-\tag{298}
+\qquad\text{(298)}
 $$
 
 ### Counting the missing curves
 
-The **original** affine plane embeds in $S$ over the finite plane. Its lift to the normalization is quasi-finite and birational, hence open by Zariski's Main Theorem, and that open set is smooth. The missing prime divisors form a basis of $\operatorname{Pic}(S)$ by localization, since the original plane is factorial with only constant units. Here $\rho=2+6=8$. Seven classes come from $B_\ast,C_0,\ldots,C_5$. There is a ramification prime over a finite curve by [(267)](degree.md#two-directions-of-a-finite-cover). Thus exactly one further prime $R$ occurs, and there are no contractions over the finite plane. Over it $S$ is the finite normalization.
+The **original** affine plane embeds in $S$ over the finite plane. Its lift to the normalization is quasi-finite and birational, hence open by Zariski's Main Theorem, and that open set is smooth. The missing prime divisors form a basis of $\mathop{\mathrm{Pic}}\nolimits(S)$ by localization, since the original plane is factorial with only constant units. Here $\rho=2+6=8$. Seven classes come from $B_\ast,C_0,\ldots,C_5$. There is a ramification prime over a finite curve by [(267)](degree.md#two-directions-of-a-finite-cover). Thus exactly one further prime $R$ occurs, and there are no contractions over the finite plane. Over it $S$ is the finite normalization.
 
 By [Gurjar and Miyanishi](#gmsingular), the part of $R$ there is an affine line. It has one point at infinity on its smooth completion. The branch parametrization with degree ratio $5:4$ shows that $z,q$ both go to infinity there and the image is $o$, so $t$ also has a pole.
 
@@ -171,14 +171,14 @@ In the chart of (296), the determinant is $2D_3$ with
 
 $$
 D_3(t,v)=v^3+A'(t)v^2+(B(t)+C'(t))v-\tfrac12 A(t)B'(t).
-\tag{297}
+\qquad\text{(297)}
 $$
 
 Its divisor is the restriction of $R$ with coefficient one. Thus $D_3$ is irreducible. Put $X=v/t^2$. As $t\to\infty$, $D_3(t,t^2X)/t^6$ tends to
 
 $$
 X^3+3a_3X^2+(-5a_3\beta-\beta^2)X+2a_3\beta^2 .
-\tag{299}
+\qquad\text{(299)}
 $$
 
 This has the root $\beta$, which cannot be triple by the quadratic and constant coefficients. On the completion of $R$, $X$ is regular at each pole of $t$ by the monic equation. Its limiting values, counted with the local degrees of $t$, give these three roots. Hence there are at least two poles. Outside the unique point over infinity they can occur only on $D$. Thus $R\cdot D=1$, a transverse intersection in the finite part with $t$ having a simple pole there by (290). The remaining pole has order two. **The cubic in the chart is an affine line with one finite point removed.**
@@ -191,7 +191,7 @@ Parameterize $D_3=0$ by $w\in\mathbb C^\times$ with $w=0$ the simple pole. After
 
 $$
 t=w^2+d_0 w+c/w,\qquad c\ne0 .
-\tag{300}
+\qquad\text{(300)}
 $$
 
 For the translation subtract the corresponding multiple of $q$ from $z$. This keeps (296) and the degree conditions. Since $w^3+d_0w^2-tw+c=0$ expresses $1/w$ as a polynomial in $t,w$, both $(1,w,w^2)$ and $(1,v,v^2)$ are bases of the coordinate ring over $\mathbb C[t]$. Write $v=H_0(t)+H_1(t)w+H_2(t)w^2$. For the three conjugates,
@@ -212,7 +212,7 @@ gives $d_0=0,\ H_1=-\mu c,\ H_2=-\mu t$. Divide $v$ by $-\mu$ and both outputs b
 
 $$
 v=H(t)+cw+tw^2,\qquad t=w^2+c/w,\qquad H=\beta t^2+pt+r .
-\tag{301}
+\qquad\text{(301)}
 $$
 
 To compute the polynomial of $Y=cw+tw^2$, reduce $Y,Yw,Yw^2$ using $w^3=tw-c$. The multiplication matrix and its characteristic polynomial are
@@ -233,7 +233,7 @@ Then $D_3(t,v)=\Phi(v-H)$. Compare the quadratic and constant coefficients in $v
 
 $$
 A'=-3H-2t^2,\qquad AB'/2+\Phi(-H)=0.
-\tag{302}
+\qquad\text{(302)}
 $$
 
 At the small root $w=c/t+O(t^{-4})$ so $Y=2c^2/t+O(t^{-4})$. Boundedness of $q$ there and integration of $A'$ give
@@ -243,7 +243,7 @@ $$
 B&=-H^2-4\beta c^2t+b,\\
 A&=-(\beta+2/3)t^3-\tfrac32pt^2-3rt+a .
 \end{aligned}
-\tag{303}
+\qquad\text{(303)}
 $$
 
 Substitute in the second identity of (302). Read the coefficients in this order, using the preceding row each time.

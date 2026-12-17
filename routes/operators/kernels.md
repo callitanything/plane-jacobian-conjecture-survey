@@ -62,7 +62,7 @@ There is a related test on a **single** element. In [Q0122](../../cases/Q0122.md
 Let $X=V\partial_x-U\partial_y$ be a polynomial vector field on the complex plane with a polynomial slice $Q$. Write $\omega=U\thinspace dx+V\thinspace dy$ and
 
 $$
-D(h)=X(h)+h\thinspace\operatorname{div}X,\qquad
+D(h)=X(h)+h\thinspace\mathop{\mathrm{div}}\nolimits X,\qquad
 \mathcal N(D)=\bigcup_{j\ge1}\ker D^j.
 $$
 
@@ -81,7 +81,7 @@ $$
 
 Consequently $\ker D=J(Q,\ker X)$ as vector spaces. In the absence of first integrals $D$ is injective. In the other case $\Delta\ne0$ because $dT=\Delta\omega$ and $T$ is nonconstant. Every polynomial in $T$ has a polynomial primitive in $T$, proving the formula for the kernel. The same subtraction as for $D_P$ works because $D(Qh)=h+QD(h)$. Conversely $D(\Delta f)=\Delta X(f)$, proving the formula for the union.
 
-Thus **some iterate of $D$ kills $1$ if and only if $\operatorname{div}X=0$**. For the forward implication, $1\in\mathcal N(D)$ forces $\Delta$ to be a unit, and $D(\Delta)=0$. For the reverse implication use $D(1)=\operatorname{div}X$.
+Thus **some iterate of $D$ kills $1$ if and only if $\mathop{\mathrm{div}}\nolimits X=0$**. For the forward implication, $1\in\mathcal N(D)$ forces $\Delta$ to be a unit, and $D(\Delta)=0$. For the reverse implication use $D(1)=\mathop{\mathrm{div}}\nolimits X$.
 
 When $T$ exists, even a nontrivial linear relation with constant coefficients among the iterates $D^i(1)$, $i\ge0$, suffices. Their span is then finite dimensional and invariant under $D$. For an eigenvector $h$ with eigenvalue $\lambda\ne0$ one would have $X(h/\Delta)=\lambda h/\Delta$. As $\Delta\ne0$, the extension $L=\mathbb C(x,y)$ of $K=\mathbb C(Q,T)$ is finite separable. On $K$ the derivation $X$ differentiates in $Q$ with $T$ fixed. Taking the norm $N$ of $h/\Delta$ gives
 

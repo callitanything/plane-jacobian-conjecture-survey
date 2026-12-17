@@ -8,22 +8,22 @@ Suppose we have chosen one polynomial $P$ with no affine critical points, all of
 
 Work over $\mathbb C$. Take $Y$ to be the normalization of the closure of the graph of $P$ in $\mathbb P^2\times\mathbb A^1$. Its projection to the value $t$ is proper. Its reduced boundary $D=Y\setminus\mathbb A^2$ is finite over the base and consists of disjoint affine lines, by [Vistoli, Theorem 1](#vistoli), and [Jelonek and Tibăr, Lemma 2.4](#jeltibar). Use general determinant-one linear coordinates with $\deg_y P=\deg P$ and constant leading coefficient. Write $\Omega=dx\wedge dy$.
 
-**[Q0082](../../cases/Q0082.md), Lemma 417.** For a boundary component $E$ put $m=-\operatorname{ord}_E x>0$ and $e=1+\operatorname{ord}_E\Omega$. At each point of $E$ the pair has a smooth cyclic cover of the germ, unramified off the center, with coordinates
+**[Q0082](../../cases/Q0082.md), Lemma 417.** For a boundary component $E$ put $m=-\mathop{\mathrm{ord}}\nolimits_E x>0$ and $e=1+\mathop{\mathrm{ord}}\nolimits_E\Omega$. At each point of $E$ the pair has a smooth cyclic cover of the germ, unramified off the center, with coordinates
 
 $$
 \begin{aligned}
 x&=v^{-m},\qquad y=B(v)+v^{m+e}u,\\
 \Omega&=m v^{e-1}du\wedge dv,\qquad p=P(x,y)\in\mathbb C[u,v].
 \end{aligned}
-\tag{1165}
+\qquad\text{(1165)}
 $$
 
 Here $B$ is a finite Laurent polynomial and $p(u,0)$ is nonconstant. For the degree $a$ of the cover and the local degree $r_0$ of $P|_E$ we have
 
 $$
 a\mid m,\qquad \gcd(a,e)=1,\qquad
-r=\operatorname{ord}_{u=0}(p(u,0)-p(0,0))=a r_0 .
-\tag{1166}
+r=\mathop{\mathrm{ord}}\nolimits_{u=0}(p(u,0)-p(0,0))=a r_0 .
+\qquad\text{(1166)}
 $$
 
 **Why the cover is smooth.** The affine chart with projective coordinates $[1:y/x:1/x]$ contains the whole boundary. On its inverse image the function $z=1/x$ defines an affine-line fibration, trivial for $z\ne0$. Its order along $E$ is $m$. Pull back by $z=v^m$ and normalize. The open part over $v\ne0$ is irreducible and dense by flat base change. At a general point of $E$ extracting the root of a unit shows that the new fiber has multiplicity one above $E$ and the map is locally an isomorphism. By [Gurjar and Miyanishi, Lemma 2.2(2)–(3)](../curves/conics.md#gmaone), the components in this normal affine surface are disjoint affine lines, with no singularity on a component of multiplicity one. Thus $v$ is a coordinate above $E$. The same fiber assertions are reproduced in [Jelonek and Tibăr, Theorem 2.2(b)–(c)](#jeltibar).
@@ -41,7 +41,7 @@ The form $\Omega/v^{e-1}$ has no divisorial zeros or poles on the smooth cover. 
 
 $$
 dp\wedge dq=\Omega .
-\tag{1167}
+\qquad\text{(1167)}
 $$
 
 The choices at different points are independent.
@@ -63,12 +63,12 @@ A noncoordinate $P$ satisfying this test would give a counterexample. Conversely
 The next statements concern holomorphic germs only. Use
 
 $$
-D_0=\lbrace v=0\rbrace,\qquad p(0)=0,\qquad r=\operatorname{ord}_u p(u,0)<\infty,
+D_0=\lbrace v=0\rbrace,\qquad p(0)=0,\qquad r=\mathop{\mathrm{ord}}\nolimits_u p(u,0)<\infty,
 $$
 
 $$
 dp(0)=0,\qquad \Omega=v^{e-1}A(u,v)\thinspace du\wedge dv,\quad A(0)\ne0,\quad e\ge1.
-\tag{1168}
+\qquad\text{(1168)}
 $$
 
 Let $G(p)$ consist of germs of biholomorphisms preserving $p$ and fixing $D_0$ pointwise. Let $\lambda$ denote their multiplier on the normal line at the origin.
@@ -77,7 +77,7 @@ Let $G(p)$ consist of germs of biholomorphisms preserving $p$ and fixing $D_0$ p
 
 $$
 n=(e-1)r+1-\mu,\qquad n\ge e .
-\tag{1169}
+\qquad\text{(1169)}
 $$
 
 For each $g\in G(p)$ there is a unique $h\in H=\lbrace h\in G(p):q\circ h=q\rbrace$ with the same differential at zero. In particular
@@ -85,7 +85,7 @@ For each $g\in G(p)$ there is a unique $h\in H=\lbrace h\in G(p):q\circ h=q\rbra
 $$
 H\xrightarrow{\ \lambda\ }\lambda(G(p)) \text{ is an isomorphism},
 \qquad |\lambda(G(p))|\mid\gcd(n,e).
-\tag{1170}
+\qquad\text{(1170)}
 $$
 
 The input $g$ need not preserve $\Omega$ or $q$ and can have infinite order.
@@ -100,14 +100,14 @@ $$
 
 $$
 J(p,R)/v^{e-1}=e p_u B+vJ(p,B).
-\tag{1171}
+\qquad\text{(1171)}
 $$
 
 At zero the right side vanishes. The left side is $(\lambda(g)^e-1)A(0)$ there, so $\lambda(g)^e=1$. Put $q_t=q+tR$. It follows that $A_t=J(p,q_t)/v^{e-1}$ is a unit on a common neighborhood for $0\le t\le1$. Use the flow $\phi_t$ of
 
 $$
 -\frac{vB}{A_t}\big(-p_v\partial_u+p_u\partial_v\big).
-\tag{1172}
+\qquad\text{(1172)}
 $$
 
 The vector field has order at least two at the origin, so the flow exists as germs through time one, fixes $D_0$ pointwise and has identity differential. It satisfies $p\circ\phi_t=p$ and $q_t\circ\phi_t=q$. Thus $h=g\circ\phi_1$ works. Compare the homotopy for forms with a simple zero in [Kourliouros, Lemma 2.3 and Proposition 2.4](#martinet). Here divisibility by $v^e$ and the common nonzero value of $A_t$ control the flow through the whole interval.
@@ -120,7 +120,7 @@ The vector field has order at least two at the origin, so the flow exists as ger
 
 $$
 \mu=(s-1)(r-1)+s\mu(\bar p).
-\tag{1173}
+\qquad\text{(1173)}
 $$
 
 If the action also preserves $\Omega$, then $s\mid e$, and $\mu(\bar p)=0$ suffices for (1167). Indeed after linearizing, the action is $(U,V)\mapsto(U,\zeta V)$ for a primitive $s$-th root $\zeta$. Write $W=V^s$. Intersecting $p_U$ with $V^{s-1}\bar p_W(U,V^s)$ gives (1173), since the finite flat pullback multiplies intersections by $s$. Invariance of the form gives, with $C$ a unit,

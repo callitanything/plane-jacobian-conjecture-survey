@@ -11,8 +11,8 @@ This chapter gives the project argument of [Q0029](../../cases/Q0029.md), Theore
 Suppose $J(P,Q)=c\in\mathbb C^\times$ for $P,Q\in A=\mathbb C[x,y]$. Set $z=P$, $K=\mathbb C(z)$ and $L=\mathbb C(x,y)$. Consider **any** field
 
 $$
-K(Q)\subsetneq M\subseteq L,\qquad N=[M:K(Q)]>1 .
-\tag{244}
+K(Q)\subsetneq M\subseteq L,\qquad N=[M:K(Q)] > 1 .
+\qquad\text{(244)}
 $$
 
 The general level of $P$ is geometrically integral by [the irreducibility argument](../polynomials/primitives.md#which-poles-can-be-subtracted). In particular $K$ is algebraically closed in $L$. Write $C$ for the smooth geometrically integral projective curve of $M$ over $K$, $g$ for its genus, and $k$ for the **number** of geometric poles of $q=Q$ on $C$. The orders of the poles sum to $N$. The case $M=L$ is allowed. A pole of $q$ can only have points at infinity above it in the completed general fiber of $P$.
@@ -21,7 +21,7 @@ The general level of $P$ is geometrically integral by [the irreducibility argume
 
 $$
 2g\ge(k-2)(d-1),\qquad d\le4g+2.
-\tag{245}
+\qquad\text{(245)}
 $$
 
 **Why it matters.** If the general fiber of $P$ is rational, apply the first assertion to $M=L$. Only $[L:K(Q)]=1$ is possible. A reduced fraction $U/V$ in the birational inverse would send the curve $V(P,Q)=0$ into the finite set $U=V=0$ under $(P,Q)$ if $V$ were nonconstant. Local invertibility forbids this. Thus the inverse is polynomial.
@@ -57,7 +57,7 @@ for $E$, also in the original coordinates. These descriptions imply two facts.
 
 $$
 \lambda\exp(i\gamma\theta),\qquad \lambda\in\Lambda\subset\mathbb C^\times.
-\tag{246}
+\qquad\text{(246)}
 $$
 
 Indeed, for $\deg A_j=a$ and leading coefficient $\alpha$, the ratios $t/R^{1/a}$ approach the simple roots of $\alpha u^a=\exp(i\theta)$ uniformly as $R$ tends to infinity. Evaluate the leading term of $B_j$ there. The resulting finite set $\Lambda$ at angle zero is stable under multiplication by $\rho=\exp(2\pi i\gamma)$. Each orbit has length $d$ even when several curves give the same orbit.
@@ -70,7 +70,7 @@ The projection of $W$ to the $z$-line is proper, with generic fiber $C$. After r
 
 $$
 U=\lbrace(z,q):|q|>D(1+|z|)^\gamma\rbrace
-\tag{247}
+\qquad\text{(247)}
 $$
 
 the normalization is an unbranched cover. Contract $z$ along the line to zero, keeping $q$ fixed. For any loop in $B$ one can choose a constant $q$ of sufficiently large modulus. The loop at this $q$ acts trivially on every sheet by the contraction, which can pass through exceptional values of $z$. Over the loop, the connected components over a sufficiently large circle in $q$ correspond continuously to individual poles by the local power map at each pole. One circle works along the whole loop by compactness. Hence pole monodromy is trivial. Each connected component of the finite étale pole locus over $B$ has degree one, proving rationality over $K$.
@@ -96,7 +96,7 @@ The resulting compact curve has an automorphism of finite order $h_i$ divisible 
 $$
 2g_i-2\ge-2h_i+k_i(h_i-1),\qquad
 2g_i\ge(k_i-2)(d-1).
-\tag{248}
+\qquad\text{(248)}
 $$
 
 For $k_i=1$ use nonnegativity in the second inequality.
@@ -109,7 +109,7 @@ Use one vertex per piece and one edge per common boundary circle, allowing paral
 
 $$
 b_1=1-r+\sum_u(a_u-1)\ge(d-1)(r-1).
-\tag{249}
+\qquad\text{(249)}
 $$
 
 Indeed keep just one inner vertex per orbit, with all its incident edges. This still connects the outer vertices since all members of an orbit have the same outer neighbors. Thus the sum over representatives is at least $r-1$, and the original sum is at least $d$ times that much.
@@ -134,7 +134,7 @@ Put the pole at infinity. Translate the parameter $s$ to remove the next coeffic
 
 $$
 q=f_z(s)=a(z)s^N+\sum_{j=0}^{N-2}b_j(z)s^j,\qquad a\in K^\times,\quad b_j\in K .
-\tag{250}
+\qquad\text{(250)}
 $$
 
 At each allowed $z$ put $w=a(z)^{1/N}s$, choosing any root. The resulting monic centered polynomial has coefficients $B_j=b_j a^{-j/N}$. They are uniformly bounded on bounded sets of $z$.
@@ -143,7 +143,7 @@ This is the compactness behind the [polynomial Lyashko–Looijenga map](#dougher
 
 Where $z=P$ and $q=Q$ are bounded on the plane, $w$ is bounded by the monic equation. Consequently $H=a(P)s^N\in L$ is polynomial. It cannot vanish identically on a component of $P-\alpha$. Otherwise $w$ would tend to zero near that component, and boundedness of the $B_j$, including $B_0=b_0\in K$, would force $Q=b_0(\alpha)$ along it. This would contract a curve.
 
-Every $P-\alpha$ is nonempty and reduced. Along each component $H$ has order zero, so $N\mid\operatorname{ord}_\alpha a$ for every finite $\alpha$. Factoring the rational function gives an $N$-th root in $K$. We may therefore take $w\in L$. It is polynomial by integral closedness, and all $B_j\in K$ are polynomials in $z$ by boundedness at every finite value. Writing $Q=f^\ast(P,w)$ gives
+Every $P-\alpha$ is nonempty and reduced. Along each component $H$ has order zero, so $N\mid\mathop{\mathrm{ord}}\nolimits_\alpha a$ for every finite $\alpha$. Factoring the rational function gives an $N$-th root in $K$. We may therefore take $w\in L$. It is polynomial by integral closedness, and all $B_j\in K$ are polynomials in $z$ by boundedness at every finite value. Writing $Q=f^\ast(P,w)$ gives
 
 $$
 c=f^\ast_w(P,w)J(P,w).
@@ -160,7 +160,7 @@ $$
 q=f_z(s)&=\sum_{j=-r}^{t} c_j(z)s^j,\qquad r,t>0,\quad r+t=N,\\
 &c_{-r}c_t\ne0,\qquad c_j\in K .
 \end{aligned}
-\tag{251}
+\qquad\text{(251)}
 $$
 
 We need each **term** $c_j(P)s^j$ to be polynomial on the plane. The coefficients by themselves change if $s$ is multiplied by an element of $K^\times$.
@@ -191,7 +191,7 @@ The **extension** across $\tau=0$ matters. For $s+\tau/s$ the two critical value
 
 $$
 1=\delta Q=\frac{\delta s}{s}\sum_{j=-r}^{t}j c_j(P)s^j.
-\tag{252}
+\qquad\text{(252)}
 $$
 
 Both factors are polynomial, and the sum is nonconstant as a Laurent polynomial in the transcendental element $s$ over $K$. This contradicts $A^\times=\mathbb C^\times$, finishing the exclusion of genus zero.

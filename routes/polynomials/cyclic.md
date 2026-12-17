@@ -27,7 +27,7 @@ The expression for $V$ is polynomial and $S\circ\sigma_\zeta=\zeta S$. Compare t
 
 $$
 dU J_{X,V}(R,H)+R J_{X,V}(U,H)\in\mathbb C^\times .
-\tag{869}
+\qquad\text{(869)}
 $$
 
 Conversely **any** solution of (869) in the independent variables $X,V$, with $U=1+X^iV$, gives a plane counterexample upon substitution. The [classification for two homogeneous generators](homogeneous.md#a-necessary-and-sufficient-equation) leads to this same equation.
@@ -42,20 +42,20 @@ If the difference started with $X^{-j}C(Y)$ at $X=0$ for $j>0$, its bracket with
 
 ## What the punctured line forces
 
-The initial bounds also explain the strict sign in the first test. Write $M=\deg_Y P$, $N=\deg_Y Q$ and $r=M/N$ for a Keller pair with $M,N>0$. Take Laurent series $X=x(t)$, $Y=y(t)$, with $x$ nonconstant and bounded, $h=\operatorname{ord}_t(x-x(0))$. Suppose
+The initial bounds also explain the strict sign in the first test. Write $M=\deg_Y P$, $N=\deg_Y Q$ and $r=M/N$ for a Keller pair with $M,N>0$. Take Laurent series $X=x(t)$, $Y=y(t)$, with $x$ nonconstant and bounded, $h=\mathop{\mathrm{ord}}\nolimits_t(x-x(0))$. Suppose
 
 $$
-\operatorname{ord}_t Q=-b<0,\qquad \operatorname{ord}_t P>-rb.
+\mathop{\mathrm{ord}}\nolimits_t Q=-b<0,\qquad \mathop{\mathrm{ord}}\nolimits_t P>-rb.
 $$
 
 Then $y$ has a pole of order $B$ and
 
 $$
 B>h+(1+r)b .
-\tag{863}
+\qquad\text{(863)}
 $$
 
-For the proof ([Q0066](../../cases/Q0066.md), Theorem 303), replace $Y$ by $y(t)+s$ and give $s$ weight $\lambda$ and $t$ weight one. The minimum weights $f,g$ of the two polynomials satisfy $g\le-b$ and $f+g\le h+\lambda$ by the Jacobian identity in $t,s$. At very negative $\lambda$ the latter inequality is strict and $f/g$ tends to $r$. As long as it is strict, on each interval with single minimizing powers $j,k$ of $s$ the initial Jacobian vanishes, giving $kf-jg=0$. Hence $f/g$ is constant by continuity across finitely many corners. Equality must eventually occur, by the hypothesis on $\operatorname{ord} _ t P$ as $\lambda\to+\infty$. At first equality write $g=-b _ \ast$, so $b_\ast\ge b$, $f=-rb_\ast$ and $\lambda_\ast=-h-(1+r)b_\ast$. If $-B\ge\lambda_\ast$, substitute $s=Z-y(t)$ in both $s$-derivatives. All coefficients now have orders at least $h+b_\ast$ and $h+rb_\ast$ respectively. Both $Y$-derivatives would vanish on $X=x(0)$. This contradicts the Jacobian identity. The pair $P=Y,Q=X+Y$ at $x=t,y=t^{-1}$ shows why equality in the hypothesis is insufficient.
+For the proof ([Q0066](../../cases/Q0066.md), Theorem 303), replace $Y$ by $y(t)+s$ and give $s$ weight $\lambda$ and $t$ weight one. The minimum weights $f,g$ of the two polynomials satisfy $g\le-b$ and $f+g\le h+\lambda$ by the Jacobian identity in $t,s$. At very negative $\lambda$ the latter inequality is strict and $f/g$ tends to $r$. As long as it is strict, on each interval with single minimizing powers $j,k$ of $s$ the initial Jacobian vanishes, giving $kf-jg=0$. Hence $f/g$ is constant by continuity across finitely many corners. Equality must eventually occur, by the hypothesis on $\mathop{\mathrm{ord}}\nolimits _ t P$ as $\lambda\to+\infty$. At first equality write $g=-b _ \ast$, so $b_\ast\ge b$, $f=-rb_\ast$ and $\lambda_\ast=-h-(1+r)b_\ast$. If $-B\ge\lambda_\ast$, substitute $s=Z-y(t)$ in both $s$-derivatives. All coefficients now have orders at least $h+b_\ast$ and $h+rb_\ast$ respectively. Both $Y$-derivatives would vanish on $X=x(0)$. This contradicts the Jacobian identity. The pair $P=Y,Q=X+Y$ at $x=t,y=t^{-1}$ shows why equality in the hypothesis is insufficient.
 
 We also need the opposite end ([Q0061](../../cases/Q0061.md), Proposition 278). If $Y=1/t$, $X=f(t)$ is a bounded Puiseux series, $P$ stays bounded and $Q$ has pole order at least one in $t$, the pair is triangular up to translation and scaling. Otherwise $P$ depends on $Y$ and some positive power of $u$ in $P(f(t)+u,1/t)$ has unbounded coefficient, by substitution back. Choose the smallest $\sigma>0$ making all coefficients bounded after $u=t^\sigma w$. The initial forms are $H(w)$ of positive degree and $t^{-q}B(w)$ with $q\ge1$. The bracket in $t,w$ starts with $qH'B\thinspace t^{-q-1}$ and is also $J(P,Q)t^{\sigma-2}$. This forces $\sigma+q=1$, impossible. Thus $P$ depends only on $X$, and the conclusion follows from $P' Q_Y\in\mathbb C^\times$.
 
@@ -65,7 +65,7 @@ Apply these results when $P$ is constant on $X^iY=g(X)$, where $g(0)\ne0$ and $\
 
 $$
 i>1+(1+r)b .
-\tag{867}
+\qquad\text{(867)}
 $$
 
 Thus (869) has no solution for $i=2$. For $i\ge3$ it remains a construction problem. A polynomial solving a leading equation below alone would fall short of (869).
@@ -86,7 +86,7 @@ Here the coefficients are Laurent polynomials in $X$. Write $r=m/n$ in lowest te
 $$
 c_1 X^{-mh}B(S)^m,\qquad c_2 X^{-nh}B(S)^n,
 \qquad h\in\mathbb Z_{>0},\quad c_1 c_2\ne0.
-\tag{894}
+\qquad\text{(894)}
 $$
 
 To see this, first put $Y=X^{-\nu}Z$ for $\nu>0$. Both restrictions at $X=0$ have degree at least two by the line criterion. Hence the minimum weights have sum at most $-4\nu<1-\nu$. As in the proof of (863), their ratio stays $r$ from $\nu=\infty$ down to $\nu=i$. At $\nu=i$ the substitution reads $S=1-Z$. Vanishing of the leading Jacobian makes the ratio of the $n$-th power of the first leading polynomial to the $m$-th power of the second constant. Factorization gives (894), also a case of [GGV, Proposition 2.1(2b)](newton.md#ggvshape).
@@ -102,7 +102,7 @@ Average $\zeta^{-1}T(\zeta S)$ over $\zeta^d=1$. Since $B^n$ is invariant, this 
 $$
 \deg T=\frac{(i-1)\deg B}{h}\in 1+d\mathbb Z_{>0},\qquad
 mh\equiv i-1\pmod d .
-\tag{896}
+\qquad\text{(896)}
 $$
 
 For the last congruence multiply the formula for $\deg T$ by $mh$. In [Q0067](../../cases/Q0067.md), Example 313, $d\ge3$, $w$ is a positive multiple of $d$, $i=5w+1$, $h=i$ and $\deg B=i(d+1)$. Hence the displayed degree would be $5w(d+1)$, divisible by $d$. This excludes a mate although both endpoint equations in that example hold. The first test depends only on $Q$ since $\deg B/h$ is the degree in $S$ of its leading coefficient divided by its pole order in $X$.
@@ -122,7 +122,7 @@ with $H>0,\theta$ integers, $c_0\in\mathbb C^\times$, $0\ne F\in\mathbb C[Z]$. *
 
 $$
 T'-\frac{\theta}{H}\frac{F'}{F}T=1 .
-\tag{947}
+\qquad\text{(947)}
 $$
 
 Indeed take $\xi=Q^{1/H}=sF^{1/H}+O(1)$ and invert this series at infinity. Writing $c_1=J_{X,Y}(Q,P)$ gives
@@ -133,7 +133,7 @@ $$
 
 The coefficient of $\xi^{\theta-H}$ in $P$, divided by $c_0c_1/H$, is a function $g$ with $g'=F^{-\theta/H}$. Then $F^{\theta/H}g$ solves (947). Its average over the conjugates in $\mathbb C(Z,F^{1/H})/\mathbb C(Z)$ is rational and still solves it, since the derivative extends uniquely to this algebraic extension. The argument also works when $\theta-H$ is negative. It uses the Jacobian of **both** input coordinates with respect to the two parameters.
 
-**Application to a leading coefficient ([Q0068](../../cases/Q0068.md), Theorem 318).** Suppose that $Q$ has a polynomial mate. Put $N=\deg_Y Q$, $N_c=\deg_Y Q(c,Y)$ with $0<N_c<N$, and $u=\operatorname{ord}_c [Y^N]Q$. Use $d=1$ in general, or $d\ge2$ when $c\ne0$ and $Q\in\mathbb C(X)[(1-X^iY)^d]$ for an integer $i\ge1$. Then
+**Application to a leading coefficient ([Q0068](../../cases/Q0068.md), Theorem 318).** Suppose that $Q$ has a polynomial mate. Put $N=\deg_Y Q$, $N_c=\deg_Y Q(c,Y)$ with $0<N_c<N$, and $u=\mathop{\mathrm{ord}}\nolimits_c [Y^N]Q$. Use $d=1$ in general, or $d\ge2$ when $c\ne0$ and $Q\in\mathbb C(X)[(1-X^iY)^d]$ for an integer $i\ge1$. Then
 
 $$
 u\le N-N_c\qquad\text{or}\qquad
@@ -141,13 +141,13 @@ u\le N-N_c\qquad\text{or}\qquad
 u>N,\\
 u\big(N-(d+1)N_c\big)\ge N(N-N_c).
 \end{cases}
-\tag{924}
+\qquad\text{(924)}
 $$
 
-Suppose $u>N-N_c$. Let $v_j=\operatorname{ord}_c[Y^j]Q$ with missing coefficients ignored. Choose
+Suppose $u>N-N_c$. Let $v_j=\mathop{\mathrm{ord}}\nolimits_c[Y^j]Q$ with missing coefficients ignored. Choose
 
 $$
-\lambda=\max_{j<N}\frac{u-v_j}{N-j}\ \ge\ \frac{u}{N-N_c}>1.
+\lambda=\max_{j\lt N}\frac{u-v_j}{N-j}\ \ge\ \frac{u}{N-N_c}>1.
 $$
 
 Substitute $X=c+s^{-e},Y=s^{e\lambda}Z$ with $e$ a positive common denominator. Here $H/e=\lambda N-u\ge\lambda N_c>0$ and $\theta/e=\lambda-1>0$. The leading polynomial has degree $N$, at least two terms and no constant term. In the cyclic case the coefficients in powers of $1-X^iY$ are regular at $c$, by the invertible affine substitution there. Their top terms have distinct $Z$-degrees divisible by $d$. Hence $F\in\mathbb C[Z^d]$ and it has at least $d+1$ distinct roots. A rational solution of (947) has no finite poles when $\theta>0$, by comparing leading terms, and must vanish at all these roots. At infinity this gives
@@ -160,7 +160,7 @@ Thus $u>N$ and $dN\lambda\le(d+1)u-N$. Inserting the lower bound for $\lambda$ p
 
 ## When some exponents are integral
 
-Suppose $\theta<0$. Write $\alpha=-\theta/H$, let $\beta_x=\alpha\operatorname{mult}_x F$ at the roots of $F$, and put
+Suppose $\theta<0$. Write $\alpha=-\theta/H$, let $\beta_x=\alpha\mathop{\mathrm{mult}}\nolimits_x F$ at the roots of $F$, and put
 
 $$
 I=\sum_{\beta_x\in\mathbb Z}\beta_x,\qquad
@@ -171,7 +171,7 @@ $$
 
 $$
 J_\ast\le 1+I.
-\tag{958}
+\qquad\text{(958)}
 $$
 
 For prescribed multiplicities with **freely movable distinct roots** this is also sufficient.
@@ -202,7 +202,7 @@ with $j\equiv1\bmod d$. For any $A\in\mathbb C[X]$ having a root $x\ne0$ of mult
 
 $$
 \begin{aligned}
-T_\nu&=[A]_{<i}+X^iR_\nu,& W_\nu&=X^{-i}(AU-T_\nu),\\
+T_\nu&=[A]_{\lt i}+X^iR_\nu,& W_\nu&=X^{-i}(AU-T_\nu),\\
 B&=X^{-2}S(1-U)+S^j\prod_{\nu=1}^k W_\nu,\\
 Q&=X^{-b}(1-U)+B^d+X^{d\tau}U-\frac bd XU .
 \end{aligned}

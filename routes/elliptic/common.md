@@ -31,7 +31,7 @@ $$
 d_0+1+b&>0,\\
 8(d_0+1+b)\sqrt{(d_0+1)(d_0+c_0)}&>i^2(c_0-2b)^2 .
 \end{aligned}
-\tag{463}
+\qquad\text{(463)}
 $$
 
 The [contiguous relation](#dlmfcont) at $a=-n$ and the [terminating sum at one](#dlmfchuv) give
@@ -41,7 +41,7 @@ $$
 (n+c_0)F_{n+1}+n(1-x)F_{n-1}&=(2n+c_0-(n+b)x)F_n,\\
 F_n(1)&=(c_0-b)_n/(c_0)_n>0 .
 \end{aligned}
-\tag{464}
+\qquad\text{(464)}
 $$
 
 Omit the $F_{-1}$ term. Consecutive zeros would descend to $F_0=0$, impossible. Suppose $F_{d_0}(x)=F_\ell(x)=0$ with $d_0>0,\ i\ge2$. Choose $s^2=1-x$, taking $s>0$ if possible. Define
@@ -56,7 +56,7 @@ Then
 $$
 s(p_n v_{n+1}+p_{n-1}v_{n-1})
 =\big((n+b)s^2+n+c_0-b\big)v_n .
-\tag{465}
+\qquad\text{(465)}
 $$
 
 Use the intervals $I_1=\lbrace0,\ldots,d_0-1\rbrace$ and $I_2=\lbrace d_0+1,\ldots,\ell-1\rbrace$. The adjacent exterior values vanish and each interval contains a nonzero entry. For each $I$ set
@@ -65,7 +65,7 @@ $$
 \begin{aligned}
 B_I&=\sum_{n\in I}|v_n|^2,\qquad
 \eta_I=B_I^{-1}\sum_{n\in I} n|v_n|^2,\\
-R_I&=2 B_I^{-1}\operatorname{Re}\sum_{n\in I} p_n v_{n+1}\overline{v_n}.
+R_I&=2 B_I^{-1}\mathop{\mathrm{Re}}\nolimits\sum_{n\in I} p_n v_{n+1}\overline{v_n}.
 \end{aligned}
 $$
 
@@ -73,7 +73,7 @@ Multiply (465) by $\overline{v_n}$ and sum. The two off-diagonal sums are conjug
 
 $$
 R_I=(\eta_I+b)s+(\eta_I+c_0-b)/s .
-\tag{466}
+\qquad\text{(466)}
 $$
 
 For nonreal $s$ the imaginary part gives $(|s|^2-1)(\eta_I+b)=c_0-2b>0$. This determines $\eta_I$ uniquely, contradicting $\eta_{I_1}<\eta_{I_2}$.
@@ -86,7 +86,7 @@ D_I&=2\eta_I+c_0-R_I\\
 &\ge B_I^{-1}\sum_{n=d_0}^{\ell-1}p_n|v_{n+1}-v_n|^2>0,\\
 sD_I&=(s-1)\big(c_0-2b-(s-1)(\eta_I+b)\big).
 \end{aligned}
-\tag{467}
+\qquad\text{(467)}
 $$
 
 The inequality follows from $p_n+p_{n-1}\le2n+c_0$ by the arithmetic-geometric mean inequality for $n\ge1$. The endpoint values are zero and all edge weights are positive. For $0<s\le1$, $(s-1)(\eta_I+b)\le\max(0,-b)<c_0-2b$, impossible in (467). Thus $s>1$ and $x<0$.
@@ -95,13 +95,13 @@ Now sum differences from $v_{d_0}=0$. By Cauchy–Schwarz,
 
 $$
 |v_{d_0+j}|^2\le j\sum_{n=d_0}^{\ell-1}|v_{n+1}-v_n|^2
-\qquad(1\le j<i).
+\qquad(1\le j\lt i).
 $$
 
 Sum in $j$ to obtain $D_I\ge2p_{d_0}/(i(i-1))$. If $d_0+1+b>0$, maximize the quadratic in $s-1$ in (467). This gives
 
 $$
-2p_{d_0}/i^2<sD_I\le \frac{(c_0-2b)^2}{4(d_0+1+b)} ,
+2p_{d_0}/i^2\lt sD_I\le \frac{(c_0-2b)^2}{4(d_0+1+b)} ,
 $$
 
 contrary to (463).
@@ -133,7 +133,7 @@ Write $G_{[w]}$ for the homogeneous part of total degree $d+1-w$ of a polynomial
 $$
 G_{[3i]}=\alpha_i u^{D-i}\xi^{m-2i},\qquad
 \alpha_i=[S^{D-i}]A(S)^t,\qquad 0\le i\le f .
-\tag{460}
+\qquad\text{(460)}
 $$
 
 A polynomial solution of $J_{u,v}(z,q)=G$ requires $A(S)=S^f$. No conditions are imposed on any other homogeneous parts.
@@ -147,7 +147,7 @@ $$
 L_a(Y^{2j})&=\prod_{\nu=1}^j\frac{2\nu-1}{2\nu-1-2a},\qquad
 L_a(Y^{2j+1})=0 .
 \end{aligned}
-\tag{461}
+\qquad\text{(461)}
 $$
 
 Write $m=2\ell+\epsilon,\ \epsilon\in\lbrace0,1\rbrace$. Then
@@ -157,7 +157,7 @@ $$
 b&=\epsilon/2-t/6,\qquad c_0=\epsilon+1/2,\\
 \Pi_{m-2i,k-i}(r)&=a_i r^\epsilon F_{\ell-i}(r^2),\qquad a_i\ne0 .
 \end{aligned}
-\tag{462}
+\qquad\text{(462)}
 $$
 
 In fact $[r^\epsilon]\Pi$ is nonzero and the ratio from the coefficient of $r^{2j+\epsilon}$ to the next is $(j-\ell+i)(j+b)/((j+1)(j+c_0))$. The parameter $b$ is fixed because $m-2i-1-2(k-i)=t/3$.
@@ -190,7 +190,7 @@ Here $N$ is a positive integer by [degree descent](descent.md#the-exceptional-ra
 $$
 \sigma>1\quad\Longrightarrow\quad
 \lambda=c=B=C=0,\quad A(0)\ne0,\quad [S^{f-1}]A(S)=0 .
-\tag{455}
+\qquad\text{(455)}
 $$
 
 To exclude $r=0$, suppose it holds. Then $m$ is odd by [(417)](leading.md#four-degree-drops-for-an-arbitrary-right-side-of-this-shape), since $L_{d/3}$ is nonzero on even powers. Thus $t$ is even. For $t\equiv1\bmod3$ [weights one and two](leading.md#four-degree-drops-for-an-arbitrary-right-side-of-this-shape) give $c=C=0$. For $t\equiv2\bmod3$ use [(430)](endpoints.md#from-six-weights-to-three-equations), which only requires terms up to weight two and no division by $r$. Its first equation has $\Pi_{m,k_1}(0)=0,\ \Pi_{m-1,k_1}(0)\ne0$, forcing $c=0$ and then $C=0$. Thus $\xi=v,\ S=uv^2$, and $q$ is even in $v$.
@@ -203,7 +203,7 @@ For the roots $\xi_\nu$ over $S$ put $Z_\nu=A(S)\xi_\nu$. The leading terms sati
 
 $$
 \lim_{S\to\infty} Z_\nu^N/S=\theta\ne0\qquad\text{for every root}.
-\tag{456}
+\qquad\text{(456)}
 $$
 
 Indeed each factor has a single pole of $S$ and $Z^N/S$ has order zero there. The value equals the limit of $u^{fN-1}\xi^{2(fN-1)+N}$. For each factor one root over $u$ has the same leading term as the input $\xi$ on the same general line by [the proof of (415)](leading.md#why-the-leading-terms-must-agree). Thus every factor gives the same value.
@@ -217,7 +217,7 @@ $$
 H_j&\in\mathbb C[S],\qquad \deg H_j\le\lfloor j/N\rfloor,\\
 [S]H_N&=-(L'/N)\theta\ne0,\qquad g_j=A^{t-j}H_j .
 \end{aligned}
-\tag{457}
+\qquad\text{(457)}
 $$
 
 In fact the leading coefficients of $S^{1/N}$ occur equally often among the $N$-th roots of $\theta$. Their product expression is $(1-\theta S/Z^N)^{L'/N}$. The last equality in (457) is in the fraction field, with polynomial left side.
@@ -241,7 +241,7 @@ using $T_k((Y-r)^{m-1})$ and the nonvanishing of consecutive values. Hence $t[S^
 $$
 f=2,\quad N=1,\quad \sigma=1,\quad r\ne0,\quad
 (\lambda,B,C)\ne(0,0,0).
-\tag{468}
+\qquad\text{(468)}
 $$
 
 The case $f=1$ was [excluded earlier](weights.md#what-follows-from-each-theorem). Suppose $\lambda=B=C=0$. Then $c=0$ by [Theorem 161](leading.md#four-degree-drops-for-an-arbitrary-right-side-of-this-shape) for $t\equiv1\bmod3$ or by $B=mc^2/(r^2-1)$ in [(430)](endpoints.md#from-six-weights-to-three-equations) for $t\equiv2\bmod3$. These weights precede any correction, even for $\sigma=1$. Now [(409)](leading.md#two-sources-of-the-gap) implies (460). Indeed a correction $\xi^{t+1-j}S^a$ has weight $j+3(D-a)$, divisible by three only for $3\mid j$. Then $j\ge3$ and $D-a\ge\lceil j\sigma\rceil\ge3(f-1)$, making the weight greater than $3f$. Theorem 173 gives $A=S^f$, contrary to [(450)](descent.md#the-exceptional-ratio). Hence $q$ is nonhomogeneous, forcing $\sigma=1$ by (455). The only possibility is $f=2,N=1$, giving $d=7t,\ m=5t+1$.
@@ -251,13 +251,15 @@ The case $f=1$ was [excluded earlier](weights.md#what-follows-from-each-theorem)
 The construction below starts independently of [(389)](descent.md#three-poles-and-multiple-roots) and [(395)](descent.md#two-changes-that-preserve-the-problem). Take $q=u(v^2-u^2)$, $\xi=v-ru,\ r^2\ne1,\ S=u\xi^2,\ X=1/\xi,\ Z=\xi A(S)$. Suppose $A$ is monic of degree $f\ge2$, all its roots are multiple, and $a_0=A(0)\ne0$. Choose one root $\beta$, a constant $a\ne0$ and an integer $N\ge4$. This $N$ is a construction parameter. Use [(397), (396), (397)](descent.md#two-changes-that-preserve-the-problem) in order.
 
 $$
+\begin{gathered}
 \begin{aligned}
 S_1&=S-Z^N,& X_1&=A(S_1)/Z,& u_1&=S_1 X_1^2,& \eta&=1/X_1,\\
 w&=\eta-a,& T&=u_1 w^2,& Y_1&=w A(T),& X'&=1/w,\\
 k&=\beta/(a a_0),& S_2&=T-kY_1,& X_2&=A(S_2)/Y_1,\\
 U&=k a_0 X_2+S_2 X_2^2,& V&=1/X_2 .
-\end{aligned}
-\tag{458}
+\end{aligned} \\
+\text{(458)}
+\end{gathered}
 $$
 
 Regard $U,V$ as independent coordinates. Use the inverse substitutions to define $Q(U,V)=q(u,v)$.
@@ -293,7 +295,7 @@ D_1&=A(S_1)/A(S),\qquad D_2=A(S_2)/A(T),\\
 J_{u,v}(z,q)&=G=D_1D_2,\\
 M_1&=(2f+1)N-2,\qquad t=fN-1+f(f-1)M_1 .
 \end{aligned}
-\tag{459}
+\qquad\text{(459)}
 $$
 
 Use $m,d$ as in (460). The two-form transformation [(398)](descent.md#poles-in-the-two-charts) gives a rational solution $z=P(U,V)$. We check that it has no poles.
@@ -322,7 +324,7 @@ $$
 G&=c_1\thinspace\xi\thinspace S_1^{H'} Z^{-1-2D'}(1+E_1)\\
 &=c_2\thinspace\xi\thinspace Z^t(1-H'S/Z^N+E_2),\qquad \deg E_i<-w_\ast .
 \end{aligned}
-\tag{469}
+\qquad\text{(469)}
 $$
 
 Use total degree in $u,\xi$ and numerator degree minus denominator degree for rational functions. In $G=\xi X_1 D_2$ successively replace $X_1,w,T,Y_1,S_2$ by
@@ -343,7 +345,7 @@ $$
 dS_2=a^2(1+\beta A'(0)/a_0)\thinspace du-(\beta/a)\thinspace d\xi\ne0 .
 $$
 
-Use $N\ge4$ here. For $g=\operatorname{ord} _ \beta A$ the lowest part of $G$ is proportional to the $g$-th power of this linear form. If $g=3k'+1$, this power is outside the image, since $[(Y-r')^g]\ne0$ for integral $k'$ in the quotient by $T _ {k'}$ for any direction $r'$, including $\pm1$ by [(361)](weights.md#one-or-two-linear-conditions).
+Use $N\ge4$ here. For $g=\mathop{\mathrm{ord}}\nolimits _ \beta A$ the lowest part of $G$ is proportional to the $g$-th power of this linear form. If $g=3k'+1$, this power is outside the image, since $[(Y-r')^g]\ne0$ for integral $k'$ in the quotient by $T _ {k'}$ for any direction $r'$, including $\pm1$ by [(361)](weights.md#one-or-two-linear-conditions).
 
 These tests can hold simultaneously. Take $A=(S^2-1)^g$ with $g>0$ divisible by three, $\beta=1$ and $f=2g$. Then $t\equiv2\bmod3$. Choose a nonzero root $r$ of $\Pi_{m,d/3}$, whose roots are simple and avoid $\pm1$. Weight three vanishes. The direction of $dS_2$ is $r'=r+a^3/\beta$, so choose $a$ making it a root of $\Pi_{g,(g-1)/3}$ different from $r$. At both ends $2k$ is nonintegral for the corresponding $T_k$, so a degree $n$ polynomial in its image has a preimage of degree $n-1$. This verifies solvability for these homogeneous parts.
 

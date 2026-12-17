@@ -10,7 +10,7 @@ Let $k$ be algebraically closed of characteristic zero, $K=k((t))$, and use $J$ 
 
 $$
 k[[t]][x,y]\ \subset\ k[x,y][[t]]
-\tag{1190}
+\qquad\text{(1190)}
 $$
 
 is a **uniform** bound on the degrees of all coefficients in $t$. On the right the reductions modulo every $t^n$ are polynomial. The example below lives on the right and gives a [closed bidisc collision](../arithmetic/bidisc.md). Either uniform polynomiality in (1196) or the [alternative hypotheses of Proposition 437](../finite-maps/intersection.md#when-one-polynomial-would-suffice) would give a polynomial counterexample. Both remain open.
@@ -30,7 +30,7 @@ with $h\in k[T]$ nonconstant. Subscripts denote coefficients in $t$. Then $J(R,S
 
 $$
 1=J(R,a(R)Q_0-q'(R)P_1),\qquad Q_{-1}=q(R).
-\tag{1191}
+\qquad\text{(1191)}
 $$
 
 **Order two.** Write $Q_{-2}=q(R)$ with $q$ polynomial and $b=q'/a$. The subtractions now have coefficients $q(U)$ and $f(U)$ at orders $-2$ and $-1$, with $f$ rational. Suppress evaluation of one-variable functions at $R$. Use $aU_1=P_1$ and $aU_2=P_2-a'U_1^2/2$ to obtain
@@ -40,7 +40,7 @@ $$
 Q_{-1}&=bP_1+f,\\
 S&=aQ_0-q'P_2-\tfrac12 b'P_1^2-f'P_1,\qquad J(R,S)=1.
 \end{aligned}
-\tag{1192}
+\qquad\text{(1192)}
 $$
 
 The only possible finite poles of $f$ are poles of $b$. At one of order $m$ of $b$, say $c$, the identity $P_1-\rho=Q_{-1}/b$ with $\rho=-f/b$ shows that $\rho$ is regular there. Moreover $P_1-\rho$ vanishes along **each** irreducible factor of $R-c$ to at least $m$ times its multiplicity. Now
@@ -67,14 +67,14 @@ p&=R^2+tV+t^2y(2V-1)/6,\\
 q&=R^3+\tfrac34 tR(2V-1)\\
 &\quad+\tfrac18 t^2xy(4u^2+6u+5)+\tfrac14t^3xy^2 .
 \end{aligned}
-\tag{1193}
+\qquad\text{(1193)}
 $$
 
 Take $s^2=p$ with $s_0=R$ over $k(x,y)[[t]]$. Then
 
 $$
 q-s^3+\tfrac34 ts=-\frac{t^3}{32Rx^2}+O(t^4).
-\tag{1194}
+\qquad\text{(1194)}
 $$
 
 The exact Jacobian is $J(p,q)=-t^3D/8$ with
@@ -82,7 +82,7 @@ The exact Jacobian is $J(p,q)=-t^3D/8$ with
 $$
 D=1+\frac{ty}{6}(32u^3+44u^2-18u+5)
 -\frac{t^2y^2}{3}(4u-1).
-\tag{1195}
+\qquad\text{(1195)}
 $$
 
 **Derivation.** With $p=R^2+tA+t^2B$, the coefficients of orders two and three of $s^3-3ts/4$ are respectively
@@ -103,7 +103,7 @@ $$
 P_0=R^2,\quad Q_0=R^3,\quad J(P,Q)&=-t^3/8,\\
 Q-P^{3/2}+\tfrac34 tP^{1/2}&=-\frac{t^3}{32Rx^2}+O(t^4),
 \end{aligned}
-\tag{1196}
+\qquad\text{(1196)}
 $$
 
 where $(P^{1/2})_0=R$. In the following construction both components generate the same extension of degree five over $K(x,y)$. Thus normalizing to Jacobian one by replacing $Q$ with $-8t^{-3}Q$ attains pole order three, while $R$ has no polynomial mate.
@@ -115,7 +115,7 @@ $$
 H(x,z)&=\int_0^zD(x,v)\thinspace dv,\qquad H(x,Y)=y,\quad Y_0=y,\\
 (P,Q)&=(p(x,Y),q(x,Y)).
 \end{aligned}
-\tag{1197}
+\qquad\text{(1197)}
 $$
 
 Since $H(x,z)\equiv z\bmod t$, this gives unique polynomial coefficients successively. The chain rule with $Y_y=D(x,Y)^{-1}$ gives the required determinant. Substitution leaves the third coefficient of (1194) unchanged.
@@ -128,7 +128,7 @@ The leading coefficient in $z$ of the quintic $H$ is $16tx^6/15$. The polynomial
 
 $$
 a(0)=(1,0),\quad b(0)=(-1,-2).
-\tag{1198}
+\qquad\text{(1198)}
 $$
 
 Indeed $R=1$ at both centers. All coefficients of the chosen square root are regular there. Define
@@ -136,7 +136,7 @@ Indeed $R=1$ at both centers. All coefficients of the chosen square root are reg
 $$
 Z=t^{-3}(Q-P^{3/2}+3tP^{1/2}/4),\qquad
 (P_0,Z_0)=(R^2,-1/(32Rx^2)).
-\tag{1199}
+\qquad\text{(1199)}
 $$
 
 Then $J(P,Z)=-1/8$. Solve $(P,Z)=(1,-1/32)$ formally from either center, since the Jacobian is invertible. The root is one on both solutions, so $Q=1-3t/4-t^3/32$ at both. The centers distinguish the two lifts at every precision.

@@ -35,7 +35,7 @@ If $\omega$ is a nowhere vanishing regular two-form on $S$, then
 
 $$
 C\simeq\mathbb P^1,\qquad 2s+r<4.
-\tag{1330}
+\qquad\text{(1330)}
 $$
 
 If also $\omega=d\alpha$ for a regular one-form $\alpha$, then $s=1$, $r=0$, **every** component of the unique nonreduced fiber has multiplicity at least two and deleting this fiber gives $\mathbb A^2$.
@@ -52,7 +52,7 @@ Take $S=(\mathbb P^1\times\mathbb P^1)\setminus\Delta$. The diagonal is an ample
 
 $$
 v(a_n)\ge h\lceil n/2\rceil .
-\tag{1331}
+\qquad\text{(1331)}
 $$
 
 Assume $a_n\ne0$. Write $-M$ for the minimum coefficient valuation of $A(Bw)$. If $M\le0$ then $v(a_n)\ge hn$. Otherwise multiply by $\pi^M$ for a uniformizer $\pi$ and reduce. The resulting polynomial is nonzero of degree at most $n$. Before reduction, the coefficient of $w^i$ has valuation at least $M-hi$. The expansion in $w-1$ has the same bound because $A(Bw)=A(B(w-1)+B)$. The reduction therefore has zeros at $0,1$ of orders at least $\lceil M/h\rceil$. Hence $M\le h\lfloor n/2\rfloor$, giving (1331) from $v(a_n)\ge hn-M$.
@@ -65,7 +65,7 @@ The ceiling in (1331) can be attained. For $q=\lceil n/2\rceil$ take $A(z)=\pi^{
 
 $$
 w_1-w_0=B(t),\qquad h=-v_t(B)\ge2.
-\tag{1332}
+\qquad\text{(1332)}
 $$
 
 Here one may take two successive components under the cyclic action. If the original fiber has two components of multiplicity one, retain them directly with $t=u$. Then the same construction gives $h\ge1$, improved to $h\ge2$ when $\omega$ is exact.
@@ -86,7 +86,7 @@ with indices modulo $m$. Invariance of the pulled-back form gives the required n
 
 $$
 B_{i+1}(\zeta t)=\zeta^{-1}B_i(t),\qquad \sum_i B_i=0.
-\tag{1333}
+\qquad\text{(1333)}
 $$
 
 The coefficients of $t^{-1}$ are all equal and sum to zero. Thus each pole has order at least two. Summing consecutive translations gives the same conclusion for any two distinct components since their translation still has a pole.
@@ -110,14 +110,14 @@ $$
 v_p(a_n)&\ge\lceil n/2\rceil,\\
 v_p(a_n)&\ge n\quad\text{if }\omega=d\alpha.
 \end{aligned}
-\tag{1334}
+\qquad\text{(1334)}
 $$
 
 At a nonreduced fiber choose **one** component of multiplicity $m>1$. Pull back to the charts for $u=t^m$. The leading coefficient has order $m v_p(a_n)-(m-1)n$. Applying (1331) with $h\ge2$ gives
 
 $$
 m v_p(a_n)-(m-1)n\ge2\lceil n/2\rceil,\qquad v_p(a_n)\ge n.
-\tag{1335}
+\qquad\text{(1335)}
 $$
 
 These bounds use one pair of charts over the base point and require no relation among the other multiplicities.
@@ -126,7 +126,7 @@ Let $L_n$ consist of the regular functions of fiber degree at most $n$. Then $L_
 
 $$
 n(2-2g)-ns-r\lceil n/2\rceil,\qquad g=g(C).
-\tag{1336}
+\qquad\text{(1336)}
 $$
 
 If $2-2g\le s+r/2$, all these degrees are nonpositive. Each section space has dimension at most one, so $\dim L_n\le n+1$. Choose two algebraically independent regular functions on the affine surface, both in some $L_d$. Their monomials of total degree at most $N$ give $\binom{N+2}{2}$ independent elements of $L_{dN}$, a contradiction for large $N$. Thus $2-2g>s+r/2$, proving (1330). For an exact form, (1334) allows the stronger subtraction $nr$ in (1336), giving $s+r\le1$.

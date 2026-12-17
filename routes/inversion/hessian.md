@@ -2,7 +2,7 @@
 
 [Survey](../../README.md) · [Inversion and tensors](../README.md#inversion-and-tensors) · [Notation](../../guides/README.md) · [Sources](#sources) · [Check the five-variable example](../../tools/check_collision.py)
 
-The Hessian conjecture in $m$ variables, written **HC($m$)** here, asks whether $\nabla h$ has a polynomial inverse whenever $h$ is a polynomial and $\det\operatorname{Hess}h$ is a nonzero constant. Call such an $h$ a *Keller potential*. We work over $\mathbb C$ unless specified.
+The Hessian conjecture in $m$ variables, written **HC($m$)** here, asks whether $\nabla h$ has a polynomial inverse whenever $h$ is a polynomial and $\det\mathop{\mathrm{Hess}}\nolimits h$ is a nonzero constant. Call such an $h$ a *Keller potential*. We work over $\mathbb C$ unless specified.
 
 | Variables in the potential | What the evidence gives |
 | --- | --- |
@@ -11,7 +11,7 @@ The Hessian conjecture in $m$ variables, written **HC($m$)** here, asks whether 
 | Five | [Meng and Yang](#mengyang) give a polynomial with a gradient collision. The construction uses a common coordinate of two preimages in three variables. |
 | More than five | Add squares of new variables divided by two to the five-variable example. The old collision persists. |
 
-One special case in four variables is settled by [de Bondt and van den Essen, Theorem 5.1](matrices.md#nilsym). If $h=\tfrac12 X^T X+f$ with $\operatorname{Hess} f$ nilpotent, then $\nabla h$ is invertible. The nilpotence hypothesis requires $\det(I+t\operatorname{Hess}f)=1$ identically in $t$. A Keller potential only imposes a constant determinant at $t=1$ in this decomposition. See [the Gram matrix reduction](matrices.md#why-the-rank-of-the-pairing-appears).
+One special case in four variables is settled by [de Bondt and van den Essen, Theorem 5.1](matrices.md#nilsym). If $h=\tfrac12 X^T X+f$ with $\mathop{\mathrm{Hess}}\nolimits f$ nilpotent, then $\nabla h$ is invertible. The nilpotence hypothesis requires $\det(I+t\mathop{\mathrm{Hess}}\nolimits f)=1$ identically in $t$. A Keller potential only imposes a constant determinant at $t=1$ in this decomposition. See [the Gram matrix reduction](matrices.md#why-the-rank-of-the-pairing-appears).
 
 ## Doubling and a test on one polynomial
 
@@ -21,7 +21,7 @@ $$
 \begin{aligned}
 h(b,v)&=R(b)+v^T G(b),\\
 \nabla h&=\big(\nabla R(b)+DG(b)^T v,\ G(b)\big),\\
-\det\operatorname{Hess}h&=(-1)^n(\det DG)^2.
+\det\mathop{\mathrm{Hess}}\nolimits h&=(-1)^n(\det DG)^2.
 \end{aligned}
 $$
 
@@ -65,23 +65,23 @@ A direct computation in [Meng and Yang, Appendix A](#mengyang) explains why a do
 
 $$
 \Phi(t,w)=tA(w)+B(w),\qquad
-g=\nabla A,\qquad M(s)=\operatorname{Hess}_w(B+sA).
+g=\nabla A,\qquad M(s)=\mathop{\mathrm{Hess}}\nolimits_w(B+sA).
 $$
 
-Here $g$ is a vector. Suppose $\det\operatorname{Hess}\Phi=c\ne0$ is constant and $\det M(s)=0$ identically. Expanding the bordered determinant gives $-g^T\operatorname{adj}(M(s))g=c$. For constants $\lambda\ne0$ and $\mu$ put
+Here $g$ is a vector. Suppose $\det\mathop{\mathrm{Hess}}\nolimits\Phi=c\ne0$ is constant and $\det M(s)=0$ identically. Expanding the bordered determinant gives $-g^T\mathop{\mathrm{adj}}\nolimits(M(s))g=c$. For constants $\lambda\ne0$ and $\mu$ put
 
 $$
 \psi=B+\frac{\lambda}{2}A^2+\mu A .
 $$
 
-Then $\operatorname{Hess}\psi=M(\mu+\lambda A)+\lambda gg^T$. By multilinearity in the columns its determinant is $-\lambda c$. If $\nabla\Phi$ takes the same value at $(t_0,w_+)$ and $(t_0,w_-)$ then $A(w_+)=A(w_-)=A_0$. With $\mu=t_0-\lambda A_0$ the two gradients of $\psi$ agree. The shared $t_0$ and the vanishing minor play separate roles.
+Then $\mathop{\mathrm{Hess}}\nolimits\psi=M(\mu+\lambda A)+\lambda gg^T$. By multilinearity in the columns its determinant is $-\lambda c$. If $\nabla\Phi$ takes the same value at $(t_0,w_+)$ and $(t_0,w_-)$ then $A(w_+)=A(w_-)=A_0$. With $\mu=t_0-\lambda A_0$ the two gradients of $\psi$ agree. The shared $t_0$ and the vanishing minor play separate roles.
 
 Take the [three-variable map](../foundations/scope.md#a-genuine-polynomial-collision-in-three-variables) $F(x,y,t)=F_0(x,y)+tF_1(x,y)$, where subscripts here mean coefficients of $t$. Let $v$ have three entries and set $A=v^TF_1$, $B=v^TF_0$, $w=(x,y,v)$. The minor vanishes since the three rows indexed by $v$ have support in just two columns. Doubling gives $c=-4$. Two preimages share $t_0=13/2$ and have $v=0$ in the lifted collision. Choose $\lambda=1$, $\mu=13/2$ and multiply the result by two. The resulting polynomial satisfies
 
 $$
 \begin{aligned}
 \Psi&=A^2+13A+2B,\qquad
-\det\operatorname{Hess}\Psi=2^5\cdot4=128,\\
+\det\mathop{\mathrm{Hess}}\nolimits\Psi=2^5\cdot4=128,\\
 \nabla\Psi(\pm1,\mp3/2,0,0,0)&=(0,0,-1/2,0,0).
 \end{aligned}
 $$
@@ -94,7 +94,7 @@ There are three different second derivative conditions on a nonzero **constant**
 
 | Condition on $h$ | Use |
 | --- | --- |
-| $(\operatorname{Hess}h)v=0$ | Excluded for a Keller potential. It can hold for a leading part. |
+| $(\mathop{\mathrm{Hess}}\nolimits h)v=0$ | Excluded for a Keller potential. It can hold for a leading part. |
 | $D_v^2h$ is a nonzero constant | A quadratic variable can be eliminated by a partial Legendre transform. |
 | $D_v^2h=0$ identically | After a linear change, $h=tA+B$ with $A,B$ independent of $t$. |
 
@@ -104,23 +104,23 @@ $$
 \begin{aligned}
 \psi_p&=-B+\tfrac12(p-\Lambda)^TS^{-1}(p-\Lambda),\\
 \nabla_x\psi_p&=-\nabla_x h,\qquad
-\det\operatorname{Hess}h=(-1)^n\det S\det\operatorname{Hess}_x\psi_p,
+\det\mathop{\mathrm{Hess}}\nolimits h=(-1)^n\det S\det\mathop{\mathrm{Hess}}\nolimits_x\psi_p,
 \end{aligned}
 $$
 
 where $x$ has $n$ entries and the gradient on the right is evaluated **after** differentiation at fixed $y$. The Schur complement proves the determinant identity. If $\det S$ is merely a nonzero polynomial, the change is over $k(x)$. For a constant invertible $S$ the identities work on every fiber over $p$. Injectivity of each $\nabla_x\psi_p$ forces injectivity of $\nabla h$, since $p$ is already part of that gradient. In four variables one constant pivot leaves three variables, where [de Bondt, Theorem 2.1](#lowhess) applies. See [Adamus and Hajto, Lemma 2.7 and Proposition 4.6](#affdir).
 
-For the **third row**, let $t=x_4$ and $\det\operatorname{Hess}h=c\ne0$. Put
+For the **third row**, let $t=x_4$ and $\det\mathop{\mathrm{Hess}}\nolimits h=c\ne0$. Put
 
 $$
-\mathcal B(A)=(\nabla A)^T\operatorname{adj}(\operatorname{Hess} A)\nabla A.
+\mathcal B(A)=(\nabla A)^T\mathop{\mathrm{adj}}\nolimits(\mathop{\mathrm{Hess}}\nolimits A)\nabla A.
 $$
 
 Use as inputs [Adamus and Hajto, Lemma 3.1 and Theorem 3.2](#affdir) on the vanishing of this expression in two and three variables. Their Theorem 4.1 proceeds as follows.
 
 1. The coefficient of $t^2$ in the bordered determinant is $-\mathcal B(A)$ in three variables. It vanishes. Theorem 3.2 gives $A=A(x_1,x_2)$ after a linear change.
 2. The coefficient of $t$ is now $-B_{33}\mathcal B(A)$, with $\mathcal B$ computed in two variables. If $B_{33}=0$, then $B=x_3C(x_1,x_2)+E(x_1,x_2)$. We recover the first construction with the **plane** map $(C,A)$.
-3. Otherwise Lemma 3.1 makes $A=f(x_1)$ after another linear change. The determinant is $-(f')^2\det\operatorname{Hess}_{x_2,x_3} B$. Both factors must be units. The last gradient coordinate recovers $x_1$, the two-variable gradient on this fiber recovers $x_2,x_3$, and the first coordinate recovers $t$.
+3. Otherwise Lemma 3.1 makes $A=f(x_1)$ after another linear change. The determinant is $-(f')^2\det\mathop{\mathrm{Hess}}\nolimits_{x_2,x_3} B$. Both factors must be units. The last gradient coordinate recovers $x_1$, the two-variable gradient on this fiber recovers $x_2,x_3$, and the first coordinate recovers $t$.
 
 Consequently the assertion restricted to potentials having an affine direction is already equivalent to JC(2). The restriction matters. A choice of an isotropic vector for a different quadratic form at each point would give no such decomposition.
 
@@ -136,7 +136,7 @@ $$
 W=4E-2\sum_i w_i.
 $$
 
-Its part of weight $W$ is $\det\operatorname{Hess}h_w$. Thus $W\ge0$. The leading determinant is zero for $W>0$ and equals $c$ for $W=0$. In [Adamus and Hajto, §10](#affdir), reaching $W=0$ with a nonzero nonnegative weight vector suffices. The difficult part is to control changes in the leading form before reaching such a weight, or to obtain a direction by another exit. At rank three, their Theorem 9.12 gives a translation direction of the **closure of the gradient image of the leading form**. This is a different object from a constant vector in the kernel of the leading Hessian or a common isotropic direction of the full polynomial.
+Its part of weight $W$ is $\det\mathop{\mathrm{Hess}}\nolimits h_w$. Thus $W\ge0$. The leading determinant is zero for $W>0$ and equals $c$ for $W=0$. In [Adamus and Hajto, §10](#affdir), reaching $W=0$ with a nonzero nonnegative weight vector suffices. The difficult part is to control changes in the leading form before reaching such a weight, or to obtain a direction by another exit. At rank three, their Theorem 9.12 gives a translation direction of the **closure of the gradient image of the leading form**. This is a different object from a constant vector in the kernel of the leading Hessian or a common isotropic direction of the full polynomial.
 
 We checked these determinant comparisons and followed the stated dependence of Proposition 11.5 on the rank cases and termination argument in §11. We have not verified all branches of §§9–11 or the corresponding analysis in Tang's §§2–4. The two preprints share methods. We use neither general converse as a premise elsewhere. Even granting both, one still has to rule out or construct a noninvertible plane map in the doubling case.
 

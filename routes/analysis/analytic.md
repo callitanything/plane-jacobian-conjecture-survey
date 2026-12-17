@@ -53,7 +53,7 @@ $$
 \Delta_i h=J(g_1,\ldots,g_{i-1},h,g_{i+1},\ldots,g_n).
 $$
 
-[Theorem 1.3 of Braun, Dias and Venato-Santos](#bdvop) makes bijectivity equivalent to surjectivity of $\Delta_i$ on $C^\infty(\mathbb R^n)$ for $n-1$ indices, for a smooth semialgebraic local diffeomorphism with $\operatorname{codim}_{\mathbb R}S_G\ge2$. For polynomial maps the complex plane becomes $\mathbb R^4$ on splitting the variables. The [codimension condition](../curves/boundary.md#jelonek) is then automatic. One still needs three real operators. In their Lemma 2.2 a key test is whether compact arcs of integral curves with both endpoints in a fixed compact set stay in a common compact set. No whole trajectory may be trapped in a compact set either. This explains why local rectification alone gives too little.
+[Theorem 1.3 of Braun, Dias and Venato-Santos](#bdvop) makes bijectivity equivalent to surjectivity of $\Delta_i$ on $C^\infty(\mathbb R^n)$ for $n-1$ indices, for a smooth semialgebraic local diffeomorphism with $\mathop{\mathrm{codim}}\nolimits_{\mathbb R}S_G\ge2$. For polynomial maps the complex plane becomes $\mathbb R^4$ on splitting the variables. The [codimension condition](../curves/boundary.md#jelonek) is then automatic. One still needs three real operators. In their Lemma 2.2 a key test is whether compact arcs of integral curves with both endpoints in a fixed compact set stay in a common compact set. No whole trajectory may be trapped in a compact set either. This explains why local rectification alone gives too little.
 
 ## Two real dimensions
 

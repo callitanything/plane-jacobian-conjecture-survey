@@ -8,7 +8,7 @@ Use the cubic [(1255)](elliptic.md) over the finite $c$-line, with its section $
 
 $$
 z=u-1/2,\qquad e=16(z^3-w^2)-3z+1/2=c .
-\tag{1288}
+\qquad\text{(1288)}
 $$
 
 The form $du\wedge dw=dc\wedge\omega$ extends without zeros along $O$, where $z,w$ have pole orders two and three and $\omega=du/(32w)$ is a regular nonvanishing relative form. The [SuperMind manuscript](#smpencil), Proposition 4.1 and (4.8), uses the same pencil and pulls back its relative differential. Indeed $X=4u/3$, $Y=8w/(3\sqrt3)$ give $Y^2-X(X-1)^2=-4e/27$. Theorem 1.2 there imposes a hypothesis on the whole nonproperness set. The constructions below require no assumption about the existence of a Keller counterexample.
@@ -17,7 +17,7 @@ The form $du\wedge dw=dc\wedge\omega$ extends without zeros along $O$, where $z,
 
 **Lemma 470.** Suppose a finite map $\pi:Z\to\mathcal E$ of degree $N$ from a normal integral surface satisfies the following conditions.
 
-1. An open cylinder $W=\operatorname{Spec}\mathbb C[x,x^{-1},v]$ in $Z$ maps étale to the affine chart, with $\pi^\ast(du\wedge dw)=\gamma x^\ell dx\wedge dv$, $\gamma\ne0$, $\ell\in\mathbb Z$.
+1. An open cylinder $W=\mathop{\mathrm{Spec}}\nolimits\mathbb C[x,x^{-1},v]$ in $Z$ maps étale to the affine chart, with $\pi^\ast(du\wedge dw)=\gamma x^\ell dx\wedge dv$, $\gamma\ne0$, $\ell\in\mathbb Z$.
 2. The reduced complement of $W$ is finite over the base and avoids **every** preimage of either node. Near zero and one the surface and projection are smooth along this boundary and the boundary is a union of disjoint holomorphic sections.
 3. The reduced inverse image of $O$ consists of disjoint sections. On one of them, $D$, the map is generically étale and $x$ has a simple zero.
 
@@ -25,7 +25,7 @@ There is a Laurent polynomial $\theta$ with all exponents below $-\ell$ such tha
 
 $$
 v=\theta(x)+\gamma^{-1}x^{-\ell}y
-\tag{1289}
+\qquad\text{(1289)}
 $$
 
 give an open plane $W\cup D\subset Z$, with $D$ the whole line $x=0$. This plane maps étale to $\mathcal E$. The rational functions $P=\pi^\ast u$, $Q=\pi^\ast w$ have poles only on that line, of orders two and three respectively, and
@@ -35,25 +35,25 @@ $$
 J(P,Q)&=1,\qquad H=e(P,Q)\in\mathbb C[x,y],\\
 H(0,y)&=ay+b,\qquad a\ne0 .
 \end{aligned}
-\tag{1290}
+\qquad\text{(1290)}
 $$
 
 The polynomial $H$ meets both tests and all common requirements of [Theorem 452](elliptic.md#the-hypotheses-at-finite-points-and-at-infinity) with $N$ nodes over **each** of zero and one, except that the rational points at infinity in [(1256)](elliptic.md#the-hypotheses-at-finite-points-and-at-infinity) satisfy
 
 $$
-\sum_{s\in S}(1+\operatorname{ord}_s\eta)=N-1 .
-\tag{1291}
+\sum_{s\in S}(1+\mathop{\mathrm{ord}}\nolimits_s\eta)=N-1 .
+\qquad\text{(1291)}
 $$
 
 ## Extending across every point of the line
 
-Near a general point of $D$ use $(x,c)$ as local coordinates. The nonvanishing volume form gives $\operatorname{ord}_x\partial_c v=-\ell$. The lower Laurent coefficients of $v$ are constant. Subtract their sum $\theta(x)$ as in (1289). The resulting $y$ is regular with nonzero derivative along $D$. In the coordinates $x,y$ the Laurent polynomial $H$ cannot have a pole at $x=0$ for general $y$, so it is a polynomial. The restriction of $y$ to $D$ is rational in $c$ and $H(0,y|_D)=c$. Multiplicativity of degrees forces the stated linear form.
+Near a general point of $D$ use $(x,c)$ as local coordinates. The nonvanishing volume form gives $\mathop{\mathrm{ord}}\nolimits_x\partial_c v=-\ell$. The lower Laurent coefficients of $v$ are constant. Subtract their sum $\theta(x)$ as in (1289). The resulting $y$ is regular with nonzero derivative along $D$. In the coordinates $x,y$ the Laurent polynomial $H$ cannot have a pole at $x=0$ for general $y$, so it is a polynomial. The restriction of $y$ to $D$ is rational in $c$ and $H(0,y|_D)=c$. Multiplicativity of degrees forces the stated linear form.
 
 Likewise $A=x^2(P-1/2)$ and $B=x^3Q$ are polynomials. Then
 
 $$
 A^3-B^2=\tfrac3{16}x^4 A+\tfrac{H-1/2}{16}x^6 .
-\tag{1292}
+\qquad\text{(1292)}
 $$
 
 The coefficient of $x^{-3}$ in $J(H,P)=32Q$ gives $2aA(0,y)=32B(0,y)$. Both restrictions are generically nonzero, so (1292) makes them nonzero constants. Thus $[x^3P:x^3Q:x^3]$ together with $H$ defines a morphism to $\mathcal E$ on the entire plane.

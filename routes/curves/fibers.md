@@ -85,7 +85,7 @@ $$
 \begin{aligned}
 f&=a u v^r+\sum_{i\ge2,j}a_{ij}u^i v^j,\qquad a\ne0,\\
 1&\le r\le m-2,\qquad
-0<\max_{i\ge2,\ a_{ij}\ne0}\frac{j-r}{i-1}<r.
+0<\max_{i\ge2,\ a_{ij}\ne0}\frac{j-r}{i-1}\lt r.
 \end{aligned}
 $$
 

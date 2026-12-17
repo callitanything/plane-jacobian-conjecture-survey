@@ -6,7 +6,7 @@ For a dominant polynomial plane map, a squarefree pullback of one reduced curve 
 
 $$
 H=G_\ast\pi_1(W),\qquad b(G,D)=[\pi_1(V):H].
-\tag{1324}
+\qquad\text{(1324)}
 $$
 
 The condition is that $f(P,Q)$ be squarefree. It refers to the whole divisor above this **one** curve.
@@ -28,7 +28,7 @@ For comparison, in the proof of surjectivity for a symmetric double cover with a
 $$
 G=\pi\circ g,\quad g:\mathbb A^2\longrightarrow Y,\qquad
 V'=\pi^{-1}V\longrightarrow V\ \text{étale}.
-\tag{1325}
+\qquad\text{(1325)}
 $$
 
 If the pullback is squarefree, $g$ lands entirely in the étale locus $U$ of $\pi$ in $Y$. This is a smooth simply connected affine surface.
@@ -57,7 +57,7 @@ $$
 F=(\pi\rvert_U)\circ a,\qquad
 [\mathbb C(x,y):\mathbb C(F)]
 =b\thinspace[\mathbb C(\mathbb A^2):a^\ast\mathbb C(U)].
-\tag{1329}
+\qquad\text{(1329)}
 $$
 
 There is no comparison here between the degrees of $a$ and $g$.

@@ -19,9 +19,11 @@ The $d$ choices of a root on this cover do not count inverse images in the origi
 Let $N$ be the geometric degree. Change input and output coordinates linearly, write the map as $(P,Q)$ and apply a polynomial shear on the target. Iterate the **resulting** map
 
 $$
+\begin{gathered}
 G=(P+Q^k,Q),\quad m=\deg Q,\quad
-d=km>\max(N,\deg P),\quad k\ge2,\quad m\mid k.
-\tag{1179}
+d=km>\max(N,\deg P),\quad k\ge2,\quad m\mid k. \\
+\text{(1179)}
+\end{gathered}
 $$
 
 These changes preserve geometric degree and invertibility. They need not be conjugations.
@@ -35,7 +37,7 @@ $$
 dx\wedge dy&=d\log z\wedge dw,\\
 G(z,w)&=(z^d,Aw+h(z)),\qquad A=J(G)/d,\quad h(z)=O(z^{d+m}).
 \end{aligned}
-\tag{1180}
+\qquad\text{(1180)}
 $$
 
 Here $d\log z$ denotes the differential $dz/z$ and $h$ is meromorphic at infinity. In fact $s'=O(t^{d-m})$ and $t'=t^d U(s,t)$, where $U(0,0)=1$. On a small invariant polydisc let
@@ -76,7 +78,7 @@ Put $B_n=\bigcup_{j=0}^{n-1}G^j(\Gamma)$. The images are closed algebraic curves
 
 $$
 \pi_1(D(c)\setminus B_n)\longrightarrow\pi_1(\mathbb C^2\setminus B_n).
-\tag{1183}
+\qquad\text{(1183)}
 $$
 
 Every intersection is transverse, smooth on $B_n$ and in $|w|<\varepsilon|c|^2/4$, with a unique representation $G^j(a)$, $a\in\Gamma$, $0\le j<n$. The full inverse image $(G^n)^{-1}D(c)$ is connected.
@@ -109,10 +111,10 @@ On $\mathcal U=\bigcup_{n\ge0}G^{-n}V$ define, wherever $G^n$ lands in $V$,
 $$
 g=d^{-n}\log|z\circ G^n|,\qquad
 \alpha=d^{-n}(G^n)^\ast(dz/z).
-\tag{1185}
+\qquad\text{(1185)}
 $$
 
-The expressions agree on overlaps, $\alpha$ is closed and nowhere zero, and $\operatorname{Re}\alpha=dg$. A leaf $L$ is a maximal connected integral curve of $\ker\alpha$ with its intrinsic topology. Its time form is the restriction of any local $\beta$ satisfying $\alpha\wedge\beta=dx\wedge dy$.
+The expressions agree on overlaps, $\alpha$ is closed and nowhere zero, and $\mathop{\mathrm{Re}}\nolimits\alpha=dg$. A leaf $L$ is a maximal connected integral curve of $\ker\alpha$ with its intrinsic topology. Its time form is the restriction of any local $\beta$ satisfying $\alpha\wedge\beta=dx\wedge dy$.
 
 **Theorem 425.** This form has a global holomorphic primitive $W$ with nowhere vanishing derivative. Every leaf is parabolic in the sense that each subharmonic function bounded above is constant. This is the [Liouville property of Bost, §2.1.2](../arithmetic/reductions.md#bostleaves) in dimension one.
 
@@ -128,7 +130,7 @@ The formulas agree by (1180). Locally the extension satisfies $\alpha\wedge dW=d
 $$
 \lbrace|\xi|\le r_n\rbrace\subset\Delta_n,\quad r_n=\tfrac12\varepsilon |A|^{-n}|b_n|^2,\quad
 \log r_n=2d^n g(p)+O(n+1).
-\tag{1187}
+\qquad\text{(1187)}
 $$
 
 **Completing a finite stage.** Even without the height bound of Lemma 424, $D(b_n)$ meets $B_n$ in finitely many points. Extend $g$ by zero off $\mathcal U$. It is continuous there because
@@ -145,7 +147,7 @@ After deleting the finitely many corresponding values and their preimages, $L_n$
 
 $$
 \frac{2\pi N^n}{\log(r_n/M_0)}\longrightarrow0
-\tag{1188}
+\qquad\text{(1188)}
 $$
 
 by conformal invariance and $N<d$. Cut off also around each added point with disjoint tiny logarithmic cutoffs missing $K$ and total energy less than $1/n$. Multiplying the cutoffs and extending by zero yields compactly supported $\chi_n$ equal to one near $K$ with energy tending to zero. Exponentiating after subtracting an upper bound reduces the subharmonic test to $0\le u\le1$. Integration by parts with $\chi_n^2 u$ gives
@@ -177,13 +179,13 @@ For a bounded disc $D\subset\Delta_n$ let $Y_r(\xi)$ be the point with coordinat
 $$
 \lvert \lbrace u\in L:W(u)=\xi,\ \Vert u\Vert\le r\rbrace\rvert
 \le C(1+\log r)^{\log N/\log k}.
-\tag{1189}
+\qquad\text{(1189)}
 $$
 
 If $m=1$, take affine coordinates $(t,Q)$ on the source alone. The constant Jacobian gives $P=at+f(Q)$ with $a\ne0$. Thus $N=1$ and the assertions follow from the biholomorphic time. No conjugacy to a triangular map is needed. Otherwise the bound on growth while outside $V$ gives for the first entry time $e\ge1$
 
 $$
-d^{e-1}\log B<g(G^{e-1}u)\le C' m^{e-1}(1+\log^+\Vert u\Vert).
+d^{e-1}\log B\lt g(G^{e-1}u)\le C' m^{e-1}(1+\log^+\Vert u\Vert).
 $$
 
 Use $g\le \log^+\Vert\cdot\Vert+O(1)$. Thus every point of norm at most $r$ on the leaf has entered $V$ by a common stage $s\le C''+\log(1+\log r)/\log k$. One step later it lies in $T$. Equal times force equal images by stage $s+1$ by eventual coincidence and injectivity on $T$. The bound $N^{s+1}$ holds even over special points by perturbing the common value using disjoint local inverse neighborhoods. This gives (1189).

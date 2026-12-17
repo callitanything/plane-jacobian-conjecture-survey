@@ -23,7 +23,7 @@ F_n&=u^{2n}(s^2+y)+s\sum_{i=n+1}^{2n-1}u^i+s\sum_{i=0}^n a_i u^i\\
 B(u)&=-u^{n+1}+(u-1)\sum_{i=0}^n a_i u^i,
 \qquad B(0)\ne0,\quad B(1)=-1.
 \end{aligned}
-\tag{985}
+\qquad\text{(985)}
 $$
 
 Indeed $x=(u-1)/s$ and $y=s(s-1)/(u-1)$. In the examples without critical points in characteristic zero, $\deg B=n+1$. The critical point calculation on p. 480 uses
@@ -38,7 +38,7 @@ Put $b=n+1$, $z=4F_n$ and $W=2u^{2n+1}s+B$. Then
 
 $$
 W^2=B(u)^2+z\thinspace u^{2b-1}(u-1),\qquad \eta=du/W .
-\tag{982}
+\qquad\text{(982)}
 $$
 
 Since $J(F_n,u)=-W$, a rational mate would have relative differential $-\eta$.
@@ -66,7 +66,7 @@ Coordinates are columns and the action on coefficients is inverse Frobenius. The
 $$
 Y^2=\lambda v^{2b}+z(1-a-v),\qquad
 \eta=-(v+a)^{b-2}\thinspace dv/Y,\qquad a(1-a)\ne0.
-\tag{983}
+\qquad\text{(983)}
 $$
 
 Multiply by $Y^p$. Apart from a nonzero factor, the coefficient of $z^{N-k}v^{p-1}\thinspace dv$ is
@@ -86,7 +86,7 @@ It lies in $[0,N]$. Divide by $(-1)^R(1-a)^{M-R}\binom MR$ to get
 $$
 \sum_{j=0}^{b-2}\binom{b-2}j a^{b-2-j}(a-1)^j
 \frac{\prod_{s=0}^{j-1}(R-s)}{\prod_{s=1}^j(M-R+s)} .
-\tag{984}
+\qquad\text{(984)}
 $$
 
 Clear the common denominator given by the last term. The numerator is a polynomial in $k$ of degree at most $b-2$. At $k=-1/(2b)$ in the residue field we have $R=0$ and $M=-1/2+1/(2b)$. The normalized sum is $a^{b-2}\ne0$ there. In fact $2b(M-R+s)=2bs-b+1$ at this point, nonzero modulo $p$ when $1\le s\le b-2$. On the original interval $1\le M-R+s\le N+b-2<p$ for each denominator factor. Finally the interval has length

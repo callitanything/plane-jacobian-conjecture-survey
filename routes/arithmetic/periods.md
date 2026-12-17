@@ -20,7 +20,7 @@ P&=x+x^2y^\ell,\qquad D=J(P,-),\qquad u=1/x,\\
 P=z&\quad\Longrightarrow\quad y^\ell=u(zu-1),\qquad
 \omega=\frac{du}{\ell y^{\ell-1}},\quad\omega(D)=1.
 \end{aligned}
-\tag{990}
+\qquad\text{(990)}
 $$
 
 Wherever $P_y$ vanishes, $P_x=1$. The zero fiber is reducible. The form $\omega$ is a nonzero regular differential on the smooth projective model in characteristic zero. At the finite branch points use $y$ as parameter. At infinity its order is $(\ell-2)/\gcd(\ell,2)-1\ge0$. Thus it has no rational primitive since the differential of a function with a pole has a pole. The family becomes constant after adjoining a root of $z$, using $zu$ and $z^{1/\ell}y$.
@@ -36,7 +36,7 @@ Multiplication by the nonzero differential constant $y^{pj}$ preserves exactness
 
 $$
 D_v^p=0\quad\Longleftrightarrow\quad j<\ell/2 .
-\tag{991}
+\qquad\text{(991)}
 $$
 
 Opposite invertible residue classes pair off, with exactly one member satisfying the inequality. The prime number theorem in progressions gives natural density $1/2$ among **rational primes**. For $\ell=3$ the good classes selected are $p\equiv2\bmod3$. Over $\mathbb Q(\zeta_3)$ these primes are inert of norm $p^2$ and yield density zero among prime ideals ordered by norm.
@@ -46,9 +46,9 @@ Opposite invertible residue classes pair off, with exactly one member satisfying
 A rational differential of the second kind has zero residues. In characteristic zero two such differentials have pairing
 
 $$
-[\alpha,\beta]=\sum_a\operatorname{res}_a(A_a\beta),
+[\alpha,\beta]=\sum_a\mathop{\mathrm{res}}\nolimits_a(A_a\beta),
 \qquad dA_a=\alpha
-\tag{986}
+\qquad\text{(986)}
 $$
 
 using formal Laurent primitives at geometric points. Constants make no difference. The product rule gives alternation, and the residue theorem kills exact summands. Modulo exact forms the second-kind differentials represent $H^1_{\rm dR}(C/L)$. The pairing is perfect. Indeed, with a regular differential in the second slot this is Serre duality applied to the principal parts of the primitives. If these pairings vanish a global rational function accounts for those principal parts and subtraction of its differential leaves a regular form. Conversely any finite collection of principal parts can be differentiated and then realized by a global differential of the second kind, since the only obstruction for differential principal parts is the sum of residues. This detects the remaining regular forms.
@@ -70,8 +70,8 @@ For a fixed pair, extend the base to make the poles rational. Spread out the pol
 Bound both pole orders by $b\ge1$. Only the nonconstant terms of $A_a$ with exponents between $1-b$ and $b-1$ contribute. At a place with $p>2b+2$ where $\alpha_v=dF$ and $\beta_v=dG$, these terms agree with those of $F$ after reduction. Additional terms of more negative degree in $F$ must have exponent divisible by $p$, and the complementary coefficient of $dG$ is then zero. The same argument deals with extra poles of $F$ away from the original set. Thus
 
 $$
-[\alpha,\beta]\bmod v=\sum_a\operatorname{res}_a(F\thinspace dG)=0 .
-\tag{988}
+[\alpha,\beta]\bmod v=\sum_a\mathop{\mathrm{res}}\nolimits_a(F\thinspace dG)=0 .
+\qquad\text{(988)}
 $$
 
 Infinitely many places force zero in characteristic zero. Now use nondegeneracy. If the first $g+1$ classes are independent, their span cannot be isotropic. Otherwise differentiate the first linear dependence to express every further class in the same span.
@@ -83,7 +83,7 @@ Infinitely many places force zero in characteristic zero. Now use nondegeneracy.
 $$
 \mathcal L_V(H\omega)=M(H)\omega,\qquad
 M(H)=V(H)+(a_x+b_y)H .
-\tag{989}
+\qquad\text{(989)}
 $$
 
 This is [Friedland's operator, (1.2)–(1.4)](../polynomials/exactness.md#fri01) with $(a,b)=(t,-s)$ in his notation. Thus $D_v^p=0$ at infinitely many places forces the pairings of $M^i(1)\omega$ to vanish. If a mate already exists, every such form is exact and these tests vanish automatically.
@@ -99,7 +99,7 @@ This is [Friedland's operator, (1.2)–(1.4)](../polynomials/exactness.md#fri01)
 $$
 \alpha=\sum_{n\ge n_0} h_n(x)s^n\thinspace dx,
 \qquad h_n(x)\in K'((x)).
-\tag{993}
+\qquad\text{(993)}
 $$
 
 Here $K'$ is a number field. For regular functions the coefficient of $s^n$ lies in $x^{-n}K'[[x]]$. Inverting a denominator only requires inverting its first nonzero coefficient in $s$, a power of $x$ times a unit. The étale equations determine all Taylor coefficients by the same invertible linearization. After removing finitely many places, these expansions commute with reduction, including the indicated inversion. The function field embeds into the iterated Laurent series field by injection into the completed local ring on regular functions and then passage to fractions.
@@ -135,7 +135,7 @@ Integration gives a single-valued meromorphic primitive on each compact fiber, h
 
 $$
 d:H^0(\mathcal O(E))\longrightarrow H^0(\Omega^1(2E))
-\tag{994}
+\qquad\text{(994)}
 $$
 
 come from a map of vector bundles compatible with restriction to fibers, by vanishing of the two first cohomology groups and base change. The rank test over a dense set gives consistency at the generic point. Descend through the finite base extension by normalized trace.
@@ -148,7 +148,7 @@ come from a map of vector bundles compatible with restriction to fibers, by vani
 
 $$
 Y^2=A(X,1)+t B(X,1).
-\tag{995}
+\qquad\text{(995)}
 $$
 
 Take $Y$ in the line bundle $\mathcal O(b)$ on the projective $X$-line. Over the finite $t$-line the total space is smooth since $B$ is nonzero at each branch point. General roots are simple by separability of $A/B$. Each double root gives an ordinary node, even when several occur in the same fiber. The surface is rational by solving for $t$. Compactify and resolve over infinity, obtaining a smooth projective rational surface and hence zero first cohomology.

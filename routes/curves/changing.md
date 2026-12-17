@@ -16,7 +16,7 @@ Suppose $A\ge3$, let $L$ denote a fiber class and take an irreducible reduced cu
 
 $$
 W\setminus(E\cup B)\simeq\mathbb A^2 .
-\tag{808}
+\qquad\text{(808)}
 $$
 
 Apply [Daigle, Lemma 1.6](#missingcurve) to the open immersion $\mathbb A^2\to V$. Both surfaces are smooth affine and the source has completion by a single rational curve, hence by a rational zigzag. There are no fundamental points, since each fiber has at most one point. Thus $F=B\setminus E$ is smooth, rational and has one place at infinity, so $F\simeq\mathbb A^1$.
@@ -30,8 +30,8 @@ $$
 Use a base coordinate $t$ with $L_\ast$ over infinity. In two affine charts of $V$ the fiber coordinates satisfy
 
 $$
-U=1/t,\qquad s=U^A s_1+C(U),\qquad C\in U\mathbb C[U],\quad \deg C<A.
-\tag{848}
+U=1/t,\qquad s=U^A s_1+C(U),\qquad C\in U\mathbb C[U],\quad \deg C\lt A.
+\qquad\text{(848)}
 $$
 
 This follows from the normal bundle degree after absorbing polynomial terms in the two coordinates. Write $G(t,s)=0$ for the equation of $F$ on the finite chart, monic in $s$ of degree $k$. Indeed the closure misses the section there.
@@ -40,13 +40,13 @@ This follows from the normal bundle degree after absorbing polynomial terms in t
 
 $$
 \begin{aligned}
-\operatorname{ord}_{p_\ast}(t-\Pi(s))&=d-d_1,& Ad_1+1&\mid d-d_1,\\
-G(u+\Pi(s),s)&=c u^T s^d+\sum_{j<d}a_j(u)s^j,& c&\ne0.
+\mathop{\mathrm{ord}}\nolimits_{p_\ast}(t-\Pi(s))&=d-d_1,& Ad_1+1&\mid d-d_1,\\
+G(u+\Pi(s),s)&=c u^T s^d+\sum_{j\lt d}a_j(u)s^j,& c&\ne0.
 \end{aligned}
-\tag{811}
+\qquad\text{(811)}
 $$
 
-The order here is on the normalization. In particular, with weights $(\ell,1)$ on $(t,s)$, the initial form of $G$ is $s^d(s^\ell-t/\operatorname{lc}\Pi)^T$.
+The order here is on the normalization. In particular, with weights $(\ell,1)$ on $(t,s)$, the initial form of $G$ is $s^d(s^\ell-t/\mathop{\mathrm{lc}}\nolimits\Pi)^T$.
 
 ### The local calculation
 
@@ -55,7 +55,7 @@ For a tree $D_0$ of smooth rational curves with simple normal crossings take the
 $$
 B_0^2>ab,\quad R>1\quad\Longrightarrow\quad
 \delta_0 R+\delta S=1 .
-\tag{813}
+\qquad\text{(813)}
 $$
 
 Follow the branch by blowups until the exceptional divisor with orders $(R,S)$ appears. Each step subtracts the smaller order from the larger. The drop in the product of orders equals the square of the multiplicity. Include the last blowup at equal orders. The strict transform of $B_0$ now has square $B_0^2-ab>0$.
@@ -75,7 +75,7 @@ On the normalization put $\xi=\tau^T$. Remove from $\chi$ all terms of degrees d
 Apply (813) with coordinates $\xi$ and $\eta=\chi-\xi^\ell\Pi(1/\xi)$. Now $(a,b)=(T,v)$, $\delta=-A$ and $\delta_0=1\cdot(A\ell+1)$ by the two determinants in the first application. The excess of the new square over $Tv$ is $T(k-v)+d>0$. Therefore
 
 $$
-\gcd(T,v)=(A\ell+1)T-Av=A(k-v)+1<T .
+\gcd(T,v)=(A\ell+1)T-Av=A(k-v)+1\lt T .
 $$
 
 Putting $d_1=k-v$ gives $0\le d_1<d$ and the divisibility in (811). This proves the required vanishing, and a nonzero polynomial in $s$ cannot vanish at its pole, giving uniqueness.
@@ -97,7 +97,7 @@ with $\widehat C(0)=0$, $\deg\widehat C<A$. Such $\widehat C$ exists uniquely si
 
 If $d=0$ then $F$ is now $u=0$. Otherwise take the new finite coordinates $(v,\widehat s_1)$ and reverse the transition, replacing $C$ by $C_{\rm new}(u)=-u^A\widehat C(1/u)$. The compactified fibers add a section of square $A$, again ample because the complement is affine and every other complete curve meets the section.
 
-The old and new rulings share the fiber over the old infinity. Its class generates $\operatorname{Pic}(V)=\operatorname{Pic}(W)/\mathbb Z[E]$. Thus the divisor of $G$ on $V$ is $F$ minus that fiber. The equation $G/u$ on the new finite chart has leading coefficient $cu^{T-Ad-1}=c$ in $\widehat s_1$ by (811). The new closure has class $dE_{\rm new}+L_{\rm new}$ with the meeting point again over infinity. Repeat with $k$ reduced to $d<k$. This process ends.
+The old and new rulings share the fiber over the old infinity. Its class generates $\mathop{\mathrm{Pic}}\nolimits(V)=\mathop{\mathrm{Pic}}\nolimits(W)/\mathbb Z[E]$. Thus the divisor of $G$ on $V$ is $F$ minus that fiber. The equation $G/u$ on the new finite chart has leading coefficient $cu^{T-Ad-1}=c$ in $\widehat s_1$ by (811). The new closure has class $dE_{\rm new}+L_{\rm new}$ with the meeting point again over infinity. Repeat with $k$ reduced to $d<k$. This process ends.
 
 **Consequence for Wright's condition.** The final charts of $V$ have the form
 
@@ -109,7 +109,7 @@ where $C_{\rm end}(0)=0$ and $\deg C_{\rm end}<A$. It is nonzero since $V$ conta
 
 ## What changes if one pole has smaller order?
 
-Return to the [normalization at infinity](ruling.md#a-point-selected-by-the-input-plane). Take $M=\mathbb C(x,y)$ with $N=[M:\mathbb C(z,q)]>1$, $J(z,q)\in\mathbb C^\times$ and the degree ratio $D/h$ in lowest terms with $D,h\ge2$. Write $a_i$ for the pole orders of $z$ over $\mathbb C(q)$ and $b_j$ for those of $q$ over $\mathbb C(z)$. The following implication needs smoothness of the normalized central fiber $C_0$.
+Return to the [normalization at infinity](ruling.md#a-point-selected-by-the-input-plane). Take $M=\mathbb C(x,y)$ with $N=[M:\mathbb C(z,q)] > 1$, $J(z,q)\in\mathbb C^\times$ and the degree ratio $D/h$ in lowest terms with $D,h\ge2$. Write $a_i$ for the pole orders of $z$ over $\mathbb C(q)$ and $b_j$ for those of $q$ over $\mathbb C(z)$. The following implication needs smoothness of the normalized central fiber $C_0$.
 
 **[Q0070](../../cases/Q0070.md), Theorem 325.** Each $a_i$ divides $D$, each $b_j$ divides $h$ and **at most one** of these orders is a proper divisor, counting both lists together.
 

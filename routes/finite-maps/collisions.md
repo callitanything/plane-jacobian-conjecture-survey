@@ -130,7 +130,7 @@ The equations used so far make sense in all dimensions. The following argument i
 The component $X$ is closed by the determinant test. It is a smooth surface and both projections to the input plane are étale, by base change from $F$. In particular they are dominant. With $z=(x,y)$ and $h=(u,v)$, equality of the two pullbacks of the area form gives
 
 $$
-dx\wedge dv+du\wedge dy+du\wedge dv=0. \tag{1982}
+dx\wedge dv+du\wedge dy+du\wedge dv=0. \qquad\text{(1982)}
 $$
 
 **Escape with bounded difference.** Suppose $z$ escapes in direction $[1:\theta_0]$ and $h$ stays bounded. Linear coordinates can always arrange this chart. Write $z=(r,r\theta)$. If $P_m(1,\theta_0)\ne0$, the function $p(\rho,\theta)=\rho^mP(1/\rho,\theta/\rho)$ is a holomorphic unit near $(0,\theta_0)$. Choose one root branch there and put

@@ -14,7 +14,7 @@ The proofs below give the precise bounds in the project arguments of [Q0113](../
 For a power series over a perfect field of characteristic $p$, the section operator of index $r$ takes $a_{pi+r}$ to $a_{pi+r}^{1/p}$ in position $i$, with multi-indices allowed. This is the operation behind [Christol's theorem in several variables](#abcsections). For a series $f$ satisfying a nonzero polynomial equation $A(t,f)=0$, Adamczewski, Bostan and Caruso find a section-invariant space containing $f$ in the fraction field of the power series ring. Its dimension is bounded by the number of nonnegative lattice points in
 
 $$
-\operatorname{NP}(A)+(-1,0]^{n+1}
+\mathop{\mathrm{NP}}\nolimits(A)+(-1,0]^{n+1}
 $$
 
 for $n$ variables $t$. The Newton polytope includes the exponent of the unknown. Over a finite field the space is a finite set. The order of the operators for reading the sequence starting with the least significant digit will recur below.
@@ -31,7 +31,7 @@ There is a related diagonal in [Liu and Wan's T-adic trace formula](#liuwant), w
 
 ## Why the target monomials form a basis
 
-Set $k=\mathbb F_p$, $B=k[x,y]$, $A=k[P,Q]\subset B$, with $J(P,Q)=1$. This makes $P,Q$ algebraically independent and the extension of fraction fields $E/K$ finite separable, with $E=\operatorname{Frac}(B)$. Write
+Set $k=\mathbb F_p$, $B=k[x,y]$, $A=k[P,Q]\subset B$, with $J(P,Q)=1$. This makes $P,Q$ algebraically independent and the extension of fraction fields $E/K$ finite separable, with $E=\mathop{\mathrm{Frac}}\nolimits(B)$. Write
 
 $$
 \begin{aligned}
@@ -56,18 +56,18 @@ Multiplication by $xy$ identifies $N$ with the prime-field form of Wan's positiv
 
 $$
 \begin{aligned}
-f&=\sum_{0\le i,j<q} P^iQ^j(\Lambda^{(q)}_{ij}f)^q,\\
+f&=\sum_{0\le i,j\lt q} P^iQ^j(\Lambda^{(q)}_{ij}f)^q,\\
 q\deg\Lambda^{(q)}_{ij}f
 &\le (q-1)s-mi-nj+\deg f .
 \end{aligned}
-\tag{1}
+\qquad\text{(1)}
 $$
 
 To see this, take the coefficient $T_q(f)$ of $x^{q-1}y^{q-1}$ over $B^q$ in the usual free basis. It is $C_q(f)^q$. First prove
 
 $$
-T_q(P^a Q^b)=\delta_{a,q-1}\delta_{b,q-1}\qquad(0\le a,b<q).
-\tag{2}
+T_q(P^a Q^b)=\delta_{a,q-1}\delta_{b,q-1}\qquad(0\le a,b\lt q).
+\qquad\text{(2)}
 $$
 
 For $q=p$, $T_p$ kills partial derivatives and hence all Jacobians, which are divergences. If $a<p-1$, use $J(P^{a+1}Q^b,Q)=(a+1)P^a Q^b$. If $b<p-1$, use the other coordinate. For the top entry specialize $x^p,y^p$ to the $p$-th powers of an arbitrary geometric point $c$. Translating by $c$ leaves the top coefficient unchanged. In the resulting ring with $\xi^p=\eta^p=0$ we can subtract $P(c),Q(c)$ from $P,Q$ by the lower entries just computed. In the product of the two $(p-1)$-st powers only the linear parts can contribute. Their contribution is $(\det DF(c))^{p-1}=1$ for $F=(P,Q)$. This follows on diagonal matrices, shears and the swap, which generate the linear group. Thus the top entry is one at every geometric specialization. For larger $q$, apply $C_p$ successively, using $C_p(g^p f)=g C_p(f)$ to read the low digits first. This proves (2).
@@ -79,7 +79,7 @@ In particular $N$ is invariant. On constants the action is $\delta_{i0}\delta_{j
 $$
 M^{(q)}_{ij}=M_{i_{r-1}j_{r-1}}\cdots M_{i_0j_0},
 \qquad i=\sum_{\nu=0}^{r-1} i_\nu p^\nu ,
-\tag{3}
+\qquad\text{(3)}
 $$
 
 where $j$ has the analogous digits. The rightmost matrix acts first.
@@ -89,10 +89,10 @@ where $j$ has the analogous digits. The rightmost matrix acts first.
 Put $\alpha=q-1-i$ and $\beta=q-1-j$, with $0^0=1$. Then in $\mathbb F_q$,
 
 $$
-\operatorname{Tr}M^{(q)}_{ij}
+\mathop{\mathrm{Tr}}\nolimits M^{(q)}_{ij}
 =\sum_{a,b\in\mathbb F_q}
 \left(P(a,b)^\alpha Q(a,b)^\beta-a^\alpha b^\beta\right).
-\tag{4}
+\qquad\text{(4)}
 $$
 
 Indeed the diagonal of $\Lambda^{(q)}_{ij}$ at $x^u y^v$ in $N$ is
@@ -118,7 +118,7 @@ Finally, 4 gives injectivity over the algebraic closure as each pair of points l
 
 ### A one-digit test can miss a collision
 
-Take $F=(x+x^p,y)$ with $p$ odd. On the prime field it acts as $(2x,y)$. Over $\mathbb F_{p^2}$ the first coordinate is the field trace to $\mathbb F_p$. Every nonempty fiber has size $p$, and (4) gives $\operatorname{Tr}M^{(p^2)}_{00}=-1$. The minus sign in $x-x^p$ already produces a collision over the prime field.
+Take $F=(x+x^p,y)$ with $p$ odd. On the prime field it acts as $(2x,y)$. Over $\mathbb F_{p^2}$ the first coordinate is the field trace to $\mathbb F_p$. Every nonempty fiber has size $p$, and (4) gives $\mathop{\mathrm{Tr}}\nolimits M^{(p^2)}_{00}=-1$. The minus sign in $x-x^p$ already produces a collision over the prime field.
 
 The [exact check](../../tools/check_digits.py) uses $p=3$ and $\mathbb F_9=\mathbb F_3[\iota]$ with $\iota^2=-1$. It verifies reconstruction on a basis of $N$, the order in (3) and all 360 trace identities in these two lengths. Here $u=x+y^2$.
 
@@ -134,7 +134,7 @@ The [exact check](../../tools/check_digits.py) uses $p=3$ and $\mathbb F_9=\math
 The matrices in (3) act modulo constants. For the second test keep the constants. Define
 
 $$
-V_0=N,\qquad V_{t+1}=\sum_{i,j<p}\Lambda_{ij}V_t,\qquad
+V_0=N,\qquad V_{t+1}=\sum_{i,j\lt p}\Lambda_{ij}V_t,\qquad
 V=\bigcap_{t\ge0}V_t.
 $$
 
@@ -144,14 +144,14 @@ This descending chain stabilizes and $k\subseteq V$. Every fixed $f\in B$ eventu
 
 $$
 \mathcal L=\lbrace\ell\in V^\ast:\ell\Lambda_{ij}
-=\delta_{i0}\delta_{j0}\ell \text{ for every } i,j<p\rbrace.
+=\delta_{i0}\delta_{j0}\ell \text{ for every } i,j\lt p\rbrace.
 $$
 
 **Extension.** Restriction to $V$ identifies the $k$-linear maps $L:B\to A$ commuting with all the digit operators with $\mathcal L$. On $A$ the operators are the usual sections in the variables $P,Q$. For large enough $q$ for $f$, the inverse to restriction is
 
 $$
-L(f)=\sum_{i,j<q}P^iQ^j(\ell(\Lambda^{(q)}_{ij}f))^q .
-\tag{5}
+L(f)=\sum_{i,j\lt q}P^iQ^j(\ell(\Lambda^{(q)}_{ij}f))^q .
+\qquad\text{(5)}
 $$
 
 Reading one more digit has no effect on this expression. On every coefficient in $V$ only the new $(0,0)$ term survives under $\ell$, with the same value. This proves independence, linearity by using common lengths, and $L|_V=\ell$. Taking the low digit out first in (5) proves commutation with sections, which also gives $L(f^p)=L(f)^p$. Conversely for such an $L$, all sufficiently long sections of the images of a basis of $V$ are constants in $A$. The source coefficients at that length span $V$. Therefore $L(V)\subseteq k$ and expanding $L(f)$ forces (5). This is the scalar case of [Q0121](../../cases/Q0121.md), [Theorem 821](../operators/moments.md#comparison-with-the-project).
@@ -161,9 +161,9 @@ Reading one more digit has no effect on this expression. On every coefficient in
 In one variable the section of a product involves a carry when two digits add up to the base or more. See [Chyzak and Dumas, (3)](#chyzak). Here multiplication by $P$ simply shifts the index until the last digit. Let $g_j=\Lambda^{(q)}_{q-1,j}f$, taking $q$ large for both $f$ and $Pf$. Then $g_j,Pg_j\in V$ since $Pg_j$ is the $(0,j)$ coefficient of $Pf$. Subtraction in (5) gives
 
 $$
-L(Pf)-P L(f)=\sum_{j<q} Q^j
+L(Pf)-P L(f)=\sum_{j\lt q} Q^j
 \big(\ell(Pg_j)-P\ell(g_j)\big)^q .
-\tag{6}
+\qquad\text{(6)}
 $$
 
 The left side has fixed degree in $P$ as $q$ grows. The powers $P^qQ^j$ on the right are distinct, and so all $\ell(g_j)$ vanish for large $q$. The difference belongs to $k[Q]$. In particular $\ell(g)=0$ whenever $g,Pg\in V$, by taking $f=g$. The condition still needed for the right side to vanish is on **the products** $Pg_j$. We get precisely
@@ -171,7 +171,7 @@ The left side has fixed degree in $P$ as $q$ grows. The powers $P^qQ^j$ on the r
 $$
 L\text{ is }A\text{-linear}
 \iff \ell(V\cap PV)=\ell(V\cap QV)=0 .
-\tag{7}
+\qquad\text{(7)}
 $$
 
 Sufficiency uses (6) and its counterpart for $Q$. Necessity follows by evaluating $L(Pg)=P L(g)$ on $g,Pg\in V$, since both $L(g)$ and $L(Pg)$ are constants, and then interchanging the variables.
@@ -180,7 +180,7 @@ Sufficiency uses (6) and its counterpart for $Q$. Necessity follows by evaluatin
 
 For necessity use the [domain argument recorded by the dcposch/jc2 project](#domaindual). Localizing $B$ at the nonzero elements of $A$ gives $E$, since a finite-dimensional domain over $K$ is a field. Choose a $K$-basis $b_1,\ldots,b_d$ of $E$ in $B$. A nonzero $A$-linear $L$ embeds $B$ into $A^d$ by $f\mapsto (L(b_i f))_i$. For $f\ne0$ the $b_i f$ still form a basis and $L_K\ne0$. The ring $A$ is Noetherian.
 
-Conversely for a finite extension the field trace $\tau=\operatorname{Tr}_{E/K}$ sends $B$ into $A$ by integrality and normality. It is nonzero by separability and commutes with $p$-th powers. Applying it to (1) gives commutation with the sections. Every such $L$ extends uniquely as $\tau(c\thinspace\cdot)$ for some $c\in E$, so
+Conversely for a finite extension the field trace $\tau=\mathop{\mathrm{Tr}}\nolimits_{E/K}$ sends $B$ into $A$ by integrality and normality. It is nonzero by separability and commutes with $p$-th powers. Applying it to (1) gives commutation with the sections. Every such $L$ extends uniquely as $\tau(c\thinspace\cdot)$ for some $c\in E$, so
 
 $$
 \tau((c-c^p) f^p)=0\qquad(f\in B).
@@ -236,7 +236,7 @@ $$
 \nabla(Q^{p-1}b)=b^p.
 $$
 
-In particular $\deg b\le\deg Q-2$. To see the link with translation, write $C_p$ for top-digit extraction with $p$-th roots on coefficients, so $(C_p u)^p=\nabla u$. In characteristic $p$ one has $(Q-a)^{p-1}=\sum_{i=0}^{p-1}Q^i a^{p-1-i}$. Comparing coefficients in $C_p((Q-a)^{p-1}b)=b$ after taking $p$-th powers gives exactly Lang's equations. For a Keller pair $(P,Q)$, fixing $\operatorname{Tr}_{k(x,y)/k(P,Q)}(b)$ in addition to these equations for all $a$ is a further condition. The class group description alone does not impose that trace.
+In particular $\deg b\le\deg Q-2$. To see the link with translation, write $C_p$ for top-digit extraction with $p$-th roots on coefficients, so $(C_p u)^p=\nabla u$. In characteristic $p$ one has $(Q-a)^{p-1}=\sum_{i=0}^{p-1}Q^i a^{p-1-i}$. Comparing coefficients in $C_p((Q-a)^{p-1}b)=b$ after taking $p$-th powers gives exactly Lang's equations. For a Keller pair $(P,Q)$, fixing $\mathop{\mathrm{Tr}}\nolimits_{k(x,y)/k(P,Q)}(b)$ in addition to these equations for all $a$ is a further condition. The class group description alone does not impose that trace.
 
 ## Choosing denominators
 

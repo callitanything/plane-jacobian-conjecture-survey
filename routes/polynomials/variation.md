@@ -22,7 +22,7 @@ The following calculation uses the polynomial and matrix operations directly. Th
 
 ## Extension and a determinant
 
-Let $p,q$ be monic of degrees $m,n\ge3$ in $Y$, with $p$ centered and $\Delta=\operatorname{Res}_Y(p',q')\ne0$. In [Q0025](../../cases/Q0025.md) write $W=p^{1/m}=Y+O(Y^{-1})$ and $pq=\sum_j C_j W^j$. Set $G=C_1$, $T=C_2$. Solve for tangent vectors $D_1,D_2$ by
+Let $p,q$ be monic of degrees $m,n\ge3$ in $Y$, with $p$ centered and $\Delta=\mathop{\mathrm{Res}}\nolimits_Y(p',q')\ne0$. In [Q0025](../../cases/Q0025.md) write $W=p^{1/m}=Y+O(Y^{-1})$ and $pq=\sum_j C_j W^j$. Set $G=C_1$, $T=C_2$. Solve for tangent vectors $D_1,D_2$ by
 
 $$
 \begin{aligned}
@@ -66,7 +66,7 @@ Now use the [rectangular normalization](newton.md) of a selected hypothetical co
 
 $$
 \begin{aligned}
-\pi&=AD-\deg_x\operatorname{Res}_y(P_y,Q_y),\\
+\pi&=AD-\deg_x\mathop{\mathrm{Res}}\nolimits_y(P_y,Q_y),\\
 T(s)&=\kappa s^{b-a},\qquad
 \Delta(s)=\Delta(1)s^{a-(a+b)\pi},\\
 I&=T\thinspace D_2\Delta/\Delta=\frac{(a+b)\pi-a}{a-b}>4 .
@@ -112,7 +112,7 @@ at $(0,1)$. The error denotes a power of the maximal ideal. Even mixed derivativ
 For the rectangular pair the construction in [Q0026](../../cases/Q0026.md) gives the unique polynomial one-form $U_P\thinspace dx+W_P\thinspace dy$ of degree at most $m-3$ with
 
 $$
-P_xW_P-P_yU_P=\det\operatorname{Hess}P.
+P_xW_P-P_yU_P=\det\mathop{\mathrm{Hess}}\nolimits P.
 $$
 
 Existence without the degree bound would follow from $(P_x,P_y)=(1)$. A related membership issue for the Hessian of a **homogeneous projective hypersurface** is discussed by [Busé, Dimca, Schenck and Sticlaru, p. 2](#bdss). That setting alone gives no affine degree bound of this form. The project uses partial fractions along lines and compatibility in all directions.

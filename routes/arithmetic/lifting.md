@@ -128,7 +128,7 @@ This construction is algebraic. For the given integer representatives of $U,V$, 
 
 ### An implicit construction under the coefficient test
 
-Theorem 392 of [Q0078](../../cases/Q0078.md) starts with any pair passing the infinite test, including the case $p=2$. There is a lift with both coordinates algebraic over $\operatorname{Frac}(R)(X,Y)$, converging on some closed bidisc of radius greater than one. The field they generate has degree at most $(30d)^2$ for $d=\max(\deg P,\deg Q)$. A field degree bound by itself gives no bound on polynomial degree.
+Theorem 392 of [Q0078](../../cases/Q0078.md) starts with any pair passing the infinite test, including the case $p=2$. There is a lift with both coordinates algebraic over $\mathop{\mathrm{Frac}}\nolimits(R)(X,Y)$, converging on some closed bidisc of radius greater than one. The field they generate has degree at most $(30d)^2$ for $d=\max(\deg P,\deg Q)$. A field degree bound by itself gives no bound on polynomial degree.
 
 Two algebraic equations follow from the differential equation. After one correction let $F=(f,g)$, $M=DF$, $\Delta=\det M$, $t=2e$, and
 
@@ -223,7 +223,7 @@ The determinant is $1-(px^{p-1})^n$ and the collision persists. For any other $Q
 
 $$
 (\deg P+\deg Q-2)\max(r,s)\ge n.
-\tag{1118}
+\qquad\text{(1118)}
 $$
 
 For $s\le r$ this forces $\deg P+\deg Q-2\ge n(p-1)$, achieved by the displayed example with $\psi=0$. If $q=Q-y=\sum q_{ij}x^iy^j$, sufficient conditions for the graph are
@@ -231,7 +231,7 @@ For $s\le r$ this forces $\deg P+\deg Q-2\ge n(p-1)$, achieved by the displayed 
 $$
 |q_{i0}|p^{ir}\le p^s,\qquad
 |q_{ij}|p^{ir+(j-1)s}<1\quad(j\ge1).
-\tag{1119}
+\qquad\text{(1119)}
 $$
 
 Indeed $\psi\mapsto-q(x,\psi)$ then contracts on that ball, and iteration from zero preserves integrality. For $s=r$ the bounds hold if $\deg Q<p$ since $q$ is divisible by $p$.

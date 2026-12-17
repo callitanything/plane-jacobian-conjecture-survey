@@ -24,7 +24,7 @@ N=\sum_i d_i,\quad 2\le l\le4,\\
 G&=1/H,\quad K=d+1,\quad u=b/n=\deg H/n>0,\\
 \delta&=1-u-2/n\ge0,\quad S=(N+l)/2,\quad R=(ld-N)/N>0 .
 \end{aligned}
-\tag{640}
+\qquad\text{(640)}
 $$
 
 Here $H\thinspace dz$ is regular and nowhere zero, $f_i\ge0$ are integers with at least one positive, and $S$ is integral. Call poles of order $d$ maximal. Each component $A,B$ of the central fiber carries one or two poles, of total orders $N_A,N_B$ and counts $l_A,l_B$ respectively. Use the [node approached by the generic direction at infinity](nodes.md#where-the-input-line-goes), with completed local ring $\mathcal O$ and order $\nu$ after substitution,
@@ -33,18 +33,18 @@ $$
 \begin{aligned}
 q&=\varepsilon^{-2},\quad v=\varepsilon^d z,\quad
 \mathcal O=\mathbb C[[U,V,\varepsilon]]/(UV-\varepsilon^m),\quad m=2,3,\\
-\nu&=\operatorname{ord}_T/n,\qquad T^n=\varepsilon,\qquad
+\nu&=\mathop{\mathrm{ord}}\nolimits_T/n,\qquad T^n=\varepsilon,\qquad
 \alpha=\nu(U)>0,\quad\beta=\nu(V)>0,\\
 \alpha+\beta&=m,\qquad \kappa=\alpha\beta/m .
 \end{aligned}
-\tag{641}
+\qquad\text{(641)}
 $$
 
 Write $r$ for the reduced denominator of $\alpha$ and $a,c$ for the local degrees of $v$ on the two branches. Then
 
 $$
 a\le(N_A+l_A)/2,\qquad c\le(N_B+l_B)/2,\qquad a+c\le S.
-\tag{642}
+\qquad\text{(642)}
 $$
 
 ## Tracking the first varying coefficient
@@ -53,7 +53,7 @@ Use $\varepsilon^\lambda=T^{n\lambda}$ for $n\lambda$ integral. The coefficients
 
 $$
 \nu(\partial_\zeta U)=\alpha+\delta .
-\tag{643}
+\qquad\text{(643)}
 $$
 
 Only complex constants have zero derivative in this coefficient field. Indeed, if a nonconstant element had zero derivative, then $\zeta$, separably algebraic over the field it generates over $\mathbb C$, would also have zero derivative.
@@ -63,7 +63,7 @@ For $0\le t<\delta$ let $r(t)$ be the least common denominator of the exponents 
 $$
 \gamma=\int_0^\delta \frac{dt}{r(t)},\qquad
 \theta=\kappa+\gamma,\qquad 0\le\gamma\le\delta/r .
-\tag{644}
+\qquad\text{(644)}
 $$
 
 The integral is a finite sum, zero for $\delta=0$.
@@ -76,7 +76,7 @@ K+u&\le L+p\gamma,\qquad p\le L/\kappa\le a+c\le S,\\
 L&\le\min(a\alpha,c\beta),\\
 L\in\mathbb Z&\ \Longrightarrow\ p\le L/\kappa-r .
 \end{aligned}
-\tag{645}
+\qquad\text{(645)}
 $$
 
 For $I_y=\lbrace F\in\mathcal O:\nu(F)>y\rbrace$ one also has
@@ -84,7 +84,7 @@ For $I_y=\lbrace F\in\mathcal O:\nu(F)>y\rbrace$ one also has
 $$
 \dim_\mathbb C\mathcal O/I_y\le\frac{y^2}{2\theta}+O(y)
 \qquad(y\to+\infty).
-\tag{646}
+\qquad\text{(646)}
 $$
 
 Start with $U=\varepsilon^\alpha Z_0,\ V=\varepsilon^\beta/Z_0$ where $Z_0$ is now an **indeterminate**. The Laurent coefficient at any weight $y_0$ has exponents in
@@ -101,7 +101,7 @@ $$
 Z_i=C_i+\varepsilon^{h_i}Z_{i+1},\quad
 h_i=t_{i+1}-t_i,\quad
 \theta_{i+1}=\theta_i+h_i/r_i .
-\tag{647}
+\qquad\text{(647)}
 $$
 
 The initial Laurent polynomial expands at a nonzero point. Through each fixed weight only finitely many terms occur and stage $i$ has weights in $r_i^{-1}\mathbb Z$. If a nonzero element has least weight $y_i$ and its coefficient has multiplicity $M_i$ at $C_i$, then
@@ -112,7 +112,7 @@ y_i&\le y_{i+1}\le y_i+h_i M_i,\\
 \deg_{Z_{i+1}}[\varepsilon^{y_{i+1}}]F
 &\le (y_{i+1}-y_i)/h_i\le M_i .
 \end{aligned}
-\tag{648}
+\qquad\text{(648)}
 $$
 
 Indeed no other starting weight contributes to $Z_{i+1}^{M_i}$ at $y_i+h_iM_i$. At a common weight the exponent differences are multiples of $r_{i+1}/r_i$, the least positive integer multiplying $h_i$ into $r_i^{-1}\mathbb Z$. Hence $r_{i+1}M_{i+1}\le r_iM_i$. At the final stage the transcendental coefficient prevents further cancellation. For [(627)](nodes.md#measuring-cancellation-at-the-node) the initial weight is $L$ and the final order $\nu(h\varepsilon^K G)=K+u$. Summing (648) gives $K+u\le L+p\gamma$. The first interval of exponents and (642) give the other bounds in (645).
@@ -131,26 +131,26 @@ Spacing therefore gives at most $1+y_{i+1}/(r_{i+1}\theta_{i+1})$ possible expon
 **Lemma 236.** One has
 
 $$
-0<u<R,\qquad N\theta<2d,\qquad S\theta<K+2u-u^2/R .
-\tag{649}
+0\lt u\lt R,\qquad N\theta<2d,\qquad S\theta\lt K+2u-u^2/R .
+\qquad\text{(649)}
 $$
 
 In particular the total loss in (645) satisfies
 
 $$
-(\kappa S-L)+(S-p)\gamma<u-u^2/R .
-\tag{650}
+(\kappa S-L)+(S-p)\gamma\lt u-u^2/R .
+\qquad\text{(650)}
 $$
 
 Let $\mathcal A$ be the integral closure of $\mathbb C[z,q]$ in $M$. It lies in $\mathbb C[x,y]$. For any finite list of elements of $\mathcal A$, a common factor $\varepsilon^C$ with $C\ge0$ integral makes them regular at the node. Clear the denominators in their monic equations using $z=\varepsilon^{-d}v,\ q=\varepsilon^{-2}$ and use normality. Also $\varepsilon^K G$ is regular at the node by [(624)](nodes.md#extending-the-differential) and [(627)](nodes.md#measuring-cancellation-at-the-node).
 
 ### Vertical poles
 
-On $\operatorname{Spec}\mathcal A$ take the prime divisors $D$ over finite $q=\lambda$ where $G$ has pole order $h_D>0$, and let $n_D$ be their degree over $z$. Then
+On $\mathop{\mathrm{Spec}}\nolimits\mathcal A$ take the prime divisors $D$ over finite $q=\lambda$ where $G$ has pole order $h_D>0$, and let $n_D$ be their degree over $z$. Then
 
 $$
 B_\ast=\sum_D h_D n_D=\sum_i f_i d_i=(ld-N)/2 .
-\tag{651}
+\qquad\text{(651)}
 $$
 
 Indeed extend to the finite normalization over $\mathbb P^1_z\times\mathbb A^1_q$. Each component of $q=\lambda$ maps finitely onto the $z$ sphere. At $z=\infty$ use the [smooth charts (256)](../curves/differentials.md#why-a-single-parameter-works-at-a-pole) with coordinates $s=z^{-1/d_i},q$. Exactly one component passes through the specialization of each $p_i$, contributing $d_i$ to its degree. Write $H=-s^{d_i+1}h_i(s,q)/d_i$. By [the finite-level comparison](../curves/differentials.md#recovering-an-exact-degree-from-a-period), $h_i(s,q)$ equals $h_i(0,q)$ times a holomorphic unit. The vertical pole order of $G$ is the vanishing order of $h_i(0,q)$ at $\lambda$. These orders sum to $f_i$ over finite levels by [(625)](nodes.md#extending-the-differential).
@@ -172,7 +172,7 @@ $$
 B_i z^{a'}q^{c'}&\qquad da'+2c'\le t-C,\\
 G^s B'_i z^{a'}&\qquad 1\le s\le k,\quad da'\le t-C-sK ,
 \end{aligned}
-\tag{652}
+\qquad\text{(652)}
 $$
 
 with $a',c'$ nonnegative integers. These functions are independent. If a relation involves a highest $s>0$, divide by $G^s$ and reduce at each $D$ modulo $\mathfrak m_D^{h_D}$. Lower powers disappear. The basis forces every polynomial coefficient in $z$ at this $s$ to vanish. The first row alone is independent by construction.
@@ -200,7 +200,7 @@ The right derivative at $\xi=0$ is negative, so taking a small positive $\xi$ gi
 
 $$
 \theta(A_0+2B_0x_\ast-B_0 Kx_\ast^2)<(1+u x_\ast)^2 .
-\tag{653}
+\qquad\text{(653)}
 $$
 
 At $x_\ast=0$ this gives $N\theta<2d$, hence $K+u\le S\theta<2dS/N=K+R$. Now $R=B_0/A_0,\ S=K A_0+B_0$. Take $x_\ast=(1-u/R)/(K+u)\in(0,1/K)$. Direct substitution gives
@@ -223,14 +223,14 @@ a\alpha&=c\beta=L\notin\mathbb Z,\qquad
 \alpha=mc/S,\quad\beta=ma/S,\\
 M_0&=\gcd(S,mc)=\gcd(S,ma).
 \end{aligned}
-\tag{654}
+\qquad\text{(654)}
 $$
 
 In general, $p<S$ implies
 
 $$
 K-\kappa S<\frac{R(S-2)^2}{4(S-1)}<\frac{ld-N}{8}.
-\tag{655}
+\qquad\text{(655)}
 $$
 
 Indeed $S-p\ge1$ and both terms on the left of (650) are nonnegative. Thus $\gamma<u-u^2/R$. In (645) this gives
@@ -271,7 +271,7 @@ So there is exactly one maximal pole per side, $N_A\le4d/3,\ N_B\ge d$. Now $L\l
 
 $$
 d+\tfrac13+u\le(\tfrac32 a-1)\theta
-<\frac{d(3N_A/2+1)}{N_A+d}<d+\tfrac13 .
+<\frac{d(3N_A/2+1)}{N_A+d}\lt d+\tfrac13 .
 $$
 
 For the first step use $K+u\le(3a/2-1)\theta+2/3$. The last difference has numerator $d^2-dN_A/2-2d/3+N_A/3>0$. This proves $r\ge2$.
@@ -279,8 +279,8 @@ For the first step use $K+u\le(3a/2-1)\theta+2/3$. The last difference has numer
 Order the sides by $\alpha\le\beta$. Equations (644) and (645) yield
 
 $$
-K<L+M_0\le a\left(\alpha+\frac m{\beta r}\right)\le\tfrac52 a.
-\tag{656}
+K\lt L+M_0\le a\left(\alpha+\frac m{\beta r}\right)\le\tfrac52 a.
+\qquad\text{(656)}
 $$
 
 If $A$ has no maximal pole, $a\le d/3+1$, so $K\ge3a-2$. As $K\ge4$ is even, $2\le a<4$, with $a=3$ impossible since $7\le K<15/2$. For $a=2$, $L\le3,\ M_0\le2$ force $M_0=2$. Equality in $M_0\le am/(\beta r)\le2$ requires $r=2,\ \alpha=\beta=m/2$ and $L=a\alpha=m$. This violates the last line of (645).
@@ -321,7 +321,7 @@ DX&=\lambda Y,\qquad D=\frac{d}{H\thinspace dz},\qquad\lambda\in\mathbb C^\times
 W&=B/(2\rho),\qquad R_\pm=Y\pm(\rho q+W),\\
 R_+ R_-&=C(X)-W(X)^2=F(X),\qquad\deg F=4-m .
 \end{aligned}
-\tag{657}
+\qquad\text{(657)}
 $$
 
 Here $B(X)$ denotes a polynomial. Apply [the proof of (632)](nodes.md#separating-the-two-directions) only through restriction to the central components. This uses one maximal pole per side and works before any use of $m=1$ or of further poles. In particular $X,Y$ generate the field over $\mathbb C(q)$, $x_0=\varepsilon X$ is a coordinate on each component, and $y_0=\varepsilon^2Y$ restricts to $x_0^2-\rho$ and $-x_0^2+\rho$. Agreement at two nodes gives $\rho\ne0,\ x_0^2=\rho$ there and yields the indicated highest terms.
@@ -344,7 +344,7 @@ At $p'$ put $s=z^{-1/d'}$ with $d'$ the pole order there and write $H\thinspace 
 
 $$
 D R_\pm=\lambda\big(F'(X)/2\ \pm W'(X)R_\pm\big).
-\tag{658}
+\qquad\text{(658)}
 $$
 
 The identity $R_0(0,q)=0$ extends to every finite $q$. Since $F'$ is a nonzero constant and $h'(s,q)/h'(0,q)$ is a unit, integrating $\partial_s R_0=h'(s,q)D R_0$ gives $R_0=s h'(0,q)$ times a unit. Its vertical orders agree with those of $H$. Unique factorization on the plane identifies $R_0$ with a constant multiple of $H$, yet $R_0$ has a pole at one selected point where $H$ vanishes. This excludes $l\le3$ and proves Theorem 234.
@@ -356,7 +356,7 @@ The identity $R_0(0,q)=0$ extends to every finite $q$. Since $F'$ is a nonzero c
 $$
 X=p_\ast(y)+y^{j_\ast}x,\qquad A_\ast(X)=(X^2-1)^{2r_\ast+1},
 \qquad Q=A_\ast(X)y^2-X .
-\tag{659}
+\qquad\text{(659)}
 $$
 
 If $p_\ast'(0)\ne0$, $Q$ has no critical point. The general curve has genus one and its invariant has a pole of order two at infinity. A mate would have two poles with orders in ratio $4r_\ast+1$. Even without the condition on $p_\ast'(0)$, there is no **rational** mate.
@@ -365,14 +365,14 @@ For $y\ne0$ use $X,y$ as coordinates. Vanishing of $2A_\ast y$ forces $X=\pm1$ a
 
 $$
 Z^2=(X+t)(X^2-1),\qquad \mathfrak j=64(t^2+3)^3/(t^2-1)^2 .
-\tag{660}
+\qquad\text{(660)}
 $$
 
 Recover $y,x$ rationally. The discriminant of the cubic is $4(t^2-1)^2$, and the formula follows by translating the cubic or using [the Legendre parameter](sections.md#silvleg). Since $J_{x,y}(X,y)=y^{j_\ast}$ and $J_{X,y}(X,Q)=2A_\ast y$, after replacing a rational mate $P$ by $P/J(P,Q)$ to normalize the determinant to one, we would have over $\mathbb C(t)$
 
 $$
 dP=\omega=\frac{dX}{2A_\ast(X)y^{j_\ast+1}} .
-\tag{661}
+\qquad\text{(661)}
 $$
 
 Denote by $T_0,T_+,T_-,O$ the points above $-t,1,-1,\infty$. Now $dX/(2Z)$ is regular without zeros and

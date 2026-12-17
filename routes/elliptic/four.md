@@ -31,7 +31,7 @@ In particular, neither coordinate can have a genus-one general fiber. If the two
 
 $$
 M=\mathbb C(R,S),\qquad c_0 Q=R-S+L_\ast(RS) .
-\tag{662}
+\qquad\text{(662)}
 $$
 
 Use [the two nodes](nodes.md#the-surviving-orders) and [Theorem 234](valuation.md#a-pole-count-for-a-fixed-component). With $q=Q,\ z=P-F_0(Q)$ for a suitable polynomial $F_0$ we have
@@ -41,7 +41,7 @@ $$
 \deg q&=2n,\quad\deg z=dn,\quad J(z,q)=j,\quad D=d/(H\thinspace dz),\quad G=1/H,\\
 (z)_\infty&=\sum_{i=1}^4 d_i p_i,\qquad N=\sum_i d_i,\qquad d_i=d/(2f_i+1).
 \end{aligned}
-\tag{663}
+\qquad\text{(663)}
 $$
 
 Here $d\ge3$ is odd, the $f_i$ are nonnegative integers with at least one positive, and $H\in M\cap\mathbb C[x,y]$ gives a nowhere vanishing regular differential $H\thinspace dz$. The central fiber after $q=\varepsilon^{-2},\ v=\varepsilon^d z$ has two rational components $A,B$, each with two poles. The poles and the two nodes are distinct. Order the sides of [the input node](valuation.md#a-pole-count-for-a-fixed-component) as follows, with $A$ given by $V=0$.
@@ -50,12 +50,12 @@ $$
 \begin{aligned}
 UV&=\varepsilon^m,\quad \nu(\varepsilon)=1,\quad
 \alpha=\nu(U)\le\beta=\nu(V),\quad\alpha+\beta=m\in\lbrace2,3\rbrace,\\
-r&=\operatorname{den}(\alpha)\ge2,\quad 0<u=\deg H/n<1,\quad
+r&=\mathop{\mathrm{den}}\nolimits(\alpha)\ge2,\quad 0\lt u=\deg H/n<1,\quad
 \delta=1-u-2/n\ge0,\\
 d+1+u&\le\frac{N+4}{2}\theta,\qquad
 \theta\le\alpha\beta/m+\delta/r .
 \end{aligned}
-\tag{664}
+\qquad\text{(664)}
 $$
 
 Here $m$ is the pole order of $\mathfrak j$ at $q=\infty$, and $r$ is the reduced denominator. By [Lemma 238](valuation.md#locating-the-maximal-poles), $A$ has a pole of order $d$, called maximal. The last line comes from [(644)–(645)](valuation.md#tracking-the-first-varying-coefficient). For every nonzero input polynomial $Z$ we have $\nu(Z)=-\deg Z/n$.
@@ -66,7 +66,7 @@ If just two of the four branch values of a double cover coalesce, with their dif
 
 $$
 m=w .
-\tag{665}
+\qquad\text{(665)}
 $$
 
 Indeed, the other two have distinct limits away from the collision. Send the four points to $0,\lambda,1,\infty$ with $\lambda$ of order $w$. Over the algebraic closure the double cover is determined by the branch set, by removing square factors. The [Legendre formula (612)](sections.md#a-pole-of-the-modular-invariant) gives pole order $2w$ in $\varepsilon$ and hence $w$ in $1/q$.
@@ -76,7 +76,7 @@ For $Z\in M$ polynomial on the input plane with zeros on the general curve only 
 $$
 H\thinspace dz=h_i(s,q)\thinspace ds,\qquad H=-s^{d_i+1}h_i(s,q)/d_i,\qquad
 \partial_s Z=h_i(s,q)D Z .
-\tag{666}
+\qquad\text{(666)}
 $$
 
 By [(625)](nodes.md#extending-the-differential) and [Theorem 113](../curves/differentials.md#recovering-an-exact-degree-from-a-period), $h_i(s,q)$ is $h_i(0,q)$ times a holomorphic unit and $\deg_q h_i(0,q)=f_i$. If $Z$ is regular there with $Z(0,q)=0$ and $DZ$ a unit, integration gives $Z=s h_i(0,q)$ times a unit. Its vertical order is that of $H$.
@@ -92,7 +92,7 @@ $$
 M&=\mathbb C(q,X,Y),\qquad DX=\lambda_\ast Y,\qquad\lambda_\ast\in\mathbb C^\times,\\
 Y^2&=C(X)+q E(X)+\Delta q^2,\qquad C=X^4+\cdots,\qquad \deg E\le2 .
 \end{aligned}
-\tag{667}
+\qquad\text{(667)}
 $$
 
 On the central fiber $x_0=\varepsilon X,\ y_0=\varepsilon^2Y$ are regular away from the selected poles by [(305)](../curves/restriction.md#what-is-being-extended) and the maximum principle in the pole discs. On $A_\ast$ they keep the two simple and two double poles with signs $1,-1$ for $y_0/x_0^2$. On $B_\ast$ they are constant, with $x_0=0$ by the involution. At the remaining two poles the general values of $X,Y$ are $a_i,\rho_i q+b_i$ by [(310)](../curves/restriction.md#recovering-growth-from-either-expansion).
@@ -120,7 +120,7 @@ $$
 M&=\mathbb C(q,X,Y),\quad DX=Y,\quad (X)_\infty=2p_0,\quad (Y)_\infty=3p_0,\\
 Y^2&=F(X,q)=X^3+\sum_{k=0}^2c_k(q)X^k,\qquad \deg c_k\le3-k .
 \end{aligned}
-\tag{668}
+\qquad\text{(668)}
 $$
 
 These functions lie in the integral closure and their values at the other three poles are affine-linear in $q$. The functions $x_0=\varepsilon^2 X,\ y_0=\varepsilon^3 Y$ are regular on the central fiber away from $p_0$. On $A$ they retain poles of orders two and three. Both are constant on $B$, where $y_0=0$ by the involution. Subtract a constant times $q$ from $X$ so $x_0=0$ on $B$. On $A$ the two nodes are then the two simple zeros of $x_0$. Parity at $p_0$ gives $y_0\notin\mathbb C(x_0)$ on $A$. Thus the limiting cubic generates the field of $A$. At $x_0=0$ a simple root would give just one smooth point, and a triple root would force $y_0^2=x_0^3$ with no simple zero of $x_0$. Hence the limiting root is double, giving
@@ -140,7 +140,7 @@ On the input plane this implies
 
 $$
 X\mid H .
-\tag{669}
+\qquad\text{(669)}
 $$
 
 The only zeros of $X$ on the general curve are the two poles on $B$, so its input zeros are vertical. At $p_0$, $s^2 X$ is a unit. At the poles on $B$, (666) gives equal vertical orders. At the other pole on $A$ the affine-linear value gives vertical order at most one. If that order were one at a level with $h_i(0,q)\ne0$, then $\partial_s X=h_i Y$ on that level would imply $Y=0$ along $X=0$ there. This contradicts $F(0,q)=c'_0\ne0$.
@@ -164,9 +164,9 @@ $$
 J(R,S)&=cH,\quad R\mid H,\quad S\mid H,\quad H\mid RS,\\
 T_0&=RS/H\in\mathbb C[x,y],\quad T_0\mid R,\quad T_0\mid S,\quad T_0\mid q-\lambda_0,\\
 \deg R/n&=2-\alpha,\quad\deg S/n=2-\beta,\\
-\deg T_0/n&=1-u>0,\qquad 2-\alpha<u .
+\deg T_0/n&=1-u>0,\qquad 2-\alpha\lt u .
 \end{aligned}
-\tag{670}
+\qquad\text{(670)}
 $$
 
 Up to a constant $T_0$ is the greatest common divisor of $R,S$ and is squarefree.
@@ -194,14 +194,14 @@ Near the node $\varepsilon^2 R,\varepsilon^2 S$ are $U,V$ times units. Indeed th
 
 $$
 f_i\ge2.
-\tag{671}
+\qquad\text{(671)}
 $$
 
 First we claim
 
 $$
 z\in\mathbb C[R,R^{-1},S,S^{-1}].
-\tag{672}
+\qquad\text{(672)}
 $$
 
 On the torus where the two independent coordinates $R,S$ are invertible, a polar divisor on which $q$ varies would give a pole of $z$ on the general curve with both coordinates finite and nonzero. The list in Lemma 245 excludes this. Each $q=\lambda$ in the torus is irreducible and reduced. Indeed with $w=RS$ the equation becomes
@@ -218,18 +218,18 @@ Take any prime factor $D_0$ of the nonconstant polynomial $T_0$. Write $R=D_0^k 
 
 $$
 \begin{aligned}
-\operatorname{ord}_{D_0}J(R,S)&=k+l-1,\\
+\mathop{\mathrm{ord}}\nolimits_{D_0}J(R,S)&=k+l-1,\\
 J(R,S)/D_0^{k+l-1}
 &\equiv k R_1 J(D_0,S_1)-l S_1 J(D_0,R_1)\pmod{D_0}.
 \end{aligned}
-\tag{673}
+\qquad\text{(673)}
 $$
 
 So $S_1^k/R_1^l$ has nonzero derivative under the induced $J(D_0,-)$ on the divisor and is nonconstant there. In the expansion $z=\sum z_{ij}R^iS^j$ we obtain
 
 $$
 z_{ij}\ne0\quad\Longrightarrow\quad ki+lj\ge0 .
-\tag{674}
+\qquad\text{(674)}
 $$
 
 Indeed for $g=\gcd(k,l)$ the ratios within a weight, relative to a chosen term and up to scalars, reduce to distinct powers of $S_1^{k/g}/R_1^{l/g}$. This is transcendental over $\mathbb C$ in the residue field. There is no cancellation at the least weight, and $z$ is polynomial on the input.
@@ -238,7 +238,7 @@ Take the small pole $p_i$ with $S(0,q)=0$. Here $R(0,q)=c_0(q-\lambda_0)$ varies
 
 $$
 [S^{-d_i}]z=\big(c_1 h_i(0,\lambda_0+R/c_0)\big)^{d_i}.
-\tag{675}
+\qquad\text{(675)}
 $$
 
 By (674) this has no constant term. Therefore $h_i(0,\lambda_0)=0$.
@@ -252,16 +252,18 @@ If $f_i=1$, $h_i(0,q)$ is proportional to $q-\lambda_0$. Every vertical zero of 
 Write $t_A,t_B\le d/5$ for the smaller orders and $a,c$ for the local degrees of $v$ on the branches as in [(642)](valuation.md#a-pole-count-for-a-fixed-component). Retain $\kappa,\gamma,L,p$ from [(644)–(645)](valuation.md#tracking-the-first-varying-coefficient) and rename the two numbers $S,R$ of [(640)](valuation.md#a-pole-count-for-a-fixed-component) as $S_0,R_0$, distinct from the polynomial factors. We have
 
 $$
+\begin{gathered}
 \begin{aligned}
 \kappa&=\alpha\beta/3,\quad\theta=\kappa+\gamma,\quad
 S_0=(N+4)/2,\quad R_0=(4d-N)/N,\\
 N&=2d+t_A+t_B>2d,\qquad K=d+1,\quad
-1/2\le2-\alpha<u<R_0<1,\\
+1/2\le2-\alpha\lt u\lt R_0<1,\\
 K+u&\le L+p\gamma,\quad 0\le p\le L/\kappa\le a+c\le S_0,\\
 L&\le\min(a\alpha,c\beta),\qquad\gamma\le\delta/r,\\
-(\kappa S_0-L)&+(S_0-p)\gamma<u-u^2/R_0 .
-\end{aligned}
-\tag{676}
+(\kappa S_0-L)&+(S_0-p)\gamma\lt u-u^2/R_0 .
+\end{aligned} \\
+\text{(676)}
+\end{gathered}
 $$
 
 If $r\ge3$, then $\alpha\le3/2-1/(2r)$ and $\delta<\alpha-1$. Using $\beta\ge3/2$ and $a\le3d/5+1$ gives
@@ -269,10 +271,10 @@ If $r\ge3$, then $\alpha\le3/2-1/(2r)$ and $\delta<\alpha-1$. Using $\beta\ge3/2
 $$
 \begin{aligned}
 d+1+u&\le a\left(\alpha+\frac{3\delta}{\beta r}\right)
-<a\left(\frac32+\frac1{2r}-\frac1{r^2}\right)\\
-&\le\frac{25}{16}\left(\frac{3d}{5}+1\right)<d+\frac32 .
+\lt a\left(\frac32+\frac1{2r}-\frac1{r^2}\right)\\
+&\le\frac{25}{16}\left(\frac{3d}{5}+1\right)\lt d+\frac32 .
 \end{aligned}
-\tag{677}
+\qquad\text{(677)}
 $$
 
 Here $1/(2r)-1/r^2\le1/16$. This contradicts $u>1/2$. Thus $r=2$, and $1<\alpha\le3/2$ gives $\alpha=\beta=3/2$.
@@ -284,13 +286,13 @@ $$
 S_0&=d+t+2,\qquad R_0=(d-t)/(d+t),\\
 K+u-\tfrac34 S_0&=\tfrac12(S_0-2)(R_0-1/2)+u-1/2>0 .
 \end{aligned}
-\tag{678}
+\qquad\text{(678)}
 $$
 
 In particular $\gamma>0$. If $L$ is integral then [(645)](valuation.md#tracking-the-first-varying-coefficient) gives $p\le S_0-2$, so (678) implies $2\gamma>R_0-1/2$. But (676) gives
 
 $$
-2\gamma<u-u^2/R_0<R_0-u<R_0-1/2.
+2\gamma\lt u-u^2/R_0\lt R_0-u\lt R_0-1/2.
 $$
 
 Thus $3S_0/4$ is nonintegral. Since $S_0=2((f+1)t+1)$ and $t$ is odd, $f$ is odd and $d\ge7t$.
@@ -319,7 +321,7 @@ W&=(R-\sigma S)/T_0\in\mathbb C[x,y]\setminus\lbrace0\rbrace,\\
 0&<\nu(Z-\sigma C_\ast/Z)\\
 &=1/2-\deg T_0/n-\deg W/n\le u-1/2<1/2 .
 \end{aligned}
-\tag{679}
+\qquad\text{(679)}
 $$
 
 The zero of $Z-\sigma\rho_\ast/Z$ at $z_0$ is simple and $\nu(C_\ast-\rho_\ast)\ge1$. Thus the measured order is $\tau$ and $\tau\le u-1/2$.
@@ -328,8 +330,8 @@ If $u<3/4$, then $\tau<1/4$. In [(644)](valuation.md#tracking-the-first-varying-
 
 $$
 \gamma\le\tau/2+(\delta-\tau)/6
-<u/6=\tfrac18-\tfrac{3/4-u}{6}.
-\tag{680}
+\lt u/6=\tfrac18-\tfrac{3/4-u}{6}.
+\qquad\text{(680)}
 $$
 
 For $u\ge3/4$ we have $\gamma\le\delta/2<1/8$. Both cases contradict
@@ -352,14 +354,14 @@ $$
 T&=xy-1,\qquad X=xT^k,\qquad R=T A_\ast(X),\\
 S&=X B_\ast(R),\qquad Q=R-S+L_\ast(RS).
 \end{aligned}
-\tag{681}
+\qquad\text{(681)}
 $$
 
 Then $J(R,S)=-RS/T$. The general curve of $Q$ has genus one and there is no polynomial mate. For
 
 $$
 k=1,\qquad A_\ast(X)=X,\qquad B_\ast(R)=(R^3+1/2)^2,\qquad L_\ast(w)=w^2
-\tag{682}
+\qquad\text{(682)}
 $$
 
 there is no critical point on the affine plane, yet even a rational mate fails.
@@ -387,7 +389,7 @@ In fact, a polynomial mate would make $\mathbb C(P,Q)\subsetneq\mathbb C(x,y)$ b
 $$
 dP=\frac{1}{S A_\ast(S/B_\ast(R))}\frac{dS}{Q_R}
 =-\frac{1}{S A_\ast(S/B_\ast(R))}\frac{dR}{Q_S}.
-\tag{683}
+\qquad\text{(683)}
 $$
 
 Here $Q_R,Q_S$ are partials in $R,S$. The identity $RQ_R-SQ_S=R+S$ gives $dS/Q_R=dw/(R+S)$, regular and nowhere zero on the complete general curve. Away from the two poles of $w$, $R,S$ are finite. After clearing denominators a pole of (683) there requires $S=0$ or $S=bB_\ast(R)$ with $b\ne0,\ A_\ast(b)=0$. Vanishing of $B_\ast(R)$ alone adds no poles. The former case gives one point with $R=q-L_\ast(0)$. A $\mathbb C(q)$-rational point in the latter case gives a rational right inverse of

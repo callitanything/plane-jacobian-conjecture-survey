@@ -12,7 +12,7 @@ The finitely generated coefficient field embeds in $\mathbb C$. Thus the asserti
 
 ### Equivalent endpoints over the complex numbers
 
-For a Keller map of $\mathbb C^2$ set $A=\mathbb C[P,Q]\subset B=\mathbb C[x,y]$ and $K=\operatorname{Frac}A\subset L=\operatorname{Frac}B$. The differential has full rank, so the map is étale, dominant and quasi-finite. Write $N=[L:K]$. The following are equivalent by [BCW, I, Theorem (2.1), pp. 294–297](#bcw).
+For a Keller map of $\mathbb C^2$ set $A=\mathbb C[P,Q]\subset B=\mathbb C[x,y]$ and $K=\mathop{\mathrm{Frac}}\nolimits A\subset L=\mathop{\mathrm{Frac}}\nolimits B$. The differential has full rank, so the map is étale, dominant and quasi-finite. Write $N=[L:K]$. The following are equivalent by [BCW, I, Theorem (2.1), pp. 294–297](#bcw).
 
 | Endpoint | Why it suffices |
 | --- | --- |

@@ -31,7 +31,7 @@ $$
 p_v q_Y-p_Y q_v=c v^{k-1}.
 $$
 
-Such pairs exist exactly when the $m_i$ are finite and every $\ell_i=m_i+1$ divides $k$. There are then $M=\prod_i\ell_i$ distinct normalized pairs for fixed $k,c$. Put $L_\ast=\operatorname{lcm} _ i\ell_i$. There are $M/L _ \ast$ local irreducible branches with moving last coefficient in the space described below, before quotienting by rotations of $Y$. Each has index $L_\ast$ over that coefficient.
+Such pairs exist exactly when the $m_i$ are finite and every $\ell_i=m_i+1$ divides $k$. There are then $M=\prod_i\ell_i$ distinct normalized pairs for fixed $k,c$. Put $L_\ast=\mathop{\mathrm{lcm}}\nolimits _ i\ell_i$. There are $M/L _ \ast$ local irreducible branches with moving last coefficient in the space described below, before quotienting by rotations of $Y$. Each has index $L_\ast$ over that coefficient.
 
 **Check on the ordinary cusp.** Take $p_0=Y^2$, $q_0=Y^3$. For $k=2d$ and $c=3d/2$ the two pairs are
 
@@ -71,14 +71,14 @@ $$
 2z\thinspace dq\big|_z-q_z\thinspace dh_i=(\partial_z\chi_i)\thinspace\Omega(a,\chi_i).
 $$
 
-At $z=0$ these equations give $T(h)\thinspace dF=-\operatorname{diag}(b_{i,1})\thinspace dh$. The matrix $T(0)$ evaluates the polynomials for $V$ at the roots and multiplies by the corresponding nonzero $\partial_z\chi_i(a^0,0)$. Hence it is invertible and all entries of $T(0)e$ are nonzero. Comparing coefficients of $z^{2j}$ for $j\ge1$ gives
+At $z=0$ these equations give $T(h)\thinspace dF=-\mathop{\mathrm{diag}}\nolimits(b_{i,1})\thinspace dh$. The matrix $T(0)$ evaluates the polynomials for $V$ at the roots and multiplies by the corresponding nonzero $\partial_z\chi_i(a^0,0)$. Hence it is invertible and all entries of $T(0)e$ are nonzero. Comparing coefficients of $z^{2j}$ for $j\ge1$ gives
 
 $$
 db_{i,2j-1}=\tfrac{2j+1}{2} b_{i,2j+1}\thinspace dh_i
 +\text{a holomorphic linear combination of the entries of }dF.
 $$
 
-Along a proposed solution $F=e w$ the constant term requires $n_i=\operatorname{ord} _ v h_i$ finite and $\operatorname{ord}  _  v b _ {i,1}=k-n _ i$. If there is no initial odd term, descending $k$ times gives order at least $k$, a contradiction. Otherwise descend from the first odd term. Modulo terms of order at least $k$ this gives leading term $C_i h_i^{m_i}$ if $m_i n_i<k$, and zero otherwise, with
+Along a proposed solution $F=e w$ the constant term requires $n_i=\mathop{\mathrm{ord}}\nolimits _ v h_i$ finite and $\mathop{\mathrm{ord}}\nolimits  _  v b _ {i,1}=k-n _ i$. If there is no initial odd term, descending $k$ times gives order at least $k$, a contradiction. Otherwise descend from the first odd term. Modulo terms of order at least $k$ this gives leading term $C_i h_i^{m_i}$ if $m_i n_i<k$, and zero otherwise, with
 
 $$
 C_i=\frac{3\cdot5\cdots(2m_i+1)}{2^{m_i}m_i!}\thinspace b_{i,2m_i+1}(a^0)\ne0 .

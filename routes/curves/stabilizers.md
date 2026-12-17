@@ -9,7 +9,7 @@ Let $F=(P,Q)$ be a complex plane Keller pair and take polynomial coordinates $U,
 $$
 K=\mathbb C(U,V)=\mathbb C(P,Q)
 \subsetneq L\subseteq\mathbb C(x,y).
-\tag{1279}
+\qquad\text{(1279)}
 $$
 
 Let $B_L$ be the branch locus in the target of its [finite normalization](../finite-maps/covers.md#what-survives-in-a-smaller-field) in $L$. It consists of the images of points where that finite map fails to be étale. By [purity](../finite-maps/covers.md#purity) it is empty or a curve.
@@ -17,9 +17,9 @@ Let $B_L$ be the branch locus in the target of its [finite normalization](../fin
 **Theorem 462 ([Q0087](../../cases/Q0087.md)).** The locus $B_L$ is nonempty. For **every** reduced plane curve $\Gamma$ containing it,
 
 $$
-\lbrace g\in\operatorname{Aut}(\mathbb A^2):g\Gamma=\Gamma\rbrace
+\lbrace g\in\mathop{\mathrm{Aut}}\nolimits(\mathbb A^2):g\Gamma=\Gamma\rbrace
 \quad\text{is finite}.
-\tag{1280}
+\qquad\text{(1280)}
 $$
 
 In particular, $B_L$ cannot be contained in a topologically contractible irreducible curve. No lift of the stabilizer to either source is assumed. Compare the equivariance in [Miyanishi, p. 3](../polynomials/symmetry.md#equivariant).
@@ -30,7 +30,7 @@ In particular, $B_L$ cannot be contained in a topologically contractible irreduc
 
 $$
 r=U^a V^b=P^a Q^b
-\tag{1281}
+\qquad\text{(1281)}
 $$
 
 generates a relatively algebraically closed subfield $\mathbb C(r)$ of $\mathbb C(x,y)$. In characteristic zero this gives geometric integrality on the generic fiber also for $L$.
@@ -41,7 +41,7 @@ If the lemma fails, take the normalization of the projective line in a nontrivia
 
 $$
 r=R(h),\qquad h=A/B,\qquad (A,B)=1,\quad d=\deg R>1 .
-\tag{1282}
+\qquad\text{(1282)}
 $$
 
 Write $R$ by relatively prime forms of degree $d$. Their values at $A,B$ are still coprime since a common prime would divide both $A$ and $B$.
@@ -56,14 +56,14 @@ Consequently ramification of $R$ away from $0,\infty$ would always produce a rep
 
 $$
 U^aV^b=c_i,\qquad c_i\in\mathbb C^\ast .
-\tag{1283}
+\qquad\text{(1283)}
 $$
 
-Indeed choose $c,d$ with $ad-bc=1$, put $s=U^cV^d$ and $k=\mathbb C(r)$. Over the generic $r$ the torus is $\mathbb G_{m,k}$ with coordinate $s$. The alleged containment gives a finite étale cover of it with function field $L$ of degree $n=[L:K]>1$, geometrically connected by Lemma 463. On smooth completion there can be ramification only over zero and infinity. Over $\bar k$, Riemann–Hurwitz gives genus zero and one point above each end. Both points are therefore $k$-rational. Choose a coordinate $v$ taking the values zero and infinity there. Then
+Indeed choose $c,d$ with $ad-bc=1$, put $s=U^cV^d$ and $k=\mathbb C(r)$. Over the generic $r$ the torus is $\mathbb G_{m,k}$ with coordinate $s$. The alleged containment gives a finite étale cover of it with function field $L$ of degree $n=[L:K] > 1$, geometrically connected by Lemma 463. On smooth completion there can be ramification only over zero and infinity. Over $\bar k$, Riemann–Hurwitz gives genus zero and one point above each end. Both points are therefore $k$-rational. Choose a coordinate $v$ taking the values zero and infinity there. Then
 
 $$
 L=k(v),\qquad v^n=C(r)s,\qquad C(r)\in k^\ast .
-\tag{1284}
+\qquad\text{(1284)}
 $$
 
 If an element of $K^\ast$ has an $n$-th root in $\mathbb C(x,y)$ it already has one in $K$. To see this, read its order at each target prime on any component of its reduced pullback, use unique factorization on the target and take a root of the constant. But $C(r)s$ has order one at $s=0$ in $k(s)$.
@@ -74,7 +74,7 @@ The dimension enters when fixing $r$ leaves a curve. In positive characteristic 
 
 Even the empty set is excluded by Proposition 464. A union of parallel lines in some coordinates is excluded by $r=U$. Otherwise [Blanc and Stampfli, Theorem 1](#blancstamp), put the stabilizer of $\Gamma$ in the affine group or a triangular group of bounded degree, as an algebraic subgroup. This result concerns a closed curve. The issue reported by [Rittatore and Pan](#ritpan) concerns Proposition 3.11 of Blanc and Stampfli on arbitrary subsets, which comes later in the paper.
 
-If infinite, such a subgroup contains a nontrivial $\mathbb G_a$ or $\mathbb G_m$. Here are details over $\mathbb C$. Both ambient groups are linear algebraic, using the span of $1,U,\ldots,U^m,V$ for a triangular group with polynomials of degree at most $m$ added to $V$. A positive-dimensional subgroup contains $\exp(zX)$ for a nonzero tangent matrix $X$. In Jordan coordinates write $X=\operatorname{diag}(\lambda_i)+N$. Distinct exponentials are linearly independent over $\mathbb C[z]$, by applying powers of $\partial_z-\lambda$ for the different exponents. In each polynomial relation on $\exp(zX)$, collect equal exponentials. If $N\ne0$, setting all exponentials equal to one gives the relation on $\exp(zN)$. If $N=0$, take a nonzero integer weight vector satisfying all integral linear relations among the $\lambda_i$, possible by linear algebra over $\mathbb Q$. Substituting the corresponding powers of $t$ again respects every relation.
+If infinite, such a subgroup contains a nontrivial $\mathbb G_a$ or $\mathbb G_m$. Here are details over $\mathbb C$. Both ambient groups are linear algebraic, using the span of $1,U,\ldots,U^m,V$ for a triangular group with polynomials of degree at most $m$ added to $V$. A positive-dimensional subgroup contains $\exp(zX)$ for a nonzero tangent matrix $X$. In Jordan coordinates write $X=\mathop{\mathrm{diag}}\nolimits(\lambda_i)+N$. Distinct exponentials are linearly independent over $\mathbb C[z]$, by applying powers of $\partial_z-\lambda$ for the different exponents. In each polynomial relation on $\exp(zX)$, collect equal exponentials. If $N\ne0$, setting all exponentials equal to one gives the relation on $\exp(zN)$. If $N=0$, take a nonzero integer weight vector satisfying all integral linear relations among the $\lambda_i$, possible by linear algebra over $\mathbb Q$. Substituting the corresponding powers of $t$ again respects every relation.
 
 Triangularize the linear parts in the affine case using a common eigenvector. An additive group has trivial characters, hence generator $\alpha\partial_U+p(U)\partial_V$. If $\alpha\ne0$, subtract an antiderivative of $p/\alpha$ from $V$ to get translations. Otherwise the action is transitive along each line with $p(U)\ne0$. In both cases invariant curves are unions of parallel lines in suitable coordinates.
 

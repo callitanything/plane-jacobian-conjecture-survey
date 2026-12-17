@@ -27,10 +27,10 @@ R&\ge c(p,n)^{e_0}\delta,\\
 c(p,n)&=
 \begin{cases}
 1 & p=0\ \text{or}\ p>n,\\
-p^{-\lfloor\log_p n\rfloor-1/(p-1)} & 0<p\le n.
+p^{-\lfloor\log_p n\rfloor-1/(p-1)} & 0\lt p\le n.
 \end{cases}
 \end{aligned}
-\tag{1096}
+\qquad\text{(1096)}
 $$
 
 Over $\mathbb C$ the bound is $\delta$ by continuation. The loop generating the fundamental group of the punctured disc fixes the chosen sheet. For nonarchimedean $k$, the power of $p$ in the denominator before the factorial loss is at most $n$. A center with $e_0>1$ costs a separate power in (1096). The bound does not uniformly improve every row of the table.
@@ -58,7 +58,7 @@ Choose a nonzero primitive residue element and lift it to $\theta$ of norm one. 
 $$
 |\partial f|\le (r|m|)^{-1}|f|,\qquad
 |f_j|\le (r|m|)^{-j}|j!|^{-1}|f|,\qquad f_j=\partial^jf/j!.
-\tag{1097}
+\qquad\text{(1097)}
 $$
 
 If $|m|=1$ we can remove the factorial loss. Substitution $T\mapsto T+sZ$ sends the unit ball of $K_r$ to integral series in $Z$. For a rational function normalize the denominator to norm one, invert its expansion with unit constant term and then pass to the completion coefficient by coefficient. Expand the coefficients of $G$ this way. With initial root $\theta$, all higher coefficients of a lifted root are integral since $G'(\theta)$ is a unit. The basis gives integral expansions of the entire unit ball of $E$. Uniqueness of the Taylor homomorphism on a separable extension identifies coefficient $j$ with $s^j f_j$. For $f\ne0$ choose a **constant** $b\in k^\times$ with $|b|=|f|$, possible since the value group has not changed. Applying the integral estimate to $f/b$ gives $|f_j|\le r^{-j}|f|$. Dividing by a basis coefficient in $K_r$ would also differentiate that coefficient.
@@ -85,7 +85,7 @@ M_v&=\begin{cases}
 m_v&\text{otherwise}.
 \end{cases}
 \end{aligned}
-\tag{1102}
+\qquad\text{(1102)}
 $$
 
 Only finitely many factors differ from one. **[Q0077](../../cases/Q0077.md), Theorem 389** gives
@@ -98,7 +98,7 @@ $$
 4^{-1/b}& n>1,\\
 1&n=1 .
 \end{cases}
-\tag{1103}
+\qquad\text{(1103)}
 $$
 
 For $n=1$ the common radius of the two rational inverse coordinates is exactly $\delta_v$. At integral data the inverse coefficients are integral by solving in each degree, hence $M_v=\delta_v$ also there. Apply the product formula to any one pole value in a splitting field. The minimum at each place is invariant under changing the prolongation.
@@ -107,7 +107,7 @@ For $n>1$ use a primitive element regular above finite values. Since it is regul
 
 $$
 \limsup_l |H_l|_v^{1/l^2}\le M_v^{-1}.
-\tag{1104}
+\qquad\text{(1104)}
 $$
 
 Combine the [archimedean estimate](arithmetic.md#a-bound-using-branch-values) $4^{-1/b}/\delta_v$ with the product formula along the infinitely many nonzero determinants. The omitted finite places have integral determinants and $M_v=1$. This proves (1103) even on a special fiber. The inequality allows equality.

@@ -28,14 +28,14 @@ To see boundedness there, cut a representative cycle transversely across the col
 
 $$
 I(c)=O(|c|^{-\epsilon}).
-\tag{1271}
+\qquad\text{(1271)}
 $$
 
 Take $t=1/c$. Near a crossing of the central divisor in [(1262)](elliptic.md#two-equivalent-tests) absorb a unit into local coordinates and write $t=r^m s^n$, $m,n>0$. Write $\Omega/H=B\thinspace dr\wedge ds$ with $B$ holomorphic. From $dH/H=-dt/t$ we get on the fiber
 
 $$
 \eta=\frac{B}{n}rs\thinspace\frac{dr}{r}.
-\tag{1272}
+\qquad\text{(1272)}
 $$
 
 On a fixed small bidisc, $|rs|\le C|t|^{1/\max(m,n)}$. The local fibers are a finite union of annuli. Choose crossing arcs and core loops on which the integral of $|dr/r|$ is $O(1+|\log|t||)$. In the log coordinate of $r$, the real separation of the ends is of this order. On any bounded angular sector choose the branches and the winding once, so the imaginary differences stay bounded. Straight segments in that coordinate suffice for crossing arcs. The core loops have fixed winding. This also proves the previous logarithmic bound at the affine nodes.
@@ -48,7 +48,7 @@ Near a single component $t=r^m$ the form $\eta$ is $r$ times a holomorphic multi
 
 $$
 (A I')'=\lambda I .
-\tag{1273}
+\qquad\text{(1273)}
 $$
 
 For $\lambda=5/36$ this is exactly the equation needed for [reconstruction](recovery.md). Compare [Moura, (2) and §3.2](#mourawn) for the Wronskian method with hyperelliptic integrals. The argument here starts with many nodes at the **same** two critical values.
@@ -59,7 +59,7 @@ $$
 T_i\gamma-\gamma
 =\varepsilon\sum_j(\gamma\cdot\delta_{ij})\delta_{ij},
 \qquad \varepsilon\in\lbrace1,-1\rbrace.
-\tag{1266}
+\qquad\text{(1266)}
 $$
 
 Indeed fix the $r$ and $s$ coordinates at opposite ends of the annulus, using a trivialization of the exterior with those choices. One turn produces a single relative twist. Each crossing arc gains one signed core, with common sign convention, and the annuli are disjoint.
@@ -69,7 +69,7 @@ The two turns therefore add $-\varepsilon M^{\mathsf T}p_0$ to $p_1$ and $\varep
 $$
 (u,v)\mapsto(u,v-\varepsilon\sigma u),\qquad
 (u,v)\mapsto(u+\varepsilon\sigma v,v).
-\tag{1274}
+\qquad\text{(1274)}
 $$
 
 Suppose $Y$ is not identically zero. Then $W=\det(Y,Y')$ is not identically zero, since otherwise the image would lie on a constant line invariant under both shears. They have no common invariant line.
@@ -84,7 +84,7 @@ At infinity use (1271) on slightly larger sectors and Cauchy estimates on circle
 
 $$
 W=k/A,\qquad V=l/A^2,\qquad k\ne0 .
-\tag{1275}
+\qquad\text{(1275)}
 $$
 
 Now $Y''=(W'/W)Y'-(V/W)Y$ gives $(AY')'=-(l/k)Y$. The simple pole of $W$ at zero has coefficient a nonzero multiple of $u(0)^2$, so $u(0)\ne0$. At zero the equation gives $-l/k=u'(0)/u(0)=\lambda$, since $u$ is a constant combination of the periods in [(1265)](elliptic.md#only-fourth-order-at-a-node). This works for every nonzero pair. Generation of the periods in Lemma 457 finishes the proof.

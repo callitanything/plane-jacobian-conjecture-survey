@@ -12,7 +12,7 @@ e(u,w)&=16\lbrace u(u-3/4)^2-w^2\rbrace\\
 &=16z^3-3z+1/2-16w^2,\\
 E_c&:\ e=c,\qquad O=[0:1:0],\qquad \omega=du/(32w).
 \end{aligned}
-\tag{1255}
+\qquad\text{(1255)}
 $$
 
 Here $E_c$ includes $O$. For $c\ne0,1$ this is an elliptic curve, with $u,w$ having poles of orders two and three at $O$. The form $\omega$ is regular and nowhere zero. Use $dw/e_u$ where $w=0$ on the smooth curve. We have $de\wedge\omega=du\wedge dw$ on the smooth affine locus, interpreting $\omega$ as a relative form. The nodes above zero and one are $(3/4,0)$ and $(1/4,0)$ with Hessian determinants $-768$ and $768$.
@@ -35,7 +35,7 @@ Thus with $A(c)=c(1-c)$ the periods solve
 
 $$
 A I''+A'I'-\tfrac5{36}I=0 .
-\tag{1263}
+\qquad\text{(1263)}
 $$
 
 The issue is to force **all** periods on the unknown curve into this two-dimensional solution space and normalize their integral coefficients. Compare [Friedland, (3.9), Proposition (3.10) and (5.12)–(5.15)](../polynomials/exactness.md#fri99) on systems for the period matrix of a plane polynomial. The [isochronous center approach](../analysis/analytic.md#a-vanishing-cycle-with-a-specified-center) concerns constant periods. A nonzero constant cannot solve (1263).
@@ -51,14 +51,14 @@ Write $\Omega=dx\wedge dy$. Fix an integer $N\ge1$ and impose all three conditio
 $$
 \eta=\frac{dy}{H_x}=-\frac{dx}{H_y},\qquad
 S=\lbrace s\in C(K):s\text{ lies outside the affine fiber}\rbrace.
-\tag{1256}
+\qquad\text{(1256)}
 $$
 
 Require $\eta$ regular on $C$ and
 
 $$
-\sum_{s\in S}(1+\operatorname{ord}_s\eta)\ge N.
-\tag{1257}
+\sum_{s\in S}(1+\mathop{\mathrm{ord}}\nolimits_s\eta)\ge N.
+\qquad\text{(1257)}
 $$
 
 Only boundary components of degree **one** over the base count. For a point defined only over an extension, [(1269)](recovery.md) alone does not determine its image.
@@ -75,7 +75,7 @@ From **each qualifying $H$** one recovers a unique pair satisfying
 
 $$
 H=e(P,Q),\qquad J(P,Q)=1.
-\tag{1258}
+\qquad\text{(1258)}
 $$
 
 Its degree is $N$ and (1257) is an equality. In the converse direction first apply a general determinant-one affine change of the target to the pair. The resulting $H$ meets both tests and has exactly $N$ nodes also over one. Degree means $[\mathbb C(x,y):\mathbb C(P,Q)]$. Thus an example with $N>1$ would disprove JC(2). The existence of such an example is open here.
@@ -84,10 +84,10 @@ Its degree is $N$ and (1257) is an equality. In the converse direction first app
 
 $$
 \begin{aligned}
-X(H)&=A(H),\qquad f=\operatorname{div}X-A'(H),\\
+X(H)&=A(H),\qquad f=\mathop{\mathrm{div}}\nolimits X-A'(H),\\
 X(f)+f^2-\tfrac5{36} A(H)&=D B.
 \end{aligned}
-\tag{1259}
+\qquad\text{(1259)}
 $$
 
 The vector field $X$ always exists under the hypotheses. Solvability is independent of its choice and is equivalent to polynomial solvability.
@@ -98,14 +98,14 @@ The vector field $X$ always exists under the hypotheses. Solvability is independ
 
 $$
 b_{11}=\tfrac5{36}b_{00}.
-\tag{1260}
+\qquad\text{(1260)}
 $$
 
 * At each boundary point of $Y$ require a holomorphic germ $R$ there satisfying, on the overlap with the plane,
 
 $$
 dH\wedge dR=\Omega .
-\tag{1261}
+\qquad\text{(1261)}
 $$
 
 The germs are independent. Where $Y$ and the map are smooth this follows by integration in a transverse coordinate. Indeed the orders of $\Omega$ on horizontal divisors are the corresponding orders of $\eta$ and all vertical divisors have general point in the plane. Thus there are only finitely many boundary points requiring a separate test.
@@ -113,8 +113,8 @@ The germs are independent. Where $Y$ and the map are smooth this follows by inte
 * On a smooth projective model resolving $H$ over $\mathbb P^1$, with simple normal crossings support above infinity, require for every irreducible component $M$ there
 
 $$
-\operatorname{ord}_M\Omega+\operatorname{ord}_M(1/H)\ge0 .
-\tag{1262}
+\mathop{\mathrm{ord}}\nolimits_M\Omega+\mathop{\mathrm{ord}}\nolimits_M(1/H)\ge0 .
+\qquad\text{(1262)}
 $$
 
 This says $\Omega/H$ is regular near that fiber. The local test is a criterion involving analytic germs. The finite jet at the nodes does not by itself make the entire test a finite calculation.
@@ -149,7 +149,7 @@ X_e(e)&=A(e),\quad f_e=(e-1/2+2z)/6,\\
 X_e(f_e)+f_e^2-\tfrac5{36}A(e)
 &=z^2/3-1/48=J_{u,w}(e,w/144).
 \end{aligned}
-\tag{1264}
+\qquad\text{(1264)}
 $$
 
 Under (1258) the inverse differential of the pair has polynomial entries. Lift $X_e$ by this differential. The area form is preserved, so the divergence pulls back and $B=Q/144$ works for this choice. The change formula gives a polynomial solution for any other choice.
@@ -162,8 +162,8 @@ At a node with $H-i=rs$, integrating $\eta=-b\thinspace dr/r$ on the annulus giv
 
 $$
 I(c)=\pm 2\pi\sqrt{-1}\sum_{j\ge0} b_{jj}(c-i)^j,
-\qquad b_{00}^2=-1/\det\operatorname{Hess}(H).
-\tag{1265}
+\qquad b_{00}^2=-1/\det\mathop{\mathrm{Hess}}\nolimits(H).
+\qquad\text{(1265)}
 $$
 
 The Hessian formula is the change of variables from $rs$. At zero, (1260) is exactly $I'(0)=5I(0)/36$. To compute it, normalize the quadratic term and remove terms of degrees three and four by coordinate changes of degrees two and three. At each stage $r\Delta s+s\Delta r$ can realize the desired homogeneous polynomial. Subsequent changes leave $b$ through degree two unchanged. Formal coordinates suffice for this calculation. Up to exchanging the branches a product-preserving change has the form $(rU,s/U)$ for a unit $U$. It preserves the relative residue since $d\log U$ is relatively exact, as are off-diagonal monomials times $dr/r$. An exchange changes both signs. This proves invariance of the ratio in (1260).

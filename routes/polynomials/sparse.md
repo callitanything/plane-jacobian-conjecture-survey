@@ -42,7 +42,7 @@ The preprint gives a weight calculation and discusses possible overlap in §8. T
 
 $$
 Q-Q(0,0)=(a_\ast x+c_\ast y^{m+1})^2+d_\ast y .
-\tag{763}
+\qquad\text{(763)}
 $$
 
 The proof uses the classical comparison of leading powers twice after a change of variables. One comparison at finite roots ensures that the degree of the leading term in the last comparison at infinity stays positive.
@@ -56,16 +56,16 @@ The polynomial $Q_x(0,y)$ cannot vanish identically, since $Q_y(0,y)$ would be a
 $$
 \begin{aligned}
 Q&=y^{-\ell} A(Z)+y B(Z)+y^D C(Z),\\
-\operatorname{ord}_0 A&=n,\qquad B(0)C(0)\ne0 .
+\mathop{\mathrm{ord}}\nolimits_0 A&=n,\qquad B(0)C(0)\ne0 .
 \end{aligned}
-\tag{764}
+\qquad\text{(764)}
 $$
 
 The order follows from polynomiality and the pure term of degree $n$. With the sign of $c$ adjusted if necessary,
 
 $$
 J_{Z,y}(P,Q)=c y^{-m}.
-\tag{765}
+\qquad\text{(765)}
 $$
 
 Choose a polynomial mate of minimal $Z$-degree. Its restriction to each axis is nonconstant by the Jacobian equation, so it has both positive and negative powers of $y$ in this ring.
@@ -85,7 +85,7 @@ When $b>0$ and $u+b>K$, coefficient comparison gives
 
 $$
 b h'f-u h f'=0,\qquad h\ \text{proportional to }f^{u/b}.
-\tag{766}
+\qquad\text{(766)}
 $$
 
 The second statement means equality of powers up to a scalar after clearing denominators. Compare [Oka, Proposition (2.7)](#okapowers) and [the proof of Theorem 5.2](../foundations/parameters.md#okaboundary) for the leading comparison and subtraction of powers.
@@ -103,7 +103,7 @@ Here $u>0$ by the two axis terms of $P$, and $b>0$ with $b\ge K$. Indeed $\max(n
 
 $$
 u(\sigma)=\alpha b(\sigma),\qquad \alpha\in\mathbb Q_{>0}.
-\tag{767}
+\qquad\text{(767)}
 $$
 
 An integer $\alpha$ would let us subtract a scalar multiple of $Q^\alpha$ at $\sigma=0$ to lower the $Z$-degree. Hence $\alpha$ is nonintegral. Holding $Z$ fixed and taking $y=t$ or $t^{-1}$ gives the same ratio by the two limiting slopes. In those comparisons $K$ is $1-m$ or $m-1$ and $b$ is $D$ or $\ell$, so (766) still applies. The coefficients at the two extremes of $P$ in $y$ are proportional to $C^\alpha$ and $A^\alpha$.
@@ -124,21 +124,21 @@ $$
 \begin{aligned}
 Q&=y^{1-N}(a(Z)+y^N g(Z))^2+yR(Z),\\
 e&=\deg a\ge1,\quad l=\deg g\ge0,\\
-d&=\deg R<e+l,\quad R(0)=B(0)\ne0 .
+d&=\deg R\lt e+l,\quad R(0)=B(0)\ne0 .
 \end{aligned}
-\tag{768}
+\qquad\text{(768)}
 $$
 
 ### Finite roots of the top coefficient
 
-At a root $\xi$ of $g$ put $k=\operatorname{ord} _ \xi g$ and $h_0=\operatorname{ord} _ \xi R$. We claim
+At a root $\xi$ of $g$ put $k=\mathop{\mathrm{ord}}\nolimits _ \xi g$ and $h_0=\mathop{\mathrm{ord}}\nolimits _ \xi R$. We claim
 
 $$
 2k\le(N+1)h_0 .
-\tag{769}
+\qquad\text{(769)}
 $$
 
-Otherwise $h_0<k$ so $\operatorname{ord}_\xi B=h_0$. Take $y=t$, $Z=\xi+t^{-\lambda}v$ with $\lambda=N/(2k-h_0)$. The two top terms have the same exponent
+Otherwise $h_0<k$ so $\mathop{\mathrm{ord}}\nolimits_\xi B=h_0$. Take $y=t$, $Z=\xi+t^{-\lambda}v$ with $\lambda=N/(2k-h_0)$. The two top terms have the same exponent
 
 $$
 \begin{aligned}
@@ -154,7 +154,7 @@ Sum (769) over the distinct roots. We obtain $2l\le(N+1)d$. At the triple tie
 $$
 \sigma=\frac{e-l}{N},\qquad
 d+\sigma\ge\frac{(N-1)d+2e}{2N}>0 .
-\tag{770}
+\qquad\text{(770)}
 $$
 
 ### A branch at infinity
@@ -166,14 +166,14 @@ $$
 v_0(t)^N&=-\frac{a(t)}{t^{e-l}g(t)},\\
 \lambda&=\frac{e+l-d}{2}>0,\qquad v=v_0(t)+t^{-\lambda}W .
 \end{aligned}
-\tag{771}
+\qquad\text{(771)}
 $$
 
 The first equation has a unit solution in $\mathbb C[[t^{-1}]]$. Its constant term is a simple root of the binomial inside the top square. The leading coefficient of $Q$ in $W,t$ is now $f(W)=c_2W^2+c_3$ with $c_2c_3\ne0$. Indeed the square contributes at $b_\ast-2\lambda=d+\sigma=b>0$, just where the term $yR(t)$ contributes its nonzero constant in $W$. By (765) the new $K$ is $1+(1-m)\sigma-\lambda$. If $e+l\ge2$ then
 
 $$
 b-K=\frac{d+e+l}{2}-1+\frac{m(e-l)}N\ge0 .
-\tag{772}
+\qquad\text{(772)}
 $$
 
 This is immediate for $e\ge l$. For $e<l$ use $m/N<1/2$ to get a strict lower bound $d/2+e-1$.
@@ -191,7 +191,7 @@ $$
 Q={}&y^{-\ell}(Z_0^2-1)^n Z_0^{2(m+2)}\\
 &+y B_0(Z_0)+y^{\ell+2} C_0(Z_0).
 \end{aligned}
-\tag{762}
+\qquad\text{(762)}
 $$
 
 The expression is polynomial because $Z_0^2-1=4xy^m(xy^m-1)$. The weights for $(-m,1)$ are $-\ell,1,\ell+2$. The degrees on the two axes are $n,\ell+2$. But the first summand gives $x$-degree $2n+2(m+2)=6m>n$, with no cancellation by the other weights. In (763), even after exchanging the axes, the full $x$-degree equals the degree on $y=0$. There is no polynomial mate for (762), even without any symmetry requirement on that mate.

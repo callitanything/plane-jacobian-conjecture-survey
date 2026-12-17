@@ -17,7 +17,7 @@ Use the [coordinates and map](escape.md#choosing-the-map-to-iterate) $G$ of [(11
 $$
 \mathcal T_L f(\xi)=\sum_{\substack{u\in L\\
 W(u)=\xi}}f(u)
-\tag{1203}
+\qquad\text{(1203)}
 $$
 
 converges absolutely outside a closed discrete set and defines a meromorphic function. The following are equivalent.
@@ -32,7 +32,7 @@ The decay assumption matters even for an automorphism. With $N=1$ and $f=1$, the
 
 $$
 C\sum_{i\ge j}(1+i)^{\log N/\log k}2^{-i}.
-\tag{1204}
+\qquad\text{(1204)}
 $$
 
 Use the decomposition over any bounded open disc from [Theorem 426](escape.md#high-leaves-and-eventual-coincidences). At an added point of the finite completion the plane norm tends to infinity. Otherwise a subsequence would converge in the leaf by properness of $(W,u)$. The finite part before completion is open and closed over the disc, so its limit could not be an added point. Thus $f$ extends by zero there. The finite sum is meromorphic by summing Laurent expansions over the roots of each local power map. Of the other discs only finitely many visit a fixed bounded region in the plane over a compact set of times, again by properness. Apply (1204) to the rest. Density of $L$ in a real three-dimensional level precludes $S|_L\equiv0$. Zeros of this restriction have bounded plane coordinates, so their times form a closed discrete set.
@@ -41,7 +41,7 @@ Use the decomposition over any bounded open disc from [Theorem 426](escape.md#hi
 
 $$
 h(v)=\sum_{Gu=v} f(u)
-\tag{1205}
+\qquad\text{(1205)}
 $$
 
 holds there even at nonproper values. As $v$ tends to infinity outside $V$, every preimage tends to infinity outside $V$. Thus $h$ decays in an open set of directions. If polynomial it must vanish. Otherwise all ends of its pole divisor lie in $T$, the invariant region of injectivity in [Lemma 423](escape.md#choosing-the-map-to-iterate). After cancellation and rescaling the denominator again has leading part a power of $y$, and the decay forces the numerator to have smaller degree.
@@ -50,7 +50,7 @@ holds there even at nonproper values. As $v$ tends to infinity outside $V$, ever
 
 $$
 \mathcal T_L f(\xi)=\mathcal T_{L'}h(A\xi).
-\tag{1206}
+\qquad\text{(1206)}
 $$
 
 **A pole persists.** Suppose $h\ne0$. On a chosen end of its pole divisor, $z$ has a pole and takes every sufficiently large value transversely. Every high leaf $L'$ contains some full $D(c)$ at its height. Indeed take a point whose iterate belongs to a chart disc, take a corresponding root of its $z$ coordinate back in $V$ and use forward invariance and [Lemma 424](escape.md#why-a-single-disc-sees-the-whole-cover). The intersection of this disc with the chosen end avoids other components and numerator zeros sufficiently far out. Hence $h|_{L'}$ has a pole. For large enough height every such pole lies in $T$, since $g$ is bounded on compact sets. Equal times give eventual coincidence and $G$ is injective on $T$. Thus distinct poles have different times, and the remaining sum is regular at each of them by the convergence argument. This proves $1\Rightarrow3$. Equation (1206) gives $3\Rightarrow2$, and $2\Rightarrow1$ is immediate.
@@ -69,7 +69,7 @@ Each intersection is a single point moving holomorphically with $c$ locally. Wit
 $$
 \mathcal T_L\left(\frac1{y-c}\right)(\xi)
 =\sum_\eta\frac{\xi_\eta'(c)}{\xi-\xi_\eta(c)} .
-\tag{1207}
+\qquad\text{(1207)}
 $$
 
 The poles are simple and distinct. The series converges locally normally off them. In particular there is no undetermined entire summand.

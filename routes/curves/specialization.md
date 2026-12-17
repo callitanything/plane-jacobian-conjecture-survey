@@ -14,7 +14,7 @@ A fixed dominant rational map cannot acquire a noninvertible Keller pair as its 
 
 $$
 C(\lambda,t)=g(\lambda t)\circ g(t)^{-1}
-\tag{1285}
+\qquad\text{(1285)}
 $$
 
 yields a nontrivial algebraic action on the special plane, either by specializing with $\lambda$ free in $\mathbb G_m$, or by taking $\lambda=1+u t^q$ for some positive rational $q$ and specializing to an action of $\mathbb G_a$ with parameter $u$. In particular, normalize the transform of any nonzero $h\in\mathbb C[U,V]$ by taking
@@ -32,7 +32,7 @@ $$
 C(\mu\lambda,t)&=C(\mu,\lambda t)\circ C(\lambda,t),\\
 H_{\lambda t}\circ C(\lambda,t)&=\lambda^m H_t .
 \end{aligned}
-\tag{1286}
+\qquad\text{(1286)}
 $$
 
 If no negative powers occur, the first identity gives a multiplicative group action. Suppose it were trivial. With $A(t)=g(t)^{-1}$ compare the lowest terms in $A(\lambda t)\circ C(\lambda,t)=A(t)$. The smallest order of all coefficients of $A$ is zero, since its power of $\lambda$ must be one. Applying the same argument to the Jacobians gives order zero for $J(A)$. So $A(0)$ is dominant. A pole of $g$ would persist in $g(t)\circ A(t)$ by dominance, which is impossible. Thus both extend, a contradiction.
@@ -51,7 +51,7 @@ Here a one-parameter group is an **output**. For comparison [Adsul, Sohoni and S
 
 **Lemma 467.** Let $F_t$ be a dominant rational plane map over $T$ with dominant specialization $F_0$. Suppose the finite normalization of the target in $T(x,y)$ via $F_t$ is étale off $H_t=0$, with $H_t\in R[U,V]$, $H_0\ne0$. Then the finite normalization via $F_0$ in $\mathbb C(x,y)$ is étale off $H_0=0$. The degrees need not be assumed equal.
 
-Take $X=\operatorname{Spec}R[U,V,1/H_t]$ and its regular effective Cartier divisor $D=(t=0)$. Normalize $X$ in the finite étale cover over $X\setminus D$. Ramification in codimension one is tame in residue characteristic zero. By [Abhyankar's lemma](#abhydiv) and the [local form of the normalization](#abhyred), étale locally one has a disjoint union of covers $z^e=f$ with $f$ a local equation of $D$. Thus the reduced preimage of $D$ is finite étale over $D$.
+Take $X=\mathop{\mathrm{Spec}}\nolimits R[U,V,1/H_t]$ and its regular effective Cartier divisor $D=(t=0)$. Normalize $X$ in the finite étale cover over $X\setminus D$. Ramification in codimension one is tame in residue characteristic zero. By [Abhyankar's lemma](#abhydiv) and the [local form of the normalization](#abhyred), étale locally one has a disjoint union of covers $z^e=f$ with $f$ a local equation of $D$. Thus the reduced preimage of $D$ is finite étale over $D$.
 
 The valuation chosen on $T(x,y)$ restricts to that of $D$ on the base since evaluating any leading coefficient at the dominant $F_0$ preserves nonvanishing. Its center on the normalization lies over the generic point of $D$. The normal local ring there is a discrete valuation ring, hence equals the chosen valuation ring dominating it in the same field. The residue field is therefore exactly $\mathbb C(x,y)$ with the embedding from $F_0$. The component through this generic point is finite étale, normal and has the required function field. This identifies the correct component even if other sheets specialize separately.
 
@@ -65,7 +65,7 @@ Indeed choose $H_t$ as in Lemma 466. The [birational case](../foundations/scope.
 
 $$
 F_t=g(t)\circ G\circ a(t)^{-1}
-\tag{1287}
+\qquad\text{(1287)}
 $$
 
 for two polynomial automorphisms over $T$. If $F_0$ is a noninvertible Keller pair then **both changes extend**, and $G$ was already a noninvertible polynomial Keller pair.
@@ -79,11 +79,11 @@ A birational source change alone need not be polynomial. Theorem 468 still appli
 One ingredient in the finer closure problem is a one-variable contact bound. [Liqsweep, Theorem 1.2](#liq), gives the following argument. Let $F=f_s\circ\cdots\circ f_1$ for nonconstant complex polynomials, $F(0)=0$, $F'(0)=1$, $F\ne z$. Then
 
 $$
-\operatorname{ord}_0(F-z)\le 1+\lvert \operatorname{CV}(F)\rvert
+\mathop{\mathrm{ord}}\nolimits_0(F-z)\le 1+\lvert \mathop{\mathrm{CV}}\nolimits(F)\rvert
 \le 1+\sum_i(\deg f_i-1),
 $$
 
-where $\operatorname{CV}$ counts distinct finite critical values. The chain rule proves the second inequality. Write $F=z+cz^{k+1}+\cdots$ with $c\ne0$. Multiplying by $1+\delta^k$ for small real $\delta>0$ preserves the count and gives $k$ distinct attracting fixed points near $\delta u$ for the roots $u$ of $1+cu^k=0$. Indeed the rescaled fixed point equation has simple roots there at $\delta=0$, and the multipliers are $1-k\delta^k+O(\delta^{k+1})$.
+where $\mathop{\mathrm{CV}}\nolimits$ counts distinct finite critical values. The chain rule proves the second inequality. Write $F=z+cz^{k+1}+\cdots$ with $c\ne0$. Multiplying by $1+\delta^k$ for small real $\delta>0$ preserves the count and gives $k$ distinct attracting fixed points near $\delta u$ for the roots $u$ of $1+cu^k=0$. Indeed the rescaled fixed point equation has simple roots there at $\delta=0$, and the multipliers are $1-k\delta^k+O(\delta^{k+1})$.
 
 Each basin is bounded since the polynomial has degree at least two. If one contained no critical point, the iterated preimages of a sufficiently small disc around the fixed point would be unramified covers of it, by properness and backward invariance of the basin. Inverse branches fixing the point would have unbounded derivatives there, contrary to Cauchy's estimate. The disjoint basins each contain a critical value. This verifies the bound. The preprint applies it to length-two multidegrees in Corollary 7.2. That application uses a further closure theorem. For a plane Keller map the absence of critical points leaves the **properness** step exposed.
 

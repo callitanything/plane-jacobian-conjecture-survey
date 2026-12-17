@@ -16,7 +16,7 @@ Write $\delta_{ij}$ for the nodal vanishing cycles of $H$ over $i=0,1$. By the H
 
 $$
 b(\alpha_1\cdot\alpha_0)=\sum_j\gamma\cdot\delta_{0j}.
-\tag{1267}
+\qquad\text{(1267)}
 $$
 
 Thus $b$ is an integer. The cycle $T_1\gamma$ is also integral. Its second coefficient $b\pm a$ must be an integer too. This proves integrality of $a$, without prescribing the Hessian at one.
@@ -28,7 +28,7 @@ The first identity below follows from (1267) by nondegeneracy of the intersectio
 $$
 \phi^!\alpha_0=\sum_j\delta_{0j},\qquad
 \phi_\ast\phi^!\alpha_0=N\alpha_0 .
-\tag{1268}
+\qquad\text{(1268)}
 $$
 
 Indeed the integral coefficients $a,b$ describe $\phi_\ast\gamma$ by equality of periods at $c_\ast$. Each $\delta_{0j}$ maps to $\alpha_0$. Taking the full inverse image of a cycle avoiding branch values represents the adjoint, so $\phi_\ast\phi^!$ multiplies by $\deg\phi$. This gives $\deg\phi=N$.
@@ -43,18 +43,18 @@ The fixed cubic satisfies
 
 $$
 E_c(K)=\lbrace O\rbrace.
-\tag{1269}
+\qquad\text{(1269)}
 $$
 
 Its affine ring over $K$ is the localization of $\mathbb C[u,w]$ inverting all nonzero polynomials in $e$. This is a unique factorization domain. An affine rational point would have principal prime ideal. A generator would have a single simple zero of degree one there and poles only at $O$, giving a function of degree one on a curve of genus one.
 
-Thus every $s\in S$ maps to $O$. Its ramification index is $1+\operatorname{ord}_s\eta$ since $\omega$ has no zeros. By [(1257)](elliptic.md#the-hypotheses-at-finite-points-and-at-infinity) these points exhaust the geometric fiber of $O$ with multiplicity, and the inequality is an equality. This is precisely where **rationality** of the counted points matters.
+Thus every $s\in S$ maps to $O$. Its ramification index is $1+\mathop{\mathrm{ord}}\nolimits_s\eta$ since $\omega$ has no zeros. By [(1257)](elliptic.md#the-hypotheses-at-finite-points-and-at-infinity) these points exhaust the geometric fiber of $O$ with multiplicity, and the inequality is an equality. This is precisely where **rationality** of the counted points matters.
 
 Put $P=\phi^\ast u$, $Q=\phi^\ast w$ in $\mathbb C(x,y)$. They are regular on the affine generic fiber, so any plane pole divisor is a component of some $H-a$. For $D=J(H,-)$ an irreducible factor $l$ of $H-a$ satisfies $l\mid Dl$, by differentiating the factorization in characteristic zero. Thus $D$ cannot increase a pole order there. But
 
 $$
 e(P,Q)=H,\qquad DP=32Q
-\tag{1270}
+\qquad\text{(1270)}
 $$
 
 by the pullback of $\omega$ and $\eta(D)=1$. A pole of either coordinate forces poles of both by the first equation, of orders $m,3m/2$ respectively for some $m>0$. This contradicts the second equation. Hence both are polynomials. Comparing with $J(e(P,Q),P)=32QJ(P,Q)$ gives $J(P,Q)=1$, and the generic fiber extension measures exactly the degree of this pair.
@@ -75,7 +75,7 @@ Normalize the projective cubic family over $\mathbb A^1_c$ in the source field t
 
 $$
 (r,c)\longmapsto(r^d,c).
-\tag{1276}
+\qquad\text{(1276)}
 $$
 
 Indeed the punctured bidisc has infinite cyclic fundamental group and the normal finite extension is unique. Thus the reduced inverse image of $O$ is finite étale over the affine line and splits into disjoint sections, with transverse indices summing to $N$. At finite target points above zero and one the boundary gives smooth sections by the earlier transversality. The total space and projection there are smooth.

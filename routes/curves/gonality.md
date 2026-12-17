@@ -11,8 +11,8 @@ The key calculation takes place first on $\mathbb P^1\times\mathbb P^1$, then on
 Work over an algebraically closed field $k$ of characteristic zero. Let $C$ be a smooth connected projective curve, $q:C\to\mathbb P^1$ of degree $d>1$, and $\omega$ a nonzero rational differential on $C$. Let $e_A$ be the local degree of $q$ at $A$. Define
 
 $$
-\delta=\sum_{A\in C}\max(0,1+\operatorname{ord}_A\omega-e_A).
-\tag{1419}
+\delta=\sum_{A\in C}\max(0,1+\mathop{\mathrm{ord}}\nolimits_A\omega-e_A).
+\qquad\text{(1419)}
 $$
 
 For each factorization into maps of smooth connected projective curves write
@@ -20,14 +20,14 @@ For each factorization into maps of smooth connected projective curves write
 $$
 C\xrightarrow{\rho}Y\xrightarrow{q_Y}\mathbb P^1,
 \qquad a=\deg\rho,\quad b=\deg q_Y,\quad ab=d.
-\tag{1420}
+\qquad\text{(1420)}
 $$
 
 Require, for every such factorization with $b>1$, including $Y=C$,
 
 $$
 g(Y)>(b-1)(b-1+\delta/a).
-\tag{1421}
+\qquad\text{(1421)}
 $$
 
 There are only finitely many intermediate fields since the separable extension has a finite normal closure.
@@ -42,7 +42,7 @@ $$
 
 This contradicts (1421). A nonconstant element of $k(q)$ of degree at most $d$ is a linear fractional transform of $q$. This proves the first assertion. Compare [Roé and Xarles, Theorem 2](#roexar), where the uniqueness criterion assumes simplicity. Here the inequalities on proper intermediate curves matter when $q$ factors.
 
-In a coordinate $z$ on the target put $W=dq/\omega$, writing $q$ also for $z\circ q$. Under a coordinate change $W$ is multiplied by $dz'/dz$. Thus we are measuring poles of a section of $q^\ast T\mathbb P^1$. Its order is $e_A-1-\operatorname{ord}_A\omega$ when computed in a regular coordinate at $q(A)$. Over infinity use $d(1/q)/\omega$. The total pole degree is precisely $\delta$.
+In a coordinate $z$ on the target put $W=dq/\omega$, writing $q$ also for $z\circ q$. Under a coordinate change $W$ is multiplied by $dz'/dz$. Thus we are measuring poles of a section of $q^\ast T\mathbb P^1$. Its order is $e_A-1-\mathop{\mathrm{ord}}\nolimits_A\omega$ when computed in a regular coordinate at $q(A)$. Over infinity use $d(1/q)/\omega$. The total pole degree is precisely $\delta$.
 
 If $W\notin k(q)$ take $k(Y)=k(q,W)$. Now the section descends to $q_Y^\ast T\mathbb P^1$ and its poles have total degree $\delta/a$. Compactify the tangent bundle by the infinity section $E$ and write $f$ for a fiber class. The normal bundle of $E$ is the dual of the tangent bundle, so $E^2=-2$. Also $E\cdot f=1$, $f^2=0$, and adjunction gives $K_S=-2E-4f$. The graph on $Y$ maps to an integral curve $B$ on this surface with normalization $Y$, because the two functions generate $k(Y)$. Its intersection with $E$ counts the poles and its degree over the base is $b$. Therefore
 
@@ -52,7 +52,7 @@ B&\sim bE+(2b+\delta/a)f,\\
 g(Y)&\le 1+B\cdot(B+K_S)/2\\
 &=(b-1)(b-1+\delta/a).
 \end{aligned}
-\tag{1423}
+\qquad\text{(1423)}
 $$
 
 This is the usual arithmetic genus calculation on a Hirzebruch surface, as in [Borodzik and Moe, Definition 2.1 and (2.3)](#bornhirz) with $e=2$ and type $(\delta/a,b)$. It only uses the class of $B$. No cuspidality assumption is needed for adjunction. This contradicts (1421), hence $W=w(q)$ and $\eta=dz/w(z)$ works.
@@ -64,7 +64,7 @@ Let $P\in\mathbb C[x,y]$ be nonconstant with **every** $P-\lambda$ irreducible a
 $$
 R=\mathcal O(U_0)=\mathbb C[x,y]_{\mathbb C[P]\setminus\lbrace0\rbrace}
 \quad\text{is factorial},\qquad R^\times=K^\times .
-\tag{1424}
+\qquad\text{(1424)}
 $$
 
 Indeed the only inverted primes up to associates are $P-\lambda$. Units after extending to $k$ can be different.
@@ -76,8 +76,8 @@ Indeed the only inverted primes up to associates are $P-\lambda$. Units after ex
 Suppose exactly $r>0$ values $c_i$ are missed. These form a Galois-stable set. Use $L_i=A-c_iB$ for a finite value and $L_i=B$ for infinity. Each is a geometric unit on $U$. Their product is invariant, lies in $R$ and has no geometric zeros on $U$. Thus it belongs to $K^\times$. Put $F_i=q^\ast[c_i]$. Ratios have divisors $F_i-F_j$, and summing the divisors of the $L_j$ gives zero. Hence
 
 $$
-r\thinspace\operatorname{div}L_i=rF_i-\sum_{j=1}^r F_j .
-\tag{1425}
+r\thinspace\mathop{\mathrm{div}}\nolimits L_i=rF_i-\sum_{j=1}^r F_j .
+\qquad\text{(1425)}
 $$
 
 For $r>1$ disjointness of the fibers makes $L_i$ nonconstant of pole degree $(r-1)d/r<d$, a contradiction. For $r=1$ the missing value is $K$-rational. Put it at infinity to obtain a regular function on $U_0$.
@@ -88,7 +88,7 @@ Take $D=J(P,-)$ and its dual relative differential on the generic fiber,
 
 $$
 \omega(D)=1,\qquad \omega=-dx/P_y=dy/P_x
-\tag{1426}
+\qquad\text{(1426)}
 $$
 
 where each formula is used with nonzero denominator. It has neither zeros nor poles on $U$. Thus $\delta$ can be computed at infinity.
@@ -97,7 +97,7 @@ where each formula is used with nonzero denominator. It has neither zeros nor po
 
 $$
 J(P,Q)=1,\qquad [\mathbb C(x,y):\mathbb C(P,Q)]=d .
-\tag{1427}
+\qquad\text{(1427)}
 $$
 
 Neither absence of critical points of $P$ on the plane nor absence of poles or ramification of $q$ on $U$ is assumed.
@@ -116,14 +116,14 @@ In particular if such a $P$ has a critical point anywhere, every proposed $q$ of
 
 $$
 W^d=R(z)/S(z),\qquad q=z,\qquad \omega=dz/W.
-\tag{1438}
+\qquad\text{(1438)}
 $$
 
 A simple zero gives degree $d$. The finite zeros and poles are totally ramified, whereas $W/z^2$ has $d$ distinct nonzero limiting values above infinity. The tangent section has just $h$ simple poles above the zeros of $S$, giving $\delta=h$. The intermediate fields are $k(z,W^a)$. For $b>1$ each has the same $2d+2h$ branch values, all totally ramified. For $b=1$ there is no branching. Thus
 
 $$
 g(Y)=(b-1)(d+h-1)\ge(b-1)(b-1+h/a).
-\tag{1439}
+\qquad\text{(1439)}
 $$
 
 Among $b>1$ equality occurs just for $Y=C$. Still $W\notin k(z)$, so $\omega$ does not descend.

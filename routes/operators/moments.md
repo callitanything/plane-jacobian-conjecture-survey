@@ -25,7 +25,7 @@ A subspace with this property is a **Mathieu subspace**, also called a Mathieu�
 
 ### A slice makes the first test exact
 
-Let $k$ have characteristic zero and $D=p\partial_x+q\partial_y$ on $A=k[x,y]$. Assume $p_x+q_y=0$ and $Df=1$ for some $f\in A$. The second condition says that $f$ is a *slice*. Applying the defining property to $1^m$ shows that $\operatorname{im}D$ is a Mathieu subspace exactly when $D$ is surjective.
+Let $k$ have characteristic zero and $D=p\partial_x+q\partial_y$ on $A=k[x,y]$. Assume $p_x+q_y=0$ and $Df=1$ for some $f\in A$. The second condition says that $f$ is a *slice*. Applying the defining property to $1^m$ shows that $\mathop{\mathrm{im}}\nolimits D$ is a Mathieu subspace exactly when $D$ is surjective.
 
 [Van den Essen, Wright and Zhao, Lemma 2.2 and Theorem 4.3](#ewz) identify the universal assertion with JC(2). Integrate the closed form $-q\thinspace dx+p\thinspace dy$ to get $g$. Then $D(h)=J(h,g)$ and $J(f,g)=1$. In coordinates $f,g$ the operator is ordinary differentiation in $f$, which is surjective. In the other direction the authors use the local nilpotence theorem for surjective Jacobian derivations and the identification $\ker D=k[g]$. Local nilpotence and a slice give $A=(\ker D)[f]$. Thus the hard implication is the passage from **one** element in the image to **all** of $A$. For example, Theorem 3.1 of the same paper gives the Mathieu property for locally finite derivations. Applying it here would require local finiteness.
 
@@ -110,7 +110,7 @@ Applying $\partial_t^m$ kills the first expression and leaves $(-1)^m(m!)^2(m+1)
 
 ## What changes between a circle and a compact group?
 
-For a Laurent polynomial $f$, write $\operatorname{CT}f$ for its constant coefficient. It is the normalized integral over the compact torus. [Duistermaat and van der Kallen](#dvk) prove that if $\operatorname{CT}(f^m)=0$ for every $m>0$, the origin lies outside the convex hull of the support. Thus an integral linear functional is strictly positive on that support. Multiplication by a fixed $g$ can shift weights down only by a fixed amount, so $\operatorname{CT}(gf^m)=0$ eventually. In one variable the hard case has exponents of both signs. Their Theorem 2 studies the singularities of the generating function for constant terms by following the roots of $f(z)=1/t$.
+For a Laurent polynomial $f$, write $\mathop{\mathrm{CT}}\nolimits f$ for its constant coefficient. It is the normalized integral over the compact torus. [Duistermaat and van der Kallen](#dvk) prove that if $\mathop{\mathrm{CT}}\nolimits(f^m)=0$ for every $m>0$, the origin lies outside the convex hull of the support. Thus an integral linear functional is strictly positive on that support. Multiplication by a fixed $g$ can shift weights down only by a fixed amount, so $\mathop{\mathrm{CT}}\nolimits(gf^m)=0$ eventually. In one variable the hard case has exponents of both signs. Their Theorem 2 studies the singularities of the generating function for constant terms by following the roots of $f(z)=1/t$.
 
 **The invariant-theory route.** [Mathieu's Main Conjecture 1.1](#mathieu) asks for the analogous implication on every compact connected Lie group, with finite sums of matrix coefficients and normalized Haar measure. [Zwart, §§4.1–4.2](#zwart) explains how orthogonality turns mixed integrals into vanishing of specified representation components of large powers. Theorems 4.16 and 4.23 use this to attack inversion for maps with a homogeneous nonlinear part. There is a dimension issue worth preserving. Theorem 2.2 and Corollary 4.24 state, for fixed $N$, an implication from the property for $\mathrm{SU}(N)$ to JC($N$). The intermediate Conjecture 4.3 concerns homogeneous perturbations of the identity. The general reduction quoted in Theorem 4.4 uses stabilization. We use the all-ranks route here. The passage to arbitrary inhomogeneous maps at fixed $N$ has not been verified in this reading.
 
@@ -128,7 +128,7 @@ The second equality is their capacity formula. For the Mathieu implication take 
 
 $$
 f=(1-z^{-1})(1-x+xz),\qquad
-I(h)=\int_0^1\operatorname{CT}_z h\thinspace dx .
+I(h)=\int_0^1\mathop{\mathrm{CT}}\nolimits_z h\thinspace dx .
 $$
 
 The beta integral cancels the binomial coefficient for each term of $(1-x+xz)^m$, giving $(1+z+\cdots+z^m)/(m+1)$ after integration. Consequently
@@ -147,8 +147,8 @@ The two-variable Gaussian problem illustrates a feature that may survive even wh
 The delicate part of the preprint is the recovery of an individual face from a sum over the whole support. The argument can be followed in four steps.
 
 1. Lemma 4 specializes to algebraic coefficients **without changing the support**. If weights have both signs, Lemma 8 finds an exposed lower face meeting the diagonal. Let $ca+db$ have minimum $\lambda$ there, with $c+d>0$. Write $B$ for the denominator of $\lambda/(c+d)$.
-2. For fixed $q$ a positive multiple of $B$, put $r=q\lambda/(c+d)$ and take moments of order $qp$ at large good primes $p$. Only exponent sums $(N,N)$ survive Gaussian integration. Terms entirely on the face give $(pr)!\operatorname{CT}(R^{qp})$, with $R$ the Laurent polynomial formed from the face using exponent $a-b$. This projection is injective on the face since $c+d\ne0$.
-3. In Lemma 7 the other terms have valuation at least $r+1$. Either a multinomial carry supplies an extra factor of $p$ beyond the one from $N!$, or every multiplicity is a multiple of $p$ and $N\ge p(r+1)$. The pure-face factorial has valuation $r$. Reduction modulo a prime above $p$ and Frobenius give $\operatorname{CT}(R^q)=0$ modulo infinitely many primes, hence in characteristic zero.
+2. For fixed $q$ a positive multiple of $B$, put $r=q\lambda/(c+d)$ and take moments of order $qp$ at large good primes $p$. Only exponent sums $(N,N)$ survive Gaussian integration. Terms entirely on the face give $(pr)!\mathop{\mathrm{CT}}\nolimits(R^{qp})$, with $R$ the Laurent polynomial formed from the face using exponent $a-b$. This projection is injective on the face since $c+d\ne0$.
+3. In Lemma 7 the other terms have valuation at least $r+1$. Either a multinomial carry supplies an extra factor of $p$ beyond the one from $N!$, or every multiplicity is a multiple of $p$ and $N\ge p(r+1)$. The pure-face factorial has valuation $r$. Reduction modulo a prime above $p$ and Frobenius give $\mathop{\mathrm{CT}}\nolimits(R^q)=0$ modulo infinitely many primes, hence in characteristic zero.
 4. Apply the Laurent polynomial theorem to $R^B$. Its support must be strictly on one side, contradicting the selected face. Once weights are weakly one-sided, the weight-zero terms form a polynomial in $ZW$. Section 6 invokes the one-variable factorial theorem to remove those terms.
 
 This is a report of a proof in a preprint. Its arithmetic input is a family of **exact** scalar moment identities for all positive exponents. A finite list of identities or vanishing only on a particular progression would require a separate argument.
@@ -163,7 +163,7 @@ $$
 
 Here the endpoint restrictions on $P,Q$ and exact differentiation produce the vanishing. The integral acts on the entire subalgebra generated by the two unknowns, with a specified weight and coefficient. Replacing it by the assertion about powers of an arbitrary Laurent polynomial loses these hypotheses.
 * **[Q0121](../../cases/Q0121.md), Theorem 821 and following results.** A proposed projection commuting with the digit operators there must also respect multiplication by each of the two target coordinates. A carry in Wilson's calculation only has to separate the valuation of one scalar contribution. This is a common tactic with distinct requirements.
-* **[Q0122, Theorem 909](kernels.md#lie-derivatives-of-the-area-form).** For a polynomial vector field $X$ with a slice on the complex plane the project studies $D(h)=X(h)+h\operatorname{div}X$. Killing $1$ by an iterate of $D$ is a statement about the Lie derivative of the area form. The image criterion above starts with a divergence-free derivation and asks for surjectivity on all polynomials. The quantifiers and even the operator change.
+* **[Q0122, Theorem 909](kernels.md#lie-derivatives-of-the-area-form).** For a polynomial vector field $X$ with a slice on the complex plane the project studies $D(h)=X(h)+h\mathop{\mathrm{div}}\nolimits X$. Killing $1$ by an iterate of $D$ is a statement about the Lie derivative of the area form. The image criterion above starts with a divergence-free derivation and asks for surjectivity on all polynomials. The quantifiers and even the operator change.
 
 ## Sources
 

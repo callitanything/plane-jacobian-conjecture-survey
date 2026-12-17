@@ -26,6 +26,12 @@ HEAD = re.compile(r"^#{1,6} (.+)$", re.M)
 CASE = re.compile(r"^# (Q\d{4}) · ([^\n|]+)$", re.M)
 SOURCE_HEADING = "\n## Sources\n"
 SUBJECTS = "routes/README.md"
+DISPLAY = re.compile(r"^\$\$\n(.*?)\n\$\$$", re.M | re.S)
+# The label is either beside the formula or on the last row of a gathered display.
+EQUATION_NUMBER = re.compile(
+    r"(?:\\qquad|\\\\\n)\s*\\text\{\((\d{1,4})(?:[–-](\d{1,4}))?\)\}"
+    r"(?:\s*\\end\{gathered\})?\s*\Z"
+)
 
 
 class Chapter(NamedTuple):
@@ -113,7 +119,7 @@ def validate_text(name, text):
                 require(number == len(lines) or not lines[number].strip(),
                         f"{here} needs a blank line after the display")
                 require(math, f"{here} has an empty display")
-                validate_math(here, "\n".join(math))
+                validate_math(here, "\n".join(math), display=True)
                 math = []
             else:
                 require(number == 1 or not lines[number - 2].strip(),
@@ -142,12 +148,23 @@ def validate_text(name, text):
     require(not code and not display, f"{name} has an unclosed block")
 
 
-def validate_math(here, formula):
+def validate_math(here, formula, *, display=False):
     # Check common transcription errors, without pretending to parse TeX.
     # GitHub may parse punctuation as Markdown before passing the text to MathJax.
     require(not re.search(r"\\[,{}!|#]", formula), f"{here} uses a Markdown escape in math")
     require("](" not in formula, f"{here} looks like a Markdown link inside math")
     require(not re.search(r"\\\\[^\n]", formula), f"{here} needs a line break after a TeX row")
+
+    # These forms can survive Markdown conversion but fail in GitHub's browser renderer.
+    require(not re.search(r"\\operatorname\b", formula),
+            f"{here} uses operatorname, which GitHub rejects")
+    require(not re.search(r"\\tag\b", formula),
+            f"{here} needs a text label instead of an equation tag")
+    require(not re.search(r"\\nolimits[A-Za-z]", formula),
+            f"{here} needs a space after nolimits before a letter")
+    if display:
+        require(not re.search(r"<[A-Za-z]", formula),
+                f"{here} needs a space or \\lt before a letter in a display")
 
     depth = 0
     for c in re.sub(r"\\[{}]", "", formula):
@@ -155,10 +172,8 @@ def validate_math(here, formula):
         require(depth >= 0, f"{here} has an extra closing brace")
     require(depth == 0, f"{here} has unbalanced braces")
     stack = []
-    for command, env in re.findall(r"\\(?:(begin|end){(\w+\*?)}|tag\b)", formula):
-        if not command:
-            require(not stack, f"{here} needs the equation tag outside the environment")
-        elif command == "begin":
+    for command, env in re.findall(r"\\(begin|end){(\w+\*?)}", formula):
+        if command == "begin":
             stack.append(env)
         else:
             require(stack and stack.pop() == env, f"{here} has mismatched {env}")
@@ -396,8 +411,13 @@ def check_references(texts):
     tags = {}
     for name, body in bodies.items():
         tags[name] = set()
-        for first, last in re.findall(r"\\tag\{(\d{1,4})(?:[–-](\d{1,4}))?\}", body):
-            tags[name].update(range(int(first), int(last or first) + 1))
+        for formula in DISPLAY.findall(body):
+            label = EQUATION_NUMBER.search(formula)
+            if label:
+                first, last = label.groups()
+                start, end = int(first), int(last or first)
+                require(start <= end, f"{name} has a reversed equation number range")
+                tags[name].update(range(start, end + 1))
 
     equation = re.compile(r"\((\d{3,4})\)")
     for name, body in bodies.items():

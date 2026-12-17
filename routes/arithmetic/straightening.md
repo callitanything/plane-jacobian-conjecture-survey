@@ -19,7 +19,7 @@ Suppose $P,Q\in R[x,y]$ satisfy $J(P,Q)=1$ exactly and $B=\sum b_j y^j$ has degr
 $$
 r=\min_{j\ge2,\thinspace b_j\ne0}\frac{v(b_j)}{j-1},\qquad
 M=\max\lbrace j\ge2:v(b_j)=(j-1)r\rbrace.
-\tag{1135}
+\qquad\text{(1135)}
 $$
 
 **[Q0079](../../cases/Q0079.md), Proposition 404.** Write $H=\sum h_j Z^j\in R[\negthinspace[Z]\negthinspace]$ for the formal solution, and let $D_n=\deg(H\bmod p^n)$. The radius of $H$ is $p^r$, with failure of convergence on the boundary over the algebraic closure, and
@@ -27,7 +27,7 @@ $$
 $$
 \frac1{Mr}\le\liminf_n\frac{D_n}n
 \le\limsup_n\frac{D_n}n=\frac1r .
-\tag{1136}
+\qquad\text{(1136)}
 $$
 
 First, over an algebraically closed field of characteristic zero the parametrization $(a,B)$ is birational onto its image. The smooth completion of the normalization is dominated by a projective line, hence has genus zero. Only the point at infinity of the source can map to a missing point. The affine normalization is therefore an affine line. A polynomial of degree at least two mapping to that line would have a critical point, forcing $a'=B'=0$ there, impossible by the determinant.
@@ -57,7 +57,7 @@ Form $a_n,B_n$ as above and let $H_n(B_n)\equiv a_n\bmod p^n$. Then
 
 $$
 \liminf_n\frac{\deg H_n}{n}>0.
-\tag{1137}
+\qquad\text{(1137)}
 $$
 
 Here $k$ can be infinite. The proof must turn the correction into a polynomial over a field of characteristic zero. Its own algebraic equation with bounded degree and good precision is **not assumed**.
@@ -79,7 +79,7 @@ For scalars the second quotient is the separated quotient of an ultraproduct of 
 
 ### Algebraicity survives restriction
 
-Set $K=\operatorname{Frac}(\mathcal A)$. In the fraction field of $\mathcal A_{x,y}$ the classes $P,Q$ are algebraic over $K(x,y)$. Indeed one of the finitely many coefficient positions in each bounded equation is a unit for almost all $n$. The errors lie in $\mathfrak a$. After clearing denominators and cancelling any common power of $x$ in each equation, specialize to $x=0$. The equations remain nonzero, so $a,B$ are algebraic over $K(y)$.
+Set $K=\mathop{\mathrm{Frac}}\nolimits(\mathcal A)$. In the fraction field of $\mathcal A_{x,y}$ the classes $P,Q$ are algebraic over $K(x,y)$. Indeed one of the finitely many coefficient positions in each bounded equation is a unit for almost all $n$. The errors lie in $\mathfrak a$. After clearing denominators and cancelling any common power of $x$ in each equation, specialize to $x=0$. The equations remain nonzero, so $a,B$ are algebraic over $K(y)$.
 
 The substitution $\mathcal A_Z\to\mathcal A_y$ sending $Z$ to $B$ is injective. Each substitution by $B_n$ preserves the minimum valuation since reduction sends a primitive polynomial to the same nonzero polynomial in $y$. Thus $B$ is transcendental over $K$. The field $K(y,B,a)$ has transcendence degree one, so $a$ is algebraic over $K(B)$. As the substitution sends $H$ to $a$, it follows that $H$ is algebraic over $K(Z)$.
 
@@ -88,7 +88,7 @@ The substitution $\mathcal A_Z\to\mathcal A_y$ sending $Z$ to $B$ is injective. 
 For any of $f=P,Q,H$ lift a nonzero relation over $\mathcal A[\mathbf z]$ to polynomials $A_n(\mathbf z,T)$ of bounded degree $E\ge1$. For some $c>0$ and almost all $n$,
 
 $$
-w_n(A_n(\mathbf z,f_n))\ge cn,\qquad w_n(A_n)<cn/2.
+w_n(A_n(\mathbf z,f_n))\ge cn,\qquad w_n(A_n)\lt cn/2.
 $$
 
 The second inequality holds because some coefficient is nonzero in $\mathcal A$. Divide out the largest common power of $p$. The resulting relation has a unit coefficient and at least $\lfloor cn/2\rfloor$ digits of accuracy. Translate $f_n$ by one and adjust the equation if needed to have nonzero reduction of $f_n$. The [coefficient estimate of Q0078, Lemma 395](lifting.md#varying-pairs-and-varying-equations) works in one or two variables. Every coefficient of degree greater than $E$ has valuation at least
@@ -105,7 +105,7 @@ $$
 1=Q_y(0,y)\big(P_x(0,y)-H'(B(y))Q_x(0,y)\big).
 $$
 
-Hence $Q(0,y)$ is affine linear with nonzero slope in characteristic zero. Over an algebraic closure of $\operatorname{Frac}(\mathcal B)$ the one-line theorem implies invertibility. Yet at each precision one can lift both points to have the same prescribed lift of the common image modulo $p^n$, solving two invertible linear systems one digit at a time. Their classes in $\mathcal B^2$ are distinct already by reduction and have identical images. This is the contradiction.
+Hence $Q(0,y)$ is affine linear with nonzero slope in characteristic zero. Over an algebraic closure of $\mathop{\mathrm{Frac}}\nolimits(\mathcal B)$ the one-line theorem implies invertibility. Yet at each precision one can lift both points to have the same prescribed lift of the common image modulo $p^n$, solving two invertible linear systems one digit at a time. Their classes in $\mathcal B^2$ are distinct already by reduction and have identical images. This is the contradiction.
 
 Thus an attempt to [lift a collision](lifting.md#the-image-of-a-line) under the stated degree and equation bounds must allow a large correction. The argument gives no contradiction when only the correction grows.
 

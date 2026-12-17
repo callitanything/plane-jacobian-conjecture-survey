@@ -19,7 +19,7 @@ J_{x,y}(z,q)&=j\in\mathbb C^\times,\qquad
 \deg q/\deg z&=2/d,\qquad d\ge3\text{ odd},\qquad g'=1,\\
 &\text{connected outer part},\qquad h=2 .
 \end{aligned}
-\tag{547}
+\qquad\text{(547)}
 $$
 
 The [outer part](discs.md#the-comparison-to-be-proved) is defined using $z/q^{d/2}$. The [order of rotation](rotation.md#two-assertions-about-the-same-cubic) is $h$. Connectedness is an extra hypothesis.
@@ -29,7 +29,7 @@ The [outer part](discs.md#the-comparison-to-be-proved) is defined using $z/q^{d/
 $$
 (d,d/3,d/3,d/3)\quad\text{or}\quad
 (d,d,d,t),\quad d=(2f+1)t,\quad f,t\in\mathbb Z_{>0}.
-\tag{548}
+\qquad\text{(548)}
 $$
 
 In particular there cannot be exactly two poles of order $d$. When at most one has this order, [Corollary 193](discs.md#which-orders-remain) already gives the first tuple. Otherwise **choose two** poles $p_1,p_2$ of order $d$. There are one or two additional poles, possibly including a third pole of order $d$. Every order is $a_i=d/(2f_i+1)$ for some $f_i\ge0$, with at least one positive $f_i$ by [(255)](../curves/differentials.md#what-changes-in-genus-one).
@@ -46,7 +46,7 @@ RS&=F(X),\qquad q=R-S+L(X),\\
 \deg F&=4,\qquad\deg L\le2,\qquad 4F_4+L_2^2\ne0,\\
 \deg X&\le n/2,\quad \deg R,\deg S\le n,\qquad n=\deg_{x,y}q .
 \end{aligned}
-\tag{549}
+\qquad\text{(549)}
 $$
 
 Here $F_4=[X^4]F$, $L_2=[X^2]L$. On $C'$ the only poles of $X$ are simple poles at $p_1,p_2$. At each additional pole $X$ is a root of $F$ and one of $R,S$ vanishes. Two additional poles make opposite choices.
@@ -62,7 +62,7 @@ $$
 Y^2&=X^4+c_3X^3+c_2X^2+c_1X+c_0\\
 &\quad+q(\beta_2 X^2+\beta_1 X+\beta_0)+\delta q^2 .
 \end{aligned}
-\tag{550}
+\qquad\text{(550)}
 $$
 
 The general quartic has simple roots since a repeated root gives genus zero. At each additional pole $X$ is constant and $Y=\rho q+\epsilon$ with $\rho^2=\delta$.
@@ -85,7 +85,7 @@ Label the additional poles by $p_+$ for $S=0$ and $p_-$ for $R=0$, with $X$-valu
 
 $$
 K=d+1,\quad k=\deg X,\quad M_0=K+(\ell_++\ell_-)/2 .
-\tag{551}
+\qquad\text{(551)}
 $$
 
 Use total input degree, extended by subtraction to fractions, unless other variables or weights are specified.
@@ -96,9 +96,9 @@ $$
 \begin{aligned}
 H\thinspace dz&=dX/(2Y)\quad\text{on }C',\\
 G&=1/H,\qquad J_{x,y}(X,R)=j R H,\\
-n&=2k,\quad\deg R=\deg S=2k,\qquad h_0=\deg H<k/2 .
+n&=2k,\quad\deg R=\deg S=2k,\qquad h_0=\deg H\lt k/2 .
 \end{aligned}
-\tag{552}
+\qquad\text{(552)}
 $$
 
 Take $(m,r_+,r_-)=(d,t_+,t_-)$ for $D=z$ and $(K,\ell_+,\ell_-)$ for $D=G$. There are finite expansions
@@ -109,7 +109,7 @@ D&=\sum_i g_i(X)R^i,\qquad g_i\in\mathbb C(X),\\
 \max_i(\deg_X g_i+2i)&=m,\qquad
 -(m+r_-)/2\le i\le(m+r_+)/2
 \end{aligned}
-\tag{553}
+\qquad\text{(553)}
 $$
 
 where the interval is for nonzero terms.
@@ -121,7 +121,7 @@ $$
 H\thinspace dz&=h_i(s,q)\thinspace ds,\qquad A_i(q)=h_i(0,q),\quad \deg A_i=f_i,\\
 G&=-a_i s^{-a_i-1}/h_i(s,q).
 \end{aligned}
-\tag{554}
+\qquad\text{(554)}
 $$
 
 Near each finite base value and $s=0$ the function $h_i$ is $A_i$ times a holomorphic unit.
@@ -133,7 +133,7 @@ $$
 B_0D&=\sum_{j\ge0,\ \epsilon=0,1}c_{j\epsilon}(q)X^jY^\epsilon,\\
 2\deg c_{j\epsilon}+j+2\epsilon&\le m+E,\qquad c_{j\epsilon}\in\mathbb C[q].
 \end{aligned}
-\tag{555}
+\qquad\text{(555)}
 $$
 
 At the chosen poles the coefficients of $s^\nu$ in $sX,s^2Y$ have $q$-degree at most $\nu/2$ by [(310)](../curves/restriction.md#recovering-growth-from-either-expansion), and in $h_i$ strictly below $(\nu+1)/2$ by [(253)](../curves/differentials.md#a-polynomial-space-on-the-plane). Inversion preserves the desired bound for $s^KG$ since the constant coefficient is a nonzero constant. The leading coefficient matrices in the elimination are constant and invertible.
@@ -163,7 +163,7 @@ v&=S,\qquad F_3(X)=F(X)/(X-a)
 v&=S/(X-b),\qquad F_2(X)=\frac{F(X)}{(X-a)(X-b)}
 &&\text{for two}.
 \end{aligned}
-\tag{556}
+\qquad\text{(556)}
 $$
 
 In either case $uv=F_r(X)$ for $r=3$ or $2$ respectively. We have
@@ -173,14 +173,14 @@ $$
 Hu,Hv&\in\mathbb C[x,y],\qquad J_{x,y}(X,u)=juH,\\
 \deg u&=k,\qquad\deg v=(r-1)k,\qquad z,G\in\mathbb C[X,u,v].
 \end{aligned}
-\tag{557}
+\qquad\text{(557)}
 $$
 
 At weights $1,1,r-1$ for $X,u,v$, the function $G$ has a representative of weight at most $K$, and its Laurent polynomial on substituting $v=F_r(X)/u$ has weight exactly $K$.
 
 **If the root is shared.** Suppose $a=b$ but $F'(a)\ne0$. The two additional poles exhaust the points over $X=a$ on a general curve. Every prime divisor of $X-a$ on the input is vertical since $z$ is finite on that plane. On the normalization over the $z$-sphere each image component reaches infinity with unchanged valuation, as in [the proof of (508)](single.md#can-the-two-poles-use-the-same-root). Neither chosen pole is possible since $sX$ is a unit at each.
 
-At an additional pole the linear coefficient of $X-a$ is $\pm(q-L(a))A_i(q)$. Thus on a component above $q=\alpha$ the order of $X-a$ is at most $1+\operatorname{ord} _ \alpha A_i$, while the order of $H$ is $\operatorname{ord} _ \alpha A_i$. If the latter were zero we would have $\alpha=L(a)$ and $Y=0$ on the component. This contradicts
+At an additional pole the linear coefficient of $X-a$ is $\pm(q-L(a))A_i(q)$. Thus on a component above $q=\alpha$ the order of $X-a$ is at most $1+\mathop{\mathrm{ord}}\nolimits _ \alpha A_i$, while the order of $H$ is $\mathop{\mathrm{ord}}\nolimits _ \alpha A_i$. If the latter were zero we would have $\alpha=L(a)$ and $Y=0$ on the component. This contradicts
 
 $$
 \partial_s Y=\big(F'(X)-(q-L(X))L'(X)/2\big)h_i .
@@ -201,7 +201,7 @@ The holomorphic solution with initial value zero, as at [(545)](rotation.md#from
 
 $$
 1/u=s A_+(q)\cdot\text{a holomorphic unit}.
-\tag{558}
+\qquad\text{(558)}
 $$
 
 Here $v=F_r(X)/u$ is regular. The minus pole if present gives the exchanged calculation. At the chosen poles $sX,s^2R,s^2S$ are units by (549) and $F_4\ne0$. Thus (554) shows that $H$ clears every vertical pole of $u,v$. This proves the input polynomiality. The determinant follows from (552).
@@ -214,11 +214,11 @@ Conversely, a pole of $z$ in the chart $(X,u)$ with $u\ne0$ would give bounded $
 
 $$
 \begin{aligned}
-h_0+2&\le w<k,\qquad 2w\ge k-h_0,\quad w/k=A/B\text{ in lowest terms},\\
+h_0+2&\le w\lt k,\qquad 2w\ge k-h_0,\quad w/k=A/B\text{ in lowest terms},\\
 -h_0&\ge Kk-m(k-w)-\lfloor m/B\rfloor(w-h_0-2),\\
-K&<m\le M_0 .
+K&\lt m\le M_0 .
 \end{aligned}
-\tag{559}
+\qquad\text{(559)}
 $$
 
 Here $m$ is the multiplicity at $u=1/\kappa$ of the leading homogeneous part of $G(X,u,F_2(X)/u)$ evaluated at $X=1$. In fact
@@ -226,7 +226,7 @@ Here $m$ is the multiplicity at $u=1/\kappa$ of the leading homogeneous part of 
 $$
 B\ge3\ \Longrightarrow\ m>3K/2,\qquad
 B=2\ \Longrightarrow\ m>8K/5 .
-\tag{560}
+\qquad\text{(560)}
 $$
 
 The following first steps apply to both $r$. In the input variables $G$ has degree $-h_0$. Its top part in $X,u$ must therefore vanish on substituting their leading forms. Their ratio is a constant $\kappa\ne0$. The width of the $u$-exponents of the top part is at most $M_0$ by (553), so $m\le M_0$ with the analogous definition for $r=3$. By (557), $\deg J_{x,y}(u,W)=k+h_0$, so $w\ge h_0+2$. Now set
@@ -236,7 +236,7 @@ $$
 T&=F_r(W)/u=v+\frac{F_r(X-\kappa u)-F_r(X)}u,\\
 H^{r-1}T&\in\mathbb C[x,y],\qquad rw-k\ge-(r-1)h_0 .
 \end{aligned}
-\tag{561}
+\qquad\text{(561)}
 $$
 
 Indeed the difference quotient is polynomial of degree at most $r-1$ in $X,u$, and $Hv,Hu,X,H$ are polynomial. The degree bound follows since $T\ne0$ and $w>0$.
@@ -248,7 +248,7 @@ In $u,u^{-1},W$ the total degree of $G$ is $K$. Among degree $K$ terms the small
 $$
 \theta=\frac wk(1-1/B)+\frac{h_0+2}{kB},\qquad
 K\le m(1-\theta)-h_0/k .
-\tag{562}
+\qquad\text{(562)}
 $$
 
 In particular $m>K$.
@@ -276,14 +276,14 @@ Suppose $r=B=2$. Then $w=k/2$, $T$ in (561) has input degree zero and $uT=F_2(W)
 $$
 G=\sum_{j=0}^{D} b_j(T)W^j,\quad b_D\ne0,\quad
 b_j\in\mathbb C[T,T^{-1}],\qquad D\ge 2K-m>0 .
-\tag{563}
+\qquad\text{(563)}
 $$
 
 For the lower bound look at the term $u^{K-m}W^m$. The coefficient of this negative power of $u$ has degree exactly $m$ in $W$ and is divisible by $F_2(W)^{m-K}$. The coefficient of $T^{m-K}$ therefore has degree $2K-m$ in $W$. The exponents of $T$ occurring in $b_D$ lie in
 
 $$
 -\lfloor D/2\rfloor\le i\le K-D .
-\tag{564}
+\qquad\text{(564)}
 $$
 
 Indeed for $i=-i'<0$ the coefficient of $T^{-i'}$ is $F_2(W)^{i'}c(W)$ with $\deg c\le K-i'$. If it contributes to $W^D$ its degree is $D$, so $2i'\le D\le K+i'$. Use the total degree bound for nonnegative $i$.
@@ -320,7 +320,7 @@ $$
 u&=x,\quad X=a+xy,\quad v=y(X-b),\qquad uv=(X-a)(X-b),\\
 Q&=u(X-c)-v(X-d_0)+L(X),\qquad L(X)=\lambda X^2+\nu X .
 \end{aligned}
-\tag{565}
+\qquad\text{(565)}
 $$
 
 **Proposition 208.** If the general fiber is irreducible of genus one, this $Q$ has a finite critical point and so admits no polynomial mate of Jacobian one. This is a test of the specific parametrization. [Examples with smooth irreducible fibers](models.md#a-construction-from-the-literature) show why the qualifications matter.
@@ -329,7 +329,7 @@ For $x\ne0$ use $u,X$ and put $A=X-c$, $D=(X-a)(X-b)(X-d_0)$ and $T=AD$. Then $Q
 
 $$
 (q-L)^2+4T .
-\tag{566}
+\qquad\text{(566)}
 $$
 
 By the genus hypothesis this has degree at least three in $X$. Consequently $E=(T')^2+T(L')^2$ has degree at least five. Indeed for $T=X^4+pX^3+\cdots$ the sixth coefficient of $E$ is $4(4+\lambda^2)$. If it vanishes, the fifth is $8p+4\lambda\nu$, twice the cubic coefficient of (566).

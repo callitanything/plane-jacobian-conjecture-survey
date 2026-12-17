@@ -1,4 +1,4 @@
-"""Compare local Markdown with the matching GitHub Contents API HTML, offline."""
+"""Check GitHub Contents API HTML or browser-rendered MathML against local Markdown."""
 
 import argparse
 import html
@@ -24,8 +24,10 @@ def formulas(text):
 class Rendered(HTMLParser):
     """Read only math and internal links. No scripts or external assets are loaded."""
 
-    def __init__(self):
+    def __init__(self, browser=False):
         super().__init__()
+        self.browser = browser
+        self.issues = []
         self.expressions = []
         self.anchors = set()
         self.links = []
@@ -38,6 +40,22 @@ class Rendered(HTMLParser):
             self.article = True
         if tag == "math-renderer":
             self.current = []
+        if self.browser:
+            # The initial HTML still contains TeX. After rendering, inspect the
+            # outer math element, not the many data-latex attributes below it.
+            if self.current is not None:
+                if tag == "math":
+                    latex = attrs.get("data-latex")
+                    if latex is not None:
+                        if attrs.get("display") == "block":
+                            self.current.append(f"$$\n{latex}\n$$")
+                        else:
+                            self.current.append("$" + latex + "$")
+                if tag in {"mlabeledtr", "merror"}:
+                    self.issues.append(f"formula {len(self.expressions) + 1} contains {tag}")
+                if "flash-error" in attrs.get("class", "").split():
+                    self.issues.append(f"formula {len(self.expressions) + 1} failed to render")
+            return
         if "id" in attrs:
             self.anchors.add(attrs["id"].removeprefix("user-content-"))
         if tag == "a" and "href" in attrs:
@@ -46,13 +64,18 @@ class Rendered(HTMLParser):
                 self.links.append(link)
 
     def handle_data(self, data):
-        if self.current is not None:
+        if self.current is not None and not self.browser:
             self.current.append(data)
 
     def handle_endtag(self, tag):
         if tag == "math-renderer" and self.current is not None:
-            # Inline inequalities can contain a second level of HTML escaping.
-            self.expressions.append(html.unescape("".join(self.current)))
+            if self.browser:
+                if len(self.current) != 1:
+                    self.issues.append(f"formula {len(self.expressions) + 1} needs one MathML input")
+                self.expressions.append("".join(self.current))
+            else:
+                # Inline inequalities can contain a second level of HTML escaping.
+                self.expressions.append(html.unescape("".join(self.current)))
             self.current = None
 
 
@@ -61,6 +84,7 @@ def differences(source, rendered):
     actual = rendered.expressions
     if not rendered.article:
         yield "missing GitHub article"
+    yield from rendered.issues
     if intended != actual:
         yield f"expected {len(intended)} expressions and found {len(actual)}"
         for kind, counts in (("missing", Counter(intended) - Counter(actual)),
@@ -69,7 +93,7 @@ def differences(source, rendered):
                 yield f"{kind} {count} × {expression[:100]!r}"
 
 
-def check(root, directory, paths):
+def check(root, directory, paths, *, browser=False):
     pages = {}
     totals = Counter()
     for path in paths:
@@ -77,7 +101,7 @@ def check(root, directory, paths):
         snapshot = (directory / relative).with_suffix(".html")
         if not snapshot.is_file():
             raise FileNotFoundError(f"No saved HTML for {relative}")
-        page = Rendered()
+        page = Rendered(browser)
         page.feed(snapshot.read_text(encoding="utf-8"))
         page.close()
         pages[path] = page
@@ -97,13 +121,16 @@ def check(root, directory, paths):
                 if unquote(link.fragment) not in pages[dest].anchors:
                     print(f"{path.relative_to(root)} · unresolved anchor {link.geturl()}")
                     totals["errors"] += 1
+    detail = "browser MathML" if browser else f"{totals['anchors']} anchor links"
     print(f"{len(pages)} pages, {totals['inline']} inline, {totals['display']} display, "
-          f"{totals['anchors']} anchor links, {totals['errors']} discrepancies")
+          f"{detail}, {totals['errors']} discrepancies")
     return int(bool(totals["errors"]))
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--browser", action="store_true",
+                        help="check rendered MathML in saved article elements (math only)")
     parser.add_argument("html", type=Path, help="mirror of the survey with .html in place of .md")
     parser.add_argument("files", nargs="*", type=Path, help="Markdown files relative to survey root")
     args = parser.parse_args()
@@ -114,7 +141,7 @@ def main():
             part.startswith(".") or part in {"node_modules", "build"} for part in p.relative_to(ROOT).parts))
     if not paths or any(p.suffix != ".md" or not p.is_relative_to(ROOT) for p in paths):
         parser.error("Expected Markdown files within the survey")
-    return check(ROOT, args.html, paths)
+    return check(ROOT, args.html, paths, browser=args.browser)
 
 
 if __name__ == "__main__":

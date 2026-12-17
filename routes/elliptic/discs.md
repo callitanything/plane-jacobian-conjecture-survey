@@ -15,9 +15,9 @@ $$
 J_{x,y}(z,q)&=j\in\mathbb C^\times,\qquad
 \mathbb C(z,q)\subsetneq M\subseteq\mathbb C(x,y),\\
 n&=\deg q,\qquad\deg q/\deg z=e/d,\qquad A=d/e,\\
-2&\le e<d,\qquad \gcd(e,d)=1 .
+2&\le e\lt d,\qquad \gcd(e,d)=1 .
 \end{aligned}
-\tag{514}
+\qquad\text{(514)}
 $$
 
 Write $C'$ for the smooth projective curve of $M/\mathbb C(q)$, $g'$ for its genus, $a_i$ for the orders of the $l$ poles of $z$ on it, and $N=\sum_i a_i=[M:\mathbb C(z,q)]$.
@@ -31,7 +31,7 @@ $$
 0<\sigma&=s/h<1,\qquad A/a_i\in\mathbb Z+\sigma,\\
 c_i&=hA/a_i\equiv s\pmod h,\qquad \gcd(s,h)=1,\qquad e\mid h .
 \end{aligned}
-\tag{515}
+\qquad\text{(515)}
 $$
 
 Take a nonzero polynomial $H\in M\cap\mathbb C[x,y]$ from [Theorem 110](../curves/differentials.md#a-polynomial-space-on-the-plane) and set $b=\deg H$. On the general curve $H\thinspace dz$ is a nowhere zero holomorphic differential.
@@ -45,7 +45,7 @@ $$
 (A+\sigma)n+b&\le\mu\big((1-\sigma)n-b-2\big),\\
 \frac{A+\sigma}{1-\sigma}&<\mu\le\frac{N+l}{e}.
 \end{aligned}
-\tag{516}
+\qquad\text{(516)}
 $$
 
 Here $\mu=\sum_p(\deg_p v-1)$, summing over the component, with unramified points contributing zero. The lower bound is the essential step. The upper bound just counts the other copies of this ramification under rotation.
@@ -68,7 +68,7 @@ For $\mathcal D_\nu g=dg/\eta_\nu$ one has
 
 $$
 \liminf_{\nu\to\infty}|(\mathcal D_\nu^m f_\nu)(p_\nu)|>0.
-\tag{517}
+\qquad\text{(517)}
 $$
 
 **Concentration.** Choose a disc coordinate $w$ sending one zero to the origin. Put zero, $f_\nu(p_\nu)$ and all critical values in the **interior** of a closed target disc $K_\nu$ of positive radius tending to zero, centered at zero. The separating modulus tends to infinity. By [McMullen, Lemma 5.5(2)–(3)](#mcmproper) the separating modulus for $f_\nu^{-1}K_\nu$ is at least the target one divided by $m$, so its hyperbolic diameter tends to zero. This is where the fixed degree enters. All zeros and $w(p_\nu)$ tend to zero.
@@ -100,14 +100,14 @@ On the curve with $q$ fixed take
 
 $$
 \eta=q^\sigma H\thinspace dz,\qquad \mathcal D g=dg/\eta .
-\tag{518}
+\qquad\text{(518)}
 $$
 
 On compact sets over finite exterior values of $v$ we have
 
 $$
-0<c\le|\eta/dv|\le C .
-\tag{519}
+0\lt c\le|\eta/dv|\le C .
+\qquad\text{(519)}
 $$
 
 In fact in [the calculation following (261)](../curves/differentials.md#recovering-an-exact-degree-from-a-period) take $q=w^{-L},z=w^{-LA}v$ with sufficiently divisible $L$. The order of $H$ on each sheet is $L(A+\sigma)$ by [(260)](../curves/differentials.md#recovering-an-exact-degree-from-a-period) and (515). The remaining factor is a holomorphic unit. Multiplication by $q^{A+\sigma}$ gives the bounds. The radii of the deleted discs can be slightly reduced, so this applies on a fixed annulus inside each original circle.
@@ -116,7 +116,7 @@ Now take a general line through the origin of the input plane. For large positiv
 
 $$
 |q|\asymp T^n,\qquad |z|\asymp T^{An},\qquad |H|\asymp T^b .
-\tag{520}
+\qquad\text{(520)}
 $$
 
 Map these points to $p$ on the corresponding general curve in the finite normalization. Along a subsequence $v(p)$ converges. The limit must be one of the centers. Otherwise shrink the fixed discs to apply (519) and get a contradiction from $|\eta/dv|=q^{A+\sigma}|H|\to\infty$.
@@ -125,7 +125,7 @@ Take the inner component containing $p$, passing to a subsequence with fixed cov
 
 $$
 |(\mathcal D^m v)(p)|\ge c'>0 .
-\tag{521}
+\qquad\text{(521)}
 $$
 
 On the plane, the derivation fixing $q$ and sending $z$ to one is $J_{x,y}(-,q)/j$. Its restriction to $M$ is $\partial_z$ by uniqueness of extension in characteristic zero. Put $D=H^{-1}\partial_z$ and $D_i=D^i z$. Then for $i\ge1$,
@@ -135,7 +135,7 @@ $$
 D_1&=1/H,\qquad \deg D_i\le-b+(i-1)(n-b-2),\\
 \mathcal D^i v&=q^{-A-i\sigma}D_i .
 \end{aligned}
-\tag{522}
+\qquad\text{(522)}
 $$
 
 Each partial derivative lowers input degree by at least one for fractions, and $j$ is constant. The only new denominator is a power of $H$, whose order on the chosen line is controlled by (520). Thus (521) and (522) imply
@@ -165,7 +165,7 @@ h=4:\quad &\sigma=1/4,\quad l=2,\quad (a_1,a_2)=(2d,2t),\\
 &d=(4f+1)t,\quad f,t\in\mathbb Z_{>0},\\
 h=2:\quad &\sigma=1/2,\quad l\in\lbrace3,4\rbrace,\quad N+l\ge2d+4 .
 \end{aligned}
-\tag{523}
+\qquad\text{(523)}
 $$
 
 Indeed $d$ is odd and at least three. For $h=4$ the orders are $2d/c_i$. If $\sigma=3/4$ then $2d+3<\mu\le2d/3+1$. If $\sigma=1/4$ and both $c_i\ge5$, then $(2d+1)/3<\mu\le2d/5+1$. Both are impossible. Hence one $c_i=1$, and the other is a divisor $4f+1>4$ of $d$.
@@ -181,7 +181,7 @@ $$
 q&=uv^2-Cv-u^2-Bu,\qquad \xi=v-ru-c,\\
 S&=u\xi^2-C\xi,\qquad Z=\xi A_0(S).
 \end{aligned}
-\tag{524}
+\qquad\text{(524)}
 $$
 
 Apply [one shear (397)](descent.md#two-changes-that-preserve-the-problem),
@@ -192,7 +192,7 @@ S_1&=S-P_0(Z),\qquad X=1/\xi,\quad X_1=A_0(S_1)/Z,\\
 C_1&=C+P_0'(0)A_0(0),\qquad U=C_1X_1+S_1X_1^2,\quad V=1/X_1,\\
 G_\ast&=\xi X_1=A_0(S_1)/A_0(S).
 \end{aligned}
-\tag{525}
+\qquad\text{(525)}
 $$
 
 **Proposition 194.** In this birational change the polynomial $Q(U,V)=q(u,v)$ has no polynomial mate $P$ with $J_{U,V}(P,Q)=1$.
@@ -201,14 +201,14 @@ $$
 
 $$
 G=\xi^{t+1}A_0(S)^t(1+E),\qquad \deg_{2,1}E\le-4 .
-\tag{526}
+\qquad\text{(526)}
 $$
 
 A polynomial solution of $J_{u,v}(z,q)=G$ would require
 
 $$
 r=c=C=0,\qquad t\text{ even},\qquad G(-B/2,0)=0 .
-\tag{527}
+\qquad\text{(527)}
 $$
 
 To prove it, use $Y=v-C/(2u)$ in $\mathbb C[u,u^{-1},Y]$. This change preserves the determinant. Then
@@ -221,7 +221,7 @@ The even part of $G$ in $Y$ comes only from the odd part of $z$. If nonzero, its
 
 $$
 J(u^iY^j,q_4)=(2i-j)u^iY^{j+1}+2j u^{i+1}Y^{j-1}.
-\tag{528}
+\qquad\text{(528)}
 $$
 
 For positive odd $j$ the first coefficient is nonzero even for negative $i$. In the odd leading part take the largest $Y$-exponent. Its first term cannot cancel.
@@ -233,7 +233,7 @@ When $r\ne0$ the leading term in (526) is a nonzero constant times a power of $u
 $$
 G=u^{ft}T^m+\frac{(t+1)C}{2}u^{ft-1}T^{m-1}
 +\text{terms of weight at most }K-4 .
-\tag{529}
+\qquad\text{(529)}
 $$
 
 If $m$ is even the leading monomial is forbidden. If $m$ is odd and $c\ne0$ use $-mc\thinspace u^{ft}Y^{m-1}$ at weight $K-1$. If $m$ is odd and $c=0$ but $C\ne0$, the second term of (529) at weight $K-3$ is forbidden. This forces the constants and parity in (527). Evaluate the determinant at the critical point $(-B/2,0)$ of the remaining $q$ to finish.

@@ -19,9 +19,9 @@ $$
 \begin{aligned}
 z=P,\quad q=Q,\qquad &J_{x,y}(P,Q)\in\mathbb C^\times,\quad
 \mathbb C(P,Q)\subsetneq M\subseteq\mathbb C(x,y),\\
-\gamma=\deg Q/\deg P&=e/d,\qquad 2\le e<d,\quad \gcd(e,d)=1 .
+\gamma=\deg Q/\deg P&=e/d,\qquad 2\le e\lt d,\quad \gcd(e,d)=1 .
 \end{aligned}
-\tag{530}
+\qquad\text{(530)}
 $$
 
 If the smooth projective curve $C'$ of $M/\mathbb C(q)$ has genus one, then $e=h=2$, where $h$ is the [rotation order of [Proposition 112](../curves/differentials.md#how-many-poles-and-which-angles)](differentials.md#how-many-poles-and-which-angles). Theorem 196 allows two outer components. The two rows of [(523)](discs.md#which-orders-remain) had assumed connectedness.
@@ -33,7 +33,7 @@ $$
 q&=uv^2-Cv-u^2-Bu,\quad \xi=v-p_0(u),\\
 X&=1/\xi,\qquad S=u\xi^2-C\xi,\qquad Z=\xi A(S).
 \end{aligned}
-\tag{531}
+\qquad\text{(531)}
 $$
 
 At each step use the current $u,\xi,X,S,Z,A,C$. For $i=1,\ldots,s$ with $s\ge1$, choose $P_i(0)=0$ with $L_i=\deg P_i\ge1$ and **$f L_i\ge2$**. Set
@@ -43,7 +43,7 @@ $$
 S_i&=S-P_i(Z),\quad C_i=C+P_i'(0)A(0),\\
 X_i&=A(S_i)/Z,\quad u_i=C_i X_i+S_i X_i^2,\quad \eta_i=1/X_i .
 \end{aligned}
-\tag{532}
+\qquad\text{(532)}
 $$
 
 If $i<s$, choose a nonzero polynomial $p_i$ (a nonzero constant is allowed) and reset
@@ -53,7 +53,7 @@ $$
 w_i&=\eta_i-p_i(u_i),\\
 (u,\xi,A,C)&\gets(u_i,w_i,A(T+C_i p_i(0)),C_i).
 \end{aligned}
-\tag{533}
+\qquad\text{(533)}
 $$
 
 Here $T$ denotes the argument of $A$. Recompute $X,S,Z$ after every reset. Finally put
@@ -61,7 +61,7 @@ Here $T$ denotes the argument of $A$. Recompute $X,S,Z$ after every reset. Final
 $$
 U=u_s,\quad V=\eta_s,\quad Q(U,V)=q(u,v),\quad
 \Gamma=J_{u,v}(U,V)=\prod_{i=1}^s X_i/X ,
-\tag{534}
+\qquad\text{(534)}
 $$
 
 where $u,v$ in the determinant are the original variables, and the denominator in each factor is the $X$ just before that step. These are the birational changes [(396)](descent.md#two-changes-that-preserve-the-problem)–[(398)](descent.md#poles-in-the-two-charts).
@@ -76,7 +76,7 @@ The function $q$ is regular on the original plane and on the chart $XZ=A(S)$. In
 
 $$
 q=S+(C+2SX)p_0(u)+u p_0(u)^2-u^2-Bu .
-\tag{535}
+\qquad\text{(535)}
 $$
 
 [The two chart calculations](descent.md#poles-in-the-two-charts) preserve regularity in both charts through (532) and (533), also for $f=1$. This proves the polynomiality assertion of Theorem 197.
@@ -108,14 +108,14 @@ Choose the values of $w=\eta_1-p_1(u_1)$ at the two points. Write $T'=u_1w^2-C_1
 
 $$
 R=\Gamma\qquad\text{or}\qquad R=\Gamma w_s .
-\tag{536}
+\qquad\text{(536)}
 $$
 
 Then $U,\Gamma,\Gamma V,R$ are nonzero polynomials in the initial $u,v$. Neither right side permits a solution of
 
 $$
 J_{u,v}(z,q)=R,\qquad z\in\mathbb C[u,u^{-1},v] .
-\tag{537}
+\qquad\text{(537)}
 $$
 
 For polynomiality let $D_0$ denote the current determinant with respect to the initial plane, and put $b=D_0\xi$. Initially $D_0=1$. The conditions that $u,D_0,b,S,Z$ be polynomial with $\gcd(D_0,b)=1$ persist. Indeed in (532)
@@ -137,14 +137,14 @@ t_i&=fL_i-1+((2f+1)L_i-2)J_i\quad (1\le i\le s),\\
 J_{i-1}&=k_{i-1}+(f+(2f+1)k_{i-1})t_i\quad(2\le i\le s),\\
 F&=f+(2f+1)J_1,\qquad t=t_1=LF-(2J_1+1).
 \end{aligned}
-\tag{538}
+\qquad\text{(538)}
 $$
 
 Both $t,F$ are positive. At $Z=\infty$ for some $b_\ast\ne0$ we have
 
 $$
 R/\xi=Z^t\big(b_\ast y^F+O(Z^{-1})\big).
-\tag{539}
+\qquad\text{(539)}
 $$
 
 The coefficients in the expansion in $1/Z$ are regular near $y=-\ell$. Indeed the first leading terms of $X_1,u_1$ are
@@ -166,7 +166,7 @@ $$
 R&=\xi Z^t\left(b_0+\sum_{j=1}^{L-1}b_j Z^{-j}+b'S Z^{-L}+E\right),\\
 \deg_{2,1} E&\le-Lw,\quad b_0=b_\ast(-\ell)^F,\quad b'=b_\ast F(-\ell)^{F-1}.
 \end{aligned}
-\tag{540}
+\qquad\text{(540)}
 $$
 
 Indeed $S/Z^L$ has weight $4-Lw$. Its square and its product with $1/Z$ have weight at most $-Lw$. All terms free of $S$ need only be kept through order $L-1$ in $1/Z$. This compares the weights of rational functions by a finite expansion.
@@ -186,7 +186,7 @@ We now return to (530) and genus one. [Theorem 190](discs.md#which-orders-remain
 $$
 (z)_{\infty,C'}=D p_1+T p_2,\qquad D=2d=(4f+1)T,\quad
 f\ge1,\quad\gamma=4/D .
-\tag{541}
+\qquad\text{(541)}
 $$
 
 Here $T$ is the order $2t$ in [(523)](discs.md#which-orders-remain). In particular $d$ is odd. We show that (541) leads to one of the two right sides in (536).
@@ -202,7 +202,7 @@ G&=J_{u,v}(z,q),\quad H=1/G,\quad b=Hv,\\
 u,H,b,S,Z&\in\mathbb C[x,y],\quad \gcd(H,b)=1,\\
 J_{x,y}(u,v)&=jH,\qquad j=J_{x,y}(z,q)\in\mathbb C^\times .
 \end{aligned}
-\tag{542}
+\qquad\text{(542)}
 $$
 
 Moreover $G$ has a pole of order $D+1$ at $p_1$.
@@ -213,7 +213,7 @@ As in [the one-pole calculation](single.md#a-cubic-equation-and-a-nonzero-coeffi
 
 $$
 Y^2=u^3+Bu^2+(\lambda q+\delta)u+\epsilon^2,\qquad Y(p_2)=\epsilon .
-\tag{543}
+\qquad\text{(543)}
 $$
 
 The general cubic has simple roots by genus one. Also $\lambda\ne0$, since otherwise a rational map from the input plane would dominate a fixed elliptic curve. Its restriction to a line where the map varies would extend to a nonconstant map from $\mathbb P^1$, impossible by Riemann–Hurwitz.
@@ -225,7 +225,7 @@ Replace $q$ by $\lambda q+\delta$ and take $C=2\epsilon$ and $v=(Y+\epsilon)/u$.
 $$
 \frac{du}{2Y}=H\thinspace dz=h_i(s,q)\thinspace ds,\qquad
 s=z^{-1/a_i},\quad (a_1,a_2)=(D,T).
-\tag{544}
+\qquad\text{(544)}
 $$
 
 By [(260)](../curves/differentials.md#recovering-an-exact-degree-from-a-period) the degrees in $q$ of $h_i(0,q)$ are $0,f$ respectively. Since $q_v=2Y$ this gives $HG=1$, $J_{x,y}(u,v)=jH$ and the stated pole order of $G$.
@@ -234,7 +234,7 @@ By [(260)](../curves/differentials.md#recovering-an-exact-degree-from-a-period) 
 
 $$
 X=s A(q)\cdot\text{a holomorphic unit}.
-\tag{545}
+\qquad\text{(545)}
 $$
 
 2. **On the model plane.** A finite pole of $z$ would give a sequence in the common open set with $u,v$ bounded, $|z|\to\infty$, and $q$ convergent after passing to a subsequence. In the [charts (308)](../curves/restriction.md#recovering-growth-from-either-expansion), $u$ diverges at $p_1$ by [(310)](../curves/restriction.md#recovering-growth-from-either-expansion), and $v$ diverges at $p_2$ by (545). Hence $z\in\mathbb C[u,v]$.
@@ -249,7 +249,7 @@ First $q_u=v^2-2u-B$ and $q_v=2uv-C$, so
 
 $$
 G((v^2-B)/2,v)=z_u((v^2-B)/2,v)(v^3-Bv-C).
-\tag{546}
+\qquad\text{(546)}
 $$
 
 Thus $G$ is neither a nonzero constant nor a nonzero multiple of $v-c$. Begin with $\xi=v$ and update the data as in [(395)](descent.md#two-changes-that-preserve-the-problem). For $f\ge2$, [Theorem 169](descent.md#two-changes-that-preserve-the-problem) there allows us to make $H$ constant. It requires neither irreducibility of $G$ nor the three poles of [(389)](descent.md#three-poles-and-multiple-roots).

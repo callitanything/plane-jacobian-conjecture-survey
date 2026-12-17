@@ -28,7 +28,7 @@ There is also an explicit étale precedent. [Miyanishi (2007), Theorem 1.2 and t
 
 $$
 m_p=\min_i n_{pi},\qquad T=\lbrace p:m_p>1\rbrace.
-\tag{1326}
+\qquad\text{(1326)}
 $$
 
 | Base $C$ | Condition |
@@ -49,7 +49,7 @@ For $C=\mathbb A^1$ the function is polynomial. Each $p\in T$ costs at least $l/
 $$
 2l-2\ge l\sum_{p\in T}(1-1/m_p)-1,\qquad
 \sum_{p\in T}(1-1/m_p)<2.
-\tag{1327}
+\qquad\text{(1327)}
 $$
 
 At most three minima occur. For three, the sum of their reciprocals exceeds one. Hence the smallest is two, the next is two or three and in the latter case the last is at most five.
@@ -64,15 +64,15 @@ Suppose 3 holds. Choose an open $C_0\subseteq C$ and a finite Galois cover $\bet
 Above each point of $C_0$ keep just one component of minimum multiplicity, giving an open $S_0$. Only finitely many fibers need attention since an isomorphism of generic fibers and its inverse spread out over a dense open. Form
 
 $$
-S'=\operatorname{Norm}(S_0\times_{C_0} C').
-\tag{1328}
+S'=\mathop{\mathrm{Norm}}\nolimits(S_0\times_{C_0} C').
+\qquad\text{(1328)}
 $$
 
 There is only one component. The generic fiber is an affine line after base change, and flatness over the smooth curve follows before base change from torsion freeness, so there are no additional vertical components or nilpotents.
 
 The finite map $S'\to S_0$ is étale. In local analytic coordinates, absorbing roots of units, the base parameter is $s^m$ on $S_0$ and $t^m$ on $C'$ with $m=m_p$. Normalization separates the branches $s=\zeta t$ for $\zeta^m=1$. Each maps locally isomorphically to $S_0$, and $t$ cuts out a reduced fiber. Here we use compatibility of normalization with analytification over $\mathbb C$. The inverse image of the old reduced line is its finite étale cover and, by the same local description, the disjoint union of the new fibers above $p$. Each therefore splits into disjoint affine lines.
 
-Delete a base point if $C'=\mathbb P^1$. Keep one component of every remaining fiber. The resulting open $S''$ is affine. In fact $S_0$ is obtained from $S$ by removing curves, $S'$ is finite over $S_0$, and again only curves are removed from $S'$. Use [the affine complement theorem](reduced.md#brenopen) at both deletions. The surjection $S''\to\mathbb A^1$ is affine with all fibers affine lines. By [Dubouloz, Definition 1 and Proposition 3](lines.md#dubcylinder) it is a Zariski locally trivial affine-line bundle. The linear parts of the transition functions can be trivialized since $\operatorname{Pic}(\mathbb A^1)=0$, then the translations since $H^1(\mathbb A^1,\mathcal O)=0$. Thus $S''\simeq\mathbb A^2$. Compose its open immersion with the finite étale map and $S_0\hookrightarrow S$. On function fields this adjoins a common transcendental variable to the Galois extension given by $\beta$.
+Delete a base point if $C'=\mathbb P^1$. Keep one component of every remaining fiber. The resulting open $S''$ is affine. In fact $S_0$ is obtained from $S$ by removing curves, $S'$ is finite over $S_0$, and again only curves are removed from $S'$. Use [the affine complement theorem](reduced.md#brenopen) at both deletions. The surjection $S''\to\mathbb A^1$ is affine with all fibers affine lines. By [Dubouloz, Definition 1 and Proposition 3](lines.md#dubcylinder) it is a Zariski locally trivial affine-line bundle. The linear parts of the transition functions can be trivialized since $\mathop{\mathrm{Pic}}\nolimits(\mathbb A^1)=0$, then the translations since $H^1(\mathbb A^1,\mathcal O)=0$. Thus $S''\simeq\mathbb A^2$. Compose its open immersion with the finite étale map and $S_0\hookrightarrow S$. On function fields this adjoins a common transcendental variable to the Galois extension given by $\beta$.
 
 Curves are deleted twice in this construction, but the final image is exactly $S_0$. Each retained line maps onto the corresponding old line. In the projective case deleting one point of $C'$ still leaves a point of every orbit because none of these rotation groups has a common fixed point. Already $S_0$ can omit curves of $S$. A requirement that the image omit only finitely many points would change the question.
 

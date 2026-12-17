@@ -41,7 +41,7 @@ $$
 S(2,2r,1)&=\lbrace W^2=U(1+U^rV)\rbrace,\\
 \pi(y,V,Z)&=(U,V,W)=(y^2,V,yZ).
 \end{aligned}
-\tag{731}
+\qquad\text{(731)}
 $$
 
 Indeed every regular function on the cover is uniquely $f(y,V)+Zg(y,V)$. Invariance makes $f$ even and $g$ odd in $y$. This gives exactly the displayed relation. A polynomial on the first plane invariant under the rational substitution $\iota$ extends regularly by transport to the other chart. Its ring is therefore $R=\mathbb C[U,V,W]$ with the relation in (731).
@@ -63,7 +63,7 @@ On $D_{m,2}$ use
 $$
 (y,V,Z)\longmapsto
 \left(yZ,\thinspace4V\frac{Z^m-1}{Z^2-1},\thinspace2Z^m-1\right).
-\tag{1021}
+\qquad\text{(1021)}
 $$
 
 The quotient in the middle is polynomial since $m$ is even. Substitution verifies the equation of $D_{m,2}$. The regular nowhere vanishing two-form $\omega=y^{-m}dy\wedge dZ$ pulls back to $2m\omega$, first on a dense open set, hence everywhere. The map is invariant. Precomposing by it achieves the same reduction. It is also the lift in the pattern of (4.6) and (5.6) with $t=1-Z^2$, $\lambda=1$, $\alpha=0$, $R_2=1$, $R_1=2(1-t)^{m/2}-1$ and $R_0=4(1-(1-t)^{m/2})/t$.
@@ -89,7 +89,7 @@ For the first implication precompose with
 $$
 D_{m,m}\longrightarrow D_{m,2},\qquad
 (y,V,Z)\longmapsto(yZ,4V,2Z^m-1).
-\tag{1077}
+\qquad\text{(1077)}
 $$
 
 The equation and pullback by $2m$ on the respective forms follow directly. For the converse, retain two of the special lines of $D_{m,m}$ and delete the rest. An affine change of $Z$ taking their labels to $\pm1$ identifies this open set with $D_{m,2}$. In the charts $Z=\alpha+y^m x$, the change simply scales $x$ by the slope of the affine change. This proves the assertion even over $y=0$.
@@ -105,7 +105,7 @@ In [Borisov, Gabber and Vasiu, v1, Example 20.10](covers.md#bgv), p. 96, the cha
 For type $(m,m)$ in the latter sense, remove from $\mathbb P^1\times\mathbb P^1$ a section $M$ of square zero and an irreducible curve of class $M+mL$ meeting $M$ at one point with multiplicity $m$, where $L$ is a fiber. Localization of the class group gives
 
 $$
-\operatorname{Cl}=\frac{\mathbb Z M+\mathbb Z L}{\langle M,M+mL\rangle}
+\mathop{\mathrm{Cl}}\nolimits=\frac{\mathbb Z M+\mathbb Z L}{\langle M,M+mL\rangle}
 \simeq\mathbb Z/m,\qquad [K]=-2[L].
 $$
 
@@ -126,7 +126,7 @@ The primitive is regular on both charts, as $T=xy^m-1=x'y^m$. Exactness alone ca
 
 $$
 [y^{m-1}]\int_{-1}^0 H(P,Q)\thinspace dT=0,\qquad x=(T+1)y^{-m}.
-\tag{714}
+\qquad\text{(714)}
 $$
 
 The integral acts on a polynomial in $T$ with Laurent polynomial coefficients. Choose a polynomial $K$ with $\partial_1K=H$. Write $K(P,Q)\thinspace dQ=M\thinspace dT+N\thinspace dy$. Comparing derivatives gives
@@ -179,7 +179,7 @@ Now set $v=Tw^{-2}$. The same primitive calculation on $T=0,1$ requires
 
 $$
 [w^{2r-1}]\int_0^1 T^{r-1}H(P,Q)\thinspace dT=0.
-\tag{800}
+\qquad\text{(800)}
 $$
 
 The factor in the two-form is $cv^{r-1}w^{-2}=cT^{r-1}w^{-2r}$. At $T=0$ one has $v=0$, and at $T=1$ all the $V_i$ vanish. Both endpoints give polynomials in $w$, which is all the residue argument needs. In particular $w^{2r-1}$ cannot belong to $\mathbb C[P,Q]$ since it gives $1/r$ in this test. For example, the same $P=W,Q=-V/4$ that passed all of (714) becomes $P=w,Q=-V_r/4$. It fails (800) already with $H(P,Q)=P^{2r-1}$.

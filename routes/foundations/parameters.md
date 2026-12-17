@@ -123,7 +123,7 @@ $$
 \thinspace w^{\rho+\sigma-1}T^{1-R}\partial_T w.
 $$
 
-At $T^{\rho+\sigma-R}$ the coefficient gives, after division by a nonzero constant, $g'=p^{-\nu}$. The conjugate average of $p^\nu g$ is a rational solution. A finite pole of order $l>0$ would require $-l-\nu\operatorname{ord}p=0$ there, impossible. The polynomial solution vanishes at every root of $p$. At a root of multiplicity $b$ the constant term in the equation excludes $\nu b=1$. If $\deg H>1$, comparing leading terms at infinity gives $\deg H=\nu\deg p$.
+At $T^{\rho+\sigma-R}$ the coefficient gives, after division by a nonzero constant, $g'=p^{-\nu}$. The conjugate average of $p^\nu g$ is a rational solution. A finite pole of order $l>0$ would require $-l-\nu\mathop{\mathrm{ord}}\nolimits p=0$ there, impossible. The polynomial solution vanishes at every root of $p$. At a root of multiplicity $b$ the constant term in the equation excludes $\nu b=1$. If $\deg H>1$, comparing leading terms at infinity gives $\deg H=\nu\deg p$.
 
 For ordinary degree use general coordinates with $\deg p=m$ and $\nu=2/m$. There are at most two roots. If two occur, equal multiplicities are excluded. After choosing their lines as coordinates, write $P_m=c_1 X^A Y^B$. If a term has $Y$-exponent greater than $B$, increase $\sigma/\rho$ from one until the first tie with the corner. Now $\sigma>\rho$, $\deg p=A$ and $R=\rho A+\sigma B$. The exponents in $p$ are congruent modulo $\sigma$, and at least two terms occur, so the nonzero roots include an orbit of size $\sigma$. Hence
 

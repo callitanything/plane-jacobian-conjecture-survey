@@ -14,7 +14,7 @@ Let $s=\deg A=\max(\deg a,\deg b)$ with $\deg 0=-\infty$. Homogenize **both** en
 
 $$
 a^h=Z^s a(X/Z,Y/Z),\qquad b^h=Z^s b(X/Z,Y/Z).
-\tag{2362}
+\qquad\text{(2362)}
 $$
 
 For $s>0$ the common points in $\mathbb P^2$ form a finite set on $Z=0$. No affine point is common and at least one form is nonzero on the line at infinity. In each local intersection ring take multiplication by a local equation of that line. The operator is nilpotent. Collect its Jordan block lengths at all the points into a multiset $\Lambda(A)$. Changing the equation by a unit preserves the ranks of all powers. Linear changes in $X,Y$ and constant invertible column operations preserve the partition. Put $\Lambda(A)=\varnothing$ for $s=0$.
@@ -27,7 +27,7 @@ s=s_0>s_1>\cdots>s_l&=0,\\
 \Lambda(A)&=\bigsqcup_{i=0}^{l-1}
 \lbrace s_i+s_{i+1}\rbrace^{s_i-s_{i+1}}.
 \end{aligned}
-\tag{2365}
+\qquad\text{(2365)}
 $$
 
 The superscript on a singleton is its multiplicity. The sequence, if it exists, is unique. The constant case uses the empty union. Every such sequence occurs. For a gradient satisfying (2365), [coordinate degrees](#which-rows-are-gradients-of-coordinates) impose divisibility on the shifted degrees $s_i+1$.
@@ -61,7 +61,7 @@ $$
 [Altafi, Iarrobino and Khatami, Corollary 2.18, formula (2.24)](#aikrow) classify the partitions that can occur for multiplication by a linear form on **some** such algebra. Their list is exactly (2365). In their notation take $d=s$, choose $0\le n\le s-1$ and write $n=n_1+\cdots+n_c$ as an ordered sum of positive parts, empty when $n=0$. Set $s_j=s-\sum_{i=1}^j n_i$ and append $s_{c+1}=0$. The part of multiplicity $n_i$ is
 
 $$
-2s-n_i-2\sum_{j<i} n_j=s_{i-1}+s_i.
+2s-n_i-2\sum_{j\lt i} n_j=s_{i-1}+s_i.
 $$
 
 The final part $s-n$ occurs $s-n$ times. Conversely remove the last drop to zero and use the earlier drops as the ordered sum. This accounts for the whole list in both directions.
@@ -83,7 +83,7 @@ If $A\wedge B=1$ and $r=\deg B<s$, then
 
 $$
 \Lambda(A)=\lbrace s+r\rbrace^{s-r}\sqcup\Lambda(B).
-\tag{2363}
+\qquad\text{(2363)}
 $$
 
 There is at most one such $B$. In applying the recursion, remove exactly $s-r$ copies, even when more copies of $s+r$ occur.
@@ -133,7 +133,7 @@ A product in $\mathrm{GE}_2(R)$ can be written
 $$
 C E(f_1)\cdots E(f_l)D,\qquad
 C,D\in\mathrm{GL}_2(k),\quad f_i\in R\setminus k.
-\tag{2364}
+\qquad\text{(2364)}
 $$
 
 Indeed first use upper unitriangular and constant matrices, with a minimal number of nonconstant upper factors. An upper triangular constant between two such factors would let us combine them. Each other intervening constant is a product of an upper triangular constant, $w$ and an upper triangular constant by elimination. Absorb upper triangular constants on the sides of $U(f)$ into a diagonal and $U(af+b)$ with $a\in k^\ast$, $b\in k$. Moving diagonals past $w$ interchanges their entries and moving them past $U$ rescales the argument. Collect them at the ends and use $w^2=1$ to get (2364).
@@ -162,7 +162,7 @@ m=m_0>m_1>\cdots>m_l&=1,\qquad m_{i+1}\mid m_i,\\
 \Lambda(dP)&=\bigsqcup_{i=0}^{l-1}
 \lbrace m_i+m_{i+1}-2\rbrace^{m_i-m_{i+1}}.
 \end{aligned}
-\tag{2366}
+\qquad\text{(2366)}
 $$
 
 All the indicated divisible chains occur. We include the proof to isolate exactly where a hypothesis beyond Theorem 893 enters.

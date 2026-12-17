@@ -127,8 +127,8 @@ for the unipotent and the homogeneous constructions respectively. The relevant e
 A reduction in the opposite direction needs a preserved subspace. For $F=\mathrm{id}+h$, $h$ homogeneous of degree $d\ge2$, let $T$ be its symmetric polarization. Given a collision $p,q$ form
 
 $$
-W_0=\operatorname{span}\lbrace p,q\rbrace,\qquad
-W_{j+1}=W_j+\operatorname{span} T(W_j,\ldots,W_j).
+W_0=\mathop{\mathrm{span}}\nolimits\lbrace p,q\rbrace,\qquad
+W_{j+1}=W_j+\mathop{\mathrm{span}}\nolimits T(W_j,\ldots,W_j).
 $$
 
 By polarization the stable value $W$ is the smallest linear space containing both points and preserved by $h$. Along $W$ the derivative of $F$ is block triangular. The product of the two diagonal determinants is a nonzero constant on $W$, so each is a unit. This gives a Keller restriction and retains the collision. See [Prellberg, Theorem 3](#prell).

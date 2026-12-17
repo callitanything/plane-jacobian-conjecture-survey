@@ -13,14 +13,14 @@ Let $P,H\in\mathbb C[x,y]$, $d=\deg P\ge2$, with the critical locus of $P$ finit
 $$
 \omega_H=H\frac{dy}{P_x}=-H\frac{dx}{P_y},
 \qquad dR=(DR)\omega_1 .
-\tag{1138}
+\qquad\text{(1138)}
 $$
 
 The two expressions agree on the overlap. Make a general linear change of coordinates of determinant one, then choose a general line $x=c$. Here are the precise choices and the reason they work.
 
 * The leading coefficient of $P$ in $y$ is a nonzero constant and $\deg_y P=d$. Every fiber is reduced, since a repeated factor gives a critical curve. The general fiber is irreducible. Indeed a nontrivial composition with a univariate polynomial of degree greater than one would also give a critical curve, so one can use the [generic fiber criterion](primitives.md#which-poles-can-be-subtracted).
 * Shrink a nonempty Zariski open set $B$ of values $t$ so the fibers are smooth and irreducible with smooth completions and marked points at infinity varying smoothly. Resolve the base points of the projective pencil, then remove the images of singular fibers, vertical boundary components, intersections of boundary components and ramification of the horizontal boundary.
-* The finite projection $x:C_t\to\mathbb A^1$ has degree $d$ and precisely one ramification point, of index two, over each finite branch value. To choose a direction, work first over the geometric generic point of the pencil. A general tangent line touches at a single point with contact two by [Kadets, §3](#kadets). Avoid directions of the finitely many exceptional affine tangent lines and the points of the curve at infinity. A constant direction can avoid this finite set even over the larger field. The discriminant $\Delta(X,t)=\operatorname{disc}_y(P(X,y)-t)$ then has simple roots in $X$ on shrinking $B$ again.
+* The finite projection $x:C_t\to\mathbb A^1$ has degree $d$ and precisely one ramification point, of index two, over each finite branch value. To choose a direction, work first over the geometric generic point of the pencil. A general tangent line touches at a single point with contact two by [Kadets, §3](#kadets). Avoid directions of the finitely many exceptional affine tangent lines and the points of the curve at infinity. A constant direction can avoid this finite set even over the larger field. The discriminant $\Delta(X,t)=\mathop{\mathrm{disc}}\nolimits_y(P(X,y)-t)$ then has simple roots in $X$ on shrinking $B$ again.
 
 Now let $V$ consist of $(X,t)$ with $t\in B$ and $\Delta(X,t)\ne0$, and $B_c=\lbrace t:(c,t)\in V\rbrace$. The product of $\Delta$ and the distinct excluded factors $t-a$ for $a\notin B$ is reduced. Indeed no fiber is nonreduced, so no $t-a$ divides the discriminant, since the projection is finite and generically separable on every component. The remaining factors are simple by general projection. The product is monic up to a scalar in $t$, since $P$ has constant leading coefficient in $y$ and $\deg_t\Delta=d-1$. Thus for general $c$, the $d-1$ critical points of $P(c,y)$ are simple and have distinct values, all in $B$.
 
@@ -28,7 +28,7 @@ The other consequence of monicity is a surjection
 
 $$
 \pi_1(B_c)\longrightarrow\pi_1(V).
-\tag{1139}
+\qquad\text{(1139)}
 $$
 
 See [Artal Bartolo and Cogolludo-Agustín, §3](#hypocycloids). Away from finitely many $X$ where roots collide, projection onto $X$ is a bundle of punctured planes. Any loop in $V$ can be perturbed into this bundle. A generator around an exceptional $X$ lifts to a loop contracting in $V$, by taking $t$ constant and larger in modulus than every root over the enclosed disc and joining back to the base point. Apply the homotopy sequence of the bundle.
@@ -38,7 +38,7 @@ At a critical point $y_0$ of the restriction, set $t_0=P(c,y_0)$. We have $P_x(c
 $$
 I_H(s)=\int_{-s}^{s}w_H(s^2,u)\thinspace du
 =2\sum_{a,b\ge0}w_{a,2b}\frac{s^{2a+2b+1}}{2b+1}.
-\tag{1141}
+\qquad\text{(1141)}
 $$
 
 The endpoints lie on $x=c$. Continue this odd series as a germ in $t$ from a nearby point of $B_c$.
@@ -55,7 +55,7 @@ Over $V$ the pair consisting of $C_t$ and its $d$ marked points above $X$ is loc
 
 $$
 i\mapsto z_e,\qquad j\mapsto-z_e,\qquad k\mapsto0\quad(k\ne i,j).
-\tag{1142}
+\qquad\text{(1142)}
 $$
 
 Conjugating by a motion with any chosen permutation permutes the tracks, as the paths out and back cancel. The relative path gains the track of its terminal point minus that of its initial point. Absolute homology stays fixed while $t$ is fixed. When $d\ge3$ we may place $0$ at the initial point and $z_e$ at the terminal point. Products and inverses give every class.
@@ -76,7 +76,7 @@ $$
 \sum_{j=1}^{d-1} j s_j\in dL .
 $$
 
-Indeed the sum on the left is $d v_d-\sum_i v_i$. This determines $v_d$ for zero sum, and then all the other tracks. The index in $L^{d-1}$ is $d^{\operatorname{rank}L}$ since the coefficient of $s_1$ is one. The permutation part splits by the tree paths, which only depend on their endpoints. This identifies the action as a semidirect product. One can choose all the connecting paths in the tree to see the splitting, and the increments for a pure motion are independent of this choice.
+Indeed the sum on the left is $d v_d-\sum_i v_i$. This determines $v_d$ for zero sum, and then all the other tracks. The index in $L^{d-1}$ is $d^{\mathop{\mathrm{rank}}\nolimits L}$ since the coefficient of $s_1$ is one. The permutation part splits by the tree paths, which only depend on their endpoints. This identifies the action as a semidirect product. One can choose all the connecting paths in the tree to see the splitting, and the increments for a pure motion are independent of this choice.
 
 **Comparison with a published line of work.** [Korotkin and Shramchenko, version 3](#hurwitzpaths), use adjacent paths in (3.13) and the same endpoint action in (4.1). For simple poles their Theorem 6 gives the same abstract free abelian rank. The stronger assertion in its proof, pp. 24–25, that the upper right block of (4.10) can be an arbitrary integer matrix is incompatible with the congruence when $L\ne0$. Already for $z\mapsto z+1/z$ on $\mathbb C^\ast$ the two tracks are opposite, so the single increment is even. The rows of the type $A_{d-1}$ Cartan matrix span a sublattice of index $d$ in $\mathbb Z^{d-1}$, as its determinant is $d$ by tridiagonal expansion. This calculation uses the integer entries of the matrix directly. The normalization of the vectors in the display on p. 25 lacks the factor two in the usual pairing of fundamental weights with coroots.
 
@@ -96,7 +96,7 @@ $$
 A(t)I_H\text{ integral over }\mathbb C[t]
 \quad\Longleftrightarrow\quad
 A(P)H\in D\mathbb C[x,y].
-\tag{1143}
+\qquad\text{(1143)}
 $$
 
 **From germs to a primitive.** Algebraicity implies finiteness. If there are only finitely many germs they give finitely many values throughout a small disc. Integrals vary holomorphically there by splitting the path into small pieces and using local primitives. Theorem 407 allows arbitrary integer multiples of every period to be added to any one value. Thus all the periods on each fiber in that disc vanish. Path integration now gives a single-valued primitive. The differential is meromorphic at infinity with zero residues, so the primitive extends meromorphically to the completion and is regular on the affine curve.
@@ -106,7 +106,7 @@ For $H\ne0$ put $h=\deg H$. On each such smooth fiber use [the interpolation bou
 $$
 D R_z-H=(P-z)U_z,\qquad
 \deg_{x,y}R_z\le N,\quad \deg_{x,y}U_z\le N+d+h
-\tag{1144}
+\qquad\text{(1144)}
 $$
 
 is consistent for infinitely many $z=t$, hence over $\mathbb C(z)$ by ranks. Substitute $z=P$ and use $DP=0$. The zero right side $H=0$ is immediate.
@@ -115,10 +115,10 @@ is consistent for infinitely many $z=t$, hence over $\mathbb C(z)$ by ranks. Sub
 
 $$
 R(c,y_j)-R(c,y_i),\qquad P(c,y_i)=P(c,y_j)=t.
-\tag{1145}
+\qquad\text{(1145)}
 $$
 
-Thus it is algebraic and every ordered pair occurs. At a finite value $\alpha$ the negative powers of $P-\alpha$ in $R$ have constant coefficients on each connected component of the fiber. To see this, multiply by the largest pole power. The restriction is killed by $D$, hence constant on each irreducible component and equal at intersections. Subtract that term separately on each connected component and repeat, using reducedness of the fiber. Each irreducible factor of $P-\alpha$ has positive $y$-degree with constant leading coefficient, so the line meets every component. Even at a tangency, substitution in the regular part introduces no negative powers. The maximum of zero and the pole orders of (1145) above $\alpha$, normalized by $\operatorname{ord}(t-\alpha)=1$, is therefore the integer measuring differences of principal parts on the components. Exactly those differences must be cleared to leave a polynomial primitive after subtraction of a function of $P$. This proves (1143), since integrality of an algebraic function is equivalent to absence of finite poles on all branches. For transcendental $I_H$ neither condition holds for nonzero $A$.
+Thus it is algebraic and every ordered pair occurs. At a finite value $\alpha$ the negative powers of $P-\alpha$ in $R$ have constant coefficients on each connected component of the fiber. To see this, multiply by the largest pole power. The restriction is killed by $D$, hence constant on each irreducible component and equal at intersections. Subtract that term separately on each connected component and repeat, using reducedness of the fiber. Each irreducible factor of $P-\alpha$ has positive $y$-degree with constant leading coefficient, so the line meets every component. Even at a tangency, substitution in the regular part introduces no negative powers. The maximum of zero and the pole orders of (1145) above $\alpha$, normalized by $\mathop{\mathrm{ord}}\nolimits(t-\alpha)=1$, is therefore the integer measuring differences of principal parts on the components. Exactly those differences must be cleared to leave a polynomial primitive after subtraction of a function of $P$. This proves (1143), since integrality of an algebraic function is equivalent to absence of finite poles on all branches. For transcendental $I_H$ neither condition holds for nonzero $A$.
 
 Compare [Bonnet, Proposition 1.2](exactness.md#bonnetrel), and [Bustinduy, Giraldo and Muciño-Raymundo, Theorem 1](exactness.md#bgrmates), for tests using periods. [Gavrilov and Pakovich, Theorem 4.1](#gavpak), relate rationality of a closed-cycle integral on a hyperelliptic family to constancy of certain zero-dimensional integrals. The role of (1139) here is to recover **every** period from the two endpoints.
 
@@ -129,7 +129,7 @@ Compare [Bonnet, Proposition 1.2](exactness.md#bonnetrel), and [Bustinduy, Giral
 $$
 I_H=0\quad\Longleftrightarrow\quad
 H=D((x-c)R),\qquad R\in\mathbb C[x,y].
-\tag{1146}
+\qquad\text{(1146)}
 $$
 
 Indeed (1143) first gives $H=DQ$ with $Q$ polynomial. As $Q(c,y_i)$ is independent of $i$, division of $Q(c,y)$ by $P(c,y)-t$ leaves a remainder in $\mathbb C[t]$. Subtract its value at $P$ to make $Q$ divisible by $x-c$. The converse follows by evaluating at the endpoints.

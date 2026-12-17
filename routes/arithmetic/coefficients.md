@@ -18,8 +18,8 @@ $$
 Use columns indexed by monomials $L=x^i y^j$ of degree at most $d-2$. Put
 
 $$
-M=\min\lbrace m\ge1:\operatorname{rank}([s^n]I_L)_{1\le n\le m,\thinspace L}=d(d-1)/2\rbrace.
-\tag{1147}
+M=\min\lbrace m\ge1:\mathop{\mathrm{rank}}\nolimits([s^n]I_L)_{1\le n\le m,\thinspace L}=d(d-1)/2\rbrace.
+\qquad\text{(1147)}
 $$
 
 The [kernel calculation](../polynomials/paths.md#what-the-integral-forgets) proves finiteness, since the column series are linearly independent. The first full rank occurs at an odd order. Implicit power series inversion and linear algebra compute $M$.
@@ -52,7 +52,7 @@ In independent variables $x',y'$ set, for $0\le r<p$,
 $$
 H_r(x',y')=\sum_{i,j\ge0}
 \big([x^{pi+p-1}y^{pj+p-1}]\bar T^{p-1-r}\bar H\big)(x')^i(y')^j .
-\tag{1148}
+\qquad\text{(1148)}
 $$
 
 For each nonzero $H_r$, we have $p\deg H_r\le(d-2)(p-1)+h$, so $\deg H_r\le d-2$. Vanishing of all $H_r$ is equivalent to condition 3. Here are the field details, which allow critical points.
@@ -67,7 +67,7 @@ Take the coordinates with coefficients raised to the $p$-th power, identifying $
 
 $$
 [(T')^\ell(u')^j]w'_{H_r}=\bar w_{r+p\ell,\thinspace p(j+1)-1}.
-\tag{1149}
+\qquad\text{(1149)}
 $$
 
 Indeed apply the operation to $\bar T^{p-1-r}\bar H\thinspace dx\wedge dy$ in both coordinate systems. In each variable retain exponents congruent to $p-1$, subtract $p-1$ and divide by $p$. For coordinate independence, in top continuous de Rham cohomology all other monomials integrate in some variable, and these retained ones cannot occur in a derivative. The inverse is the exterior product of $df'\mapsto[f^{p-1}df]$, with $f'$ the coefficient twist and functions acting by $p$-th powers. The product rule follows by expansion. The discrepancy for addition is the differential, up to sign, of the reduction of the integral polynomial $((a+b)^p-a^p-b^p)/p$. This proves naturality by passage to series.
@@ -76,7 +76,7 @@ For odd $1\le n<p$ and $N=2r+pn<p^2$ we obtain
 
 $$
 \overline{p[s^N] I_H}=[S^n]I'_{H_r}(S).
-\tag{1150}
+\qquad\text{(1150)}
 $$
 
 Only terms with $2b+1=p(2j+1)$ can survive on the left. Then $a=r+p\ell$ and $n=2\ell+2j+1$, giving the identity by (1149). Conversely each odd $N<p^2$ fixes $r$ by $2r\equiv N\bmod p$. If $n<1$ the reduced product is zero.
@@ -97,7 +97,7 @@ By [Theorem 408 and (1144)](../polynomials/paths.md#algebraicity-and-finite-pole
 For the converse use Theorem 410. Fix any $a\in K$ in the good open set of the pencil. The smooth geometrically integral curve $C_a$ retains these properties away from finitely many places depending on $a$. We need local exactness on its reduction, despite possible poles of a field solution. On the open set where $\bar P_x$ is a unit take $u_0=y$, and use $x$ on the analogous open set for $\bar P_y$. In the corresponding localized plane ring $A$ we have
 
 $$
-A=\bigoplus_{0\le j<p}A^p[\bar P]u_0^j ,
+A=\bigoplus_{0\le j\lt p}A^p[\bar P]u_0^j ,
 \qquad \bar D u_0\in A^\ast .
 $$
 

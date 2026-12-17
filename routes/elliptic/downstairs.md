@@ -14,14 +14,14 @@ Choose determinant-one linear target coordinates $U,V$ making $U$ finite on the 
 
 $$
 \mathcal V=\lbrace|V|>C(1+|U|)^D\rbrace
-\tag{1299}
+\qquad\text{(1299)}
 $$
 
 misses $\Gamma$. By contracting $U$ to zero its fundamental group is infinite cyclic. Let $b$ be the order of the permutation of the $n$ sheets around a positive $V$ loop. Choose an integer $k>D$, $k\ge2$, divisible by $b$, and take
 
 $$
 u=U+\alpha,\qquad w=V-U^k+\delta .
-\tag{1300}
+\qquad\text{(1300)}
 $$
 
 Along each end of $\Gamma$, the pole of $U^k$ dominates that of $V$, and $w^2$ then dominates $u^3$. Thus $e$ is finite on $\Gamma$. General translations give transversality and avoidance of the nodes by the proof of [Lemma 459](recovery.md#why-a-general-target-change-suffices). The set $\Gamma$ remains closed in $\mathcal E$ away from $O$. Along $O$, $U$ has pole order two and $V=w+U^k-\delta$ has pole order $2k$. A small positive meridian lies in $\mathcal V$ and represents $-2k$ times the generator, so its permutation is trivial. In [(1276)](recovery.md#why-a-general-target-change-suffices) all indices are one. The sections split over the affine $c$-line. The same proof includes $\Gamma=\varnothing$, with $b=1$.
@@ -33,7 +33,7 @@ Take a positive integer $m$ and a Laurent polynomial $\theta$. Put
 $$
 X=x^{-m},\qquad Y=\theta(x)-x^{m+1}y/m,\qquad
 dX\wedge dY=dx\wedge dy .
-\tag{1301}
+\qquad\text{(1301)}
 $$
 
 It is a cyclic cover of degree $m$ between the two cylinders. To test whether $H\in\mathbb C[x,y]$ descends to a polynomial $G(X,Y)$ substitute $y=mx^{-m-1}(\theta(x)-Y)$. All powers of $x$ must lie in $0,-m,-2m,\ldots$.
@@ -62,7 +62,7 @@ The differential is nonzero at $p$, contributing one to the fiber over $O$. The 
 
 $$
 e(P,Q)=H,\qquad J(H,P)=32Q,\qquad J(P,Q)=1 .
-\tag{1302}
+\qquad\text{(1302)}
 $$
 
 [Vertical poles are impossible](recovery.md#descent-and-the-last-possible-poles). The only possible affine horizontal pole is $x=0$.
@@ -71,7 +71,7 @@ The group of (1301) fixes $Y$ and multiplies $x$ by roots of unity. Since it pre
 
 $$
 \mathbb C[x,x^{-1},Y]^{\mu_m}=\mathbb C[X,X^{-1},Y] .
-\tag{1303}
+\qquad\text{(1303)}
 $$
 
 Call them $P_1,Q_1$ in the new coordinates. Then $J_{X,Y}(P_1,Q_1)=1$ and $G=e(P_1,Q_1)$.
@@ -88,7 +88,7 @@ Normalize $Z$ after adjoining $x^m=1/X$. The valuation at $X=0$ gives degree $m$
 
 $$
 dP_1\wedge dQ_1=dX\wedge dY=-m x^{-m-1}dx\wedge dv .
-\tag{1304}
+\qquad\text{(1304)}
 $$
 
 Its boundary is finite over $c$. Above zero and one, and along the sections over $O$, the divisor of $X$ locally consists of one smooth curve with multiplicity wherever it meets this boundary downstairs. Indeed the new line is disjoint from the old boundary, and the other curves are disjoint there by [(1276)](recovery.md#why-a-general-target-change-suffices) and transversality. Taking roots of units reduces normalization locally to $x^m=t^j$ at a pole of order $j$ or $x^{-m}=t$ at the new line. In the first case there are $\gcd(m,j)$ sheets of transverse index $m/\gcd(m,j)$, in the second one sheet. The reduced inverse boundaries still give local sections. Over $O$ they split globally. At the chosen section $j=m$, so the cover is unramified and $x$ vanishes simply. All preimages of the nodes lie in the cylinder.

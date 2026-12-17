@@ -38,7 +38,7 @@ r&=2,\quad A=4,\quad T=4d+1,\quad d\ge1,\\
 L&=k=5d+1,\quad D=2L-1,\quad
 u=d/T=(L-1)/(4L+1).
 \end{aligned}
-\tag{933}
+\qquad\text{(933)}
 $$
 
 Translate $s$ by an affine function of $t$ to give the roots of $G$ sum zero. In these coordinates
@@ -61,7 +61,7 @@ $$
 \rho_3&=\frac{2L}{3}u(1-u)[v^3]_+
 +2Lu^2[v[v^2]_-]_+ .
 \end{aligned}
-\tag{934}
+\qquad\text{(934)}
 $$
 
 Indeed the two groups of roots of $G$ from [Q0063](../../cases/Q0063.md) consist of $d$ roots $-v+O(t^{-4})$ and $T$ roots of mean $uv+O(t^{-4})$ with deviations $\delta_i=o(1)$. The sum of squares of the roots, counting each root twice, equals $-2\rho_2$. Hence $\sum\delta_i^2=-Lu[v^2]_-+O(t^{-3})$. For the cubes the negative powers of $v^2$ now contribute through $6uv\sum\delta_i^2$. The sum of the cubes equals $-3\rho_3$ and $\sum\delta_i^3=o(1)$, proving the second formula.
@@ -74,7 +74,7 @@ H^2Y''+\Xi Y'-\nu Y&=O(t^{-4}),\\
 -8\mathcal D^3Y+(E_4-G_4')Y+2(L-1)G_4Y'&=O(t^{-4}),\\
 \nu&=\Xi'/D-2t^2/L-2\rho_2/(DL^2).
 \end{aligned}
-\tag{935}
+\qquad\text{(935)}
 $$
 
 The coefficient $E_4$ is
@@ -103,7 +103,7 @@ Write $Y=t^4\sum_{n\ge0}s_n t^{-n}$ with $s_0=1$. Retain
 $$
 \mathbf y=(s_1,s_2,h_0,s_3),\qquad
 \text{weights }(1,2,2,3).
-\tag{936}
+\qquad\text{(936)}
 $$
 
 Only the terms of $v$ down to $t^{-2}$ enter (934), so both $\rho_i$ are known in these variables. Equating coefficients of $t^{6-n}$ in the first line of (935) determines the following data in order.
@@ -117,7 +117,7 @@ Let $F$ denote the left side of the second line of (935). Use its coefficient at
 $$
 [t^{7-n}]F=0\quad(5\le n\le10),\qquad
 \sum_{i=0}^9s_i s_{9-i}=0 .
-\tag{938}
+\qquad\text{(938)}
 $$
 
 The last tests the coefficient at $t^{-1}$ of $Y^2$. Giving $t$ weight one makes $s_n$ and both solved coefficients indexed by $n$ homogeneous of weight $n$. The seven weights in order are $5,6,7,8,9,10,9$.
@@ -128,11 +128,11 @@ The last tests the coefficient at $t^{-1}$ of $Y^2$. Giving $t$ weight one makes
 
 $$
 \begin{aligned}
-\ker M&=\operatorname{span}\lbrace V_{12}(\mathbf b),
+\ker M&=\mathop{\mathrm{span}}\nolimits\lbrace V_{12}(\mathbf b),
 (\partial_{h_0}V_{12})(\mathbf b)\rbrace,\\
 (s_0,\ldots,s_{10})(\mathbf b)&=(1,4,6,4,1,0,\ldots,0).
 \end{aligned}
-\tag{939}
+\qquad\text{(939)}
 $$
 
 Run [the exact calculation](../../tools/check_ruling.py) with [these dependencies](../../CONTRIBUTING.md). Here is what to check when reproducing it.

@@ -10,7 +10,7 @@ Write $A_n(k)$ for the Weyl algebra on $n$ pairs of generators $x_i,\partial_i$,
 | --- | --- | --- |
 | Poisson maps on one pair | Equivalent after normalizing the determinant | The bracket on a plane is a Jacobian up to sign |
 | Endomorphisms of $A_1$ | JC(2) implies $\mathrm{DC}(1)$ | The center after reduction has two variables |
-| Endomorphisms of $\operatorname{Mat}_2(A_1)$ | JC(2) implies invertibility according to Kanel-Belov and Fedorov | The converse has additional hypotheses on lifting or boundedness |
+| Endomorphisms of $\mathop{\mathrm{Mat}}\nolimits_2(A_1)$ | JC(2) implies invertibility according to Kanel-Belov and Fedorov | The converse has additional hypotheses on lifting or boundedness |
 | Endomorphisms of $A_2$ | A plane Keller counterexample would extend to one | Recovering a plane pair requires restrictions on the images of the generators |
 | Poisson maps on two pairs | Four polynomial variables | There is an explicit noninvertible example |
 
@@ -54,7 +54,7 @@ There is also a differential-field version. Form the matrix $W$ with first row $
 
 ## Why a matrix algebra occurs
 
-[Kanel-Belov and Fedorov, Conjecture 1.2 and Theorem 2.3](#kbf) consider the assertion $\mathrm{DC}'(1)$ that every homomorphism from $A_1$ into a complex **domain Morita equivalent to $A_1$** is an isomorphism. Morita equivalence means equivalence of module categories. They identify this assertion with invertibility of all endomorphisms of $\operatorname{Mat}_r(A_1)$ for any **fixed** $r\ge2$. The image of the first diagonal matrix unit cuts out a corner algebra, the endomorphism ring of a projective module of rank one. The converse uses that matrices of size at least two over the new domain recover matrices over the old one.
+[Kanel-Belov and Fedorov, Conjecture 1.2 and Theorem 2.3](#kbf) consider the assertion $\mathrm{DC}'(1)$ that every homomorphism from $A_1$ into a complex **domain Morita equivalent to $A_1$** is an isomorphism. Morita equivalence means equivalence of module categories. They identify this assertion with invertibility of all endomorphisms of $\mathop{\mathrm{Mat}}\nolimits_r(A_1)$ for any **fixed** $r\ge2$. The image of the first diagonal matrix unit cuts out a corner algebra, the endomorphism ring of a projective module of rank one. The converse uses that matrices of size at least two over the new domain recover matrices over the old one.
 
 Their Theorem 1.6 has two directions with different hypotheses.
 
@@ -62,7 +62,7 @@ Their Theorem 1.6 has two directions with different hypotheses.
 2. **Assuming Conjecture 1.5**, $\mathrm{DC}'(1)$ implies JC(2). Regard the graph of a plane Keller map of determinant one as a Lagrangian in $T^\ast\mathbb A^2$ via $(x,y,x',y')\mapsto(x,x';y,-y')$. The assumption provides a holonomic module whose reductions on a dense open arithmetic base have the prescribed Frobenius-twisted graph as support, with normalized multiplicity one. In (11) this normalization divides the generic length by $p^2$ for this base dimension. Proposition 3.8 makes the lift a projective generator of rank one on the left. The right action gives
 
 $$
-A_1\longrightarrow\operatorname{End}_{A_1}(M)^{\mathrm{op}}.
+A_1\longrightarrow\mathop{\mathrm{End}}\nolimits_{A_1}(M)^{\mathrm{op}}.
 $$
 
 By the generalized assertion this is an isomorphism. The bimodule is invertible. Lemma 4.2 returns to the commutative graph and gives the inverse. Proposition 3.11 proves uniqueness of the lift **if it exists**. Theorem 1.4 supplies obstructions to a broader lifting conjecture, including the graph of the four-dimensional example below. It does not answer Conjecture 1.5 for the plane.
@@ -70,12 +70,12 @@ By the generalized assertion this is an isomorphism. The bimodule is invertible.
 There is a second, numerical hypothesis. In Conjecture 1.9, for each $d$ the authors ask for a bound $N(d)$ on the Berest–Wilson invariant of the splitting module $M_{f,k}$ for **all** finite fields $k$ of characteristic $p>d$ and **all** plane maps $f$ with Jacobian one and degree at most $d$. In their (6), realize the rank-one module as an ideal $I$ of the first Weyl algebra, take its associated graded ideal for the Bernstein filtration, then divide out the common polynomial factor $g$. The number to bound is
 
 $$
-\nu=\dim_k k[\xi,\eta]\big/\big(g^{-1}\operatorname{gr}I\big).
+\nu=\dim_k k[\xi,\eta]\big/\big(g^{-1}\mathop{\mathrm{gr}}\nolimits I\big).
 $$
 
 Finiteness for each ideal leaves open uniformity in the prime and the map. Theorem 1.8 and §5.4 use arithmetic realizations of families to obtain the conditional converse in Corollary 1.10. This gives a concrete quantity to compare with the degree controls in [Q0078](../../cases/Q0078.md) and [Q0116](../../cases/Q0116.md). Neither project calculation bounds this invariant.
 
-[Zheglov, Theorem 1.1](#zheglov) claims $\mathrm{DC}(1)$. We have not verified that proof. Even taking the statement as an input gives neither the generalized matrix assertion nor the missing existence statement. Also, the matrix size in $\operatorname{Mat}_2(A_1)$ adds no new position variable. Replacing this algebra by $A_2$ would erase the distinction in the table.
+[Zheglov, Theorem 1.1](#zheglov) claims $\mathrm{DC}(1)$. We have not verified that proof. Even taking the statement as an input gives neither the generalized matrix assertion nor the missing existence statement. Also, the matrix size in $\mathop{\mathrm{Mat}}\nolimits_2(A_1)$ adds no new position variable. Replacing this algebra by $A_2$ would erase the distinction in the table.
 
 ## Two exact comparisons in four generators
 

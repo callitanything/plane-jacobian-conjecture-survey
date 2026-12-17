@@ -9,8 +9,8 @@ A resultant of two level equations can count preimages of a plane map, while a r
 For complex polynomials $f,g$ of positive degree in each variable, assume that the leading coefficient in each variable is a nonzero constant. [Sakkalis, Theorem 1](#sakkalis) uses **independent** $u,v$ and the two resultants
 
 $$
-A(x,u,v)=\operatorname{Res}_y(f-u,g-v),\qquad
-B(y,u,v)=\operatorname{Res}_x(f-u,g-v).
+A(x,u,v)=\mathop{\mathrm{Res}}\nolimits_y(f-u,g-v),\qquad
+B(y,u,v)=\mathop{\mathrm{Res}}\nolimits_x(f-u,g-v).
 $$
 
 The conditions $\deg_x A=0$, $\deg_y B=0$, algebraic dependence of $f,g$ and $J(f,g)\equiv0$ are equivalent. A common root of the specialized polynomials represents a point of the indicated level since leading coefficients survive specialization. Dropping this last property allows spurious factors. For $xy+1,xy+2$ the Jacobian vanishes identically, while the eliminated equations retain factors $x$ and $y$ respectively. In the opposite direction the linear resultants and inverse formula of §4, Lemma 2 and Proposition 1 assume bijectivity. This matters when the goal is to deduce bijectivity.
@@ -18,7 +18,7 @@ The conditions $\deg_x A=0$, $\deg_y B=0$, algebraic dependence of $f,g$ and $J(
 **A qualification to Theorem 2 on p. 478.** With $h$ irreducible in place of $g$, under the same positivity and leading coefficient assumptions, write
 
 $$
-p(y,u)=\operatorname{Res}_x(f-u,h)=\sum_{j=0}^{\lambda} p_j(u)y^j,
+p(y,u)=\mathop{\mathrm{Res}}\nolimits_x(f-u,h)=\sum_{j=0}^{\lambda} p_j(u)y^j,
 \qquad q=\deg_x h.
 $$
 
@@ -53,8 +53,8 @@ $$
 Put $r=H-L$, $N=[\mathbb C(t,Y):\mathbb C(p,q)]$. The project bound is
 
 $$
-k=\deg_t\operatorname{Res}_Y(p_Y,q_Y)\le H(BD-1).
-\tag{182}
+k=\deg_t\mathop{\mathrm{Res}}\nolimits_Y(p_Y,q_Y)\le H(BD-1).
+\qquad\text{(182)}
 $$
 
 Equality would give integers $H,r$ and a counterexample of geometric degree at most $N/r$. If $\ell$ is a monomial there is a direct reconstruction of degree $N/r$. Conversely any counterexample yields equality with $\ell=t^{HB}$, even with $L\ge2$. Thus the conjecture asks for **strict** inequality throughout this class. This is a reduction. Neither a sharp example nor a proof of strictness is known here.
@@ -74,14 +74,14 @@ $$
 The first component is monic and centered in $W$. Scaling the variable in the resultant contributes exponent $(B-1)(D-1)$ and scaling the derivatives contributes $(D-1)+(B-1)$. Hence
 
 $$
-v\operatorname{Res}_W(P_W,Q_W)=H(BD-1)-k.
+v\mathop{\mathrm{Res}}\nolimits_W(P_W,Q_W)=H(BD-1)-k.
 $$
 
 The valuation calculation in Lemma 87 proceeds as follows. For a transcendental $z$ take the roots $W_i$ of $P=z$. Group them by equal pairs
 
 $$
 w_i=v(\partial_z W_i),\qquad
-\phi_i=[W_i]_{<w_i},\qquad I=(\phi_i,w_i).
+\phi_i=[W_i]_{\lt w_i},\qquad I=(\phi_i,w_i).
 $$
 
 The truncation keeps terms of strictly smaller order. Write $n$ for the number of groups and $m_I$ for the size of $I$. The first coefficient depending on $z$ occurs at $w_i$ and is transcendental over $\mathbb C$. Thus after $W=\phi_I+s^{w_I}Z$ the first polynomial $P_I$ has regular coefficients. Otherwise a negative leading term would survive substitution. Its specialization $F_I$ is nonconstant. The simple roots of $F_I=z$ lift uniquely, giving exactly the group, so $\deg F_I=m_I$. Roots in different groups have contact strictly smaller than the two corresponding $w_i$.
@@ -102,15 +102,15 @@ has order $r-1+w_i>-1$. Hence $Q(s,W_i)$ has no pole. The transcendental coeffic
 
 In group $I$ the derivative $P_{I,Z}$ has $m_I-1$ bounded roots with multiplicity, by reduction to $F_I'$. Let $\nu_I$ be the sum of the orders of $Q_{I,Z}$ at those roots. It is nonnegative. The remaining $n-1$ roots $C_j$ of $P_W$ lie outside all these disjoint groups. There $P(s,C_j)$ has a pole of order $d_j>0$. Indeed, for the closest $W_i$ put $h=v(C_j-W_i)<w_i$. Replacing $w_i$ by $h$ in the sum above gives the order at $C_j$, strictly negative. A cancellation raising another contact above $h$ would contradict maximality.
 
-Compute $\operatorname{Res} _ W(P-z,P_W)$ from either side. The order at $W_i$ of $P_W$ is $-w_i$, while the bounded critical values minus $z$ have order zero. Therefore $\sum_jd_j=\sum_I m_I w_I$. At the other critical points $C_j$ we have $v(P_s)=-d_j-1$ by differentiation, so $v(Q_W)=r+d_j$ by the Jacobian equation. In a group, $Q _ W=s^{-w _ I}Q _ {I,Z}$. Adding the contributions gives
+Compute $\mathop{\mathrm{Res}}\nolimits _ W(P-z,P_W)$ from either side. The order at $W_i$ of $P_W$ is $-w_i$, while the bounded critical values minus $z$ have order zero. Therefore $\sum_jd_j=\sum_I m_I w_I$. At the other critical points $C_j$ we have $v(P_s)=-d_j-1$ by differentiation, so $v(Q_W)=r+d_j$ by the Jacobian equation. In a group, $Q _ W=s^{-w _ I}Q _ {I,Z}$. Adding the contributions gives
 
 $$
 \begin{aligned}
-v\operatorname{Res}_W(P_W,Q_W)
+v\mathop{\mathrm{Res}}\nolimits_W(P_W,Q_W)
 &=\sum_j(r+d_j)+\sum_I\big(\nu_I-(m_I-1)w_I\big)\\
 &=(n-1)r+\sum_I(w_I+\nu_I).
 \end{aligned}
-\tag{184}
+\qquad\text{(184)}
 $$
 
 In particular the valuation is zero precisely when $P,Q$ are regular and their specialized $W$ derivatives are coprime. One direction uses $n=1$ and centering. For the other, $P_W$ has unit leading coefficient even when the degree of $Q_W$ drops. Integrality of $k=H(BD-1)$ now forces $B\mid\deg_t\ell$ since $\gcd(B,BD-1)=1$.
@@ -134,7 +134,7 @@ Why must this map be noninvertible? In fact even for general $\ell$ under equali
 
 $$
 \mathbb C(t)\cap\mathbb C(p,q)=\mathbb C.
-\tag{188}
+\qquad\text{(188)}
 $$
 
 A ratio $A_1(p,q)/A_2(p,q)$ with coprime target polynomials can have common divisors after substitution only on $t=0$. Any such curve maps into the finite intersection $A_1=A_2=0$, so the Jacobian vanishes there. If the reduced ratio depends only on $t$, both original polynomials after substitution depend only on $t$. A nonconstant one would have a pole at infinity, impossible since one can set $W=0$ in the regular pair. An inverse for $\mathcal F$ would put $t^{-r}$ in this intersection. The field extension from $(s^r,W)$ to $(t,Y)$ has degree $r$, giving the claimed $N/r$.
@@ -159,7 +159,7 @@ The regular series at infinity can now have poles or branching elsewhere. Here i
 
 $$
 (R,S)(f(t),Z)=(p,q)\left(t,\psi(t)+\frac{f'(t)}{t^{L-1}}Z\right)
-\tag{187}
+\qquad\text{(187)}
 $$
 
 The right side is constant along the general fiber coefficient by coefficient and descends to a rational pair, polynomial in $Z$, with Jacobian $c$ and geometric degree $N/d>1$ by (188).
