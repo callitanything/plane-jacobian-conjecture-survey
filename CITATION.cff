@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the section or case you used and the commit you read. Cite the original source for a result from the literature."
+title: "The plane Jacobian conjecture"
+authors:
+  - name: "callitanything"
+version: "2026-12-17"
+repository-code: "https://github.com/callitanything/plane-jacobian-conjecture-survey"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - Jacobian conjecture
+  - Keller maps
+  - polynomial automorphisms
+  - affine algebraic geometry
+preferred-citation:
+  type: report
+  title: "The plane Jacobian conjecture"
+  authors:
+    - name: "callitanything"
+  year: 2026
+  version: "2026-12-17"
+  url: "https://github.com/callitanything/plane-jacobian-conjecture-survey"
+  license: CC-BY-4.0
