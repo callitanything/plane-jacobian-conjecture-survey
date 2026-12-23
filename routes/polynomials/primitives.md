@@ -1,6 +1,6 @@
 # How large a mate must one search for?
 
-[Survey](../../README.md) · [Polynomials on the plane](../README.md#polynomials-on-the-plane) · [Notation](../../guides/README.md) · [Sources](#sources)
+[Survey](../../README.md) · [Polynomials on the plane](../README.md#polynomials-on-the-plane) · [Notation](../../guides/README.md) · [Evidence](../../guides/README.md#how-to-weigh-the-evidence) · [Sources](#sources)
 
 Fix $P,H\in\mathbb C[X,Y]$ with $P$ nonconstant and $H\ne0$. We seek $Q$ with
 
@@ -88,7 +88,7 @@ A pole divisor $f=0$ of a rational primitive $R$ must be vertical. At a pole of 
 
 Put $s=P-\alpha$. On one connected component of the fiber take the largest pole order $k$ along its irreducible components. If $k>0$, then $s^kR$ is regular near this component and $L(s^kR)=s^k H$. Thus it is constant on each irreducible piece since $L$ is generically a nonzero tangent vector there. Intersections force the same constant $c$ throughout the component. Subtracting $c/s^k$ lowers the order by reducedness. Iteration gives a principal part in $s$ on each connected component.
 
-Only differences of these principal parts matter. A common part can be subtracted as a rational function of $P$. Conversely a polynomial primitive differs from $R$ by just such a function. Thus the exponent of $z-\alpha$ in the monic generator of $\mathfrak a_H$ is the greatest pole order of any difference there, zero when all agree. To realize arbitrary differences, group the factors of $P-\alpha$ by connected component. Their powers generate pairwise comaximal ideals. Write $f_i$ for the factor belonging to component $i$ and take $k$ at least as large as every requested pole order. Prescribe the numerator modulo $f_i^k$ to equal $s^k$ times the chosen principal part and apply the Chinese remainder theorem. Divide by $s^k$. Its derivative by $L$ is regular because the principal parts have zero derivative. This gives the description in [Q0028](../../cases/Q0028.md), Lemma 105. For the successive quotients in the submersion case compare [Bonnet and Dimca, Proposition 11 and Lemma 12](exactness.md#bonnetdimca).
+Only differences of these principal parts matter. A common part can be subtracted as a rational function of $P$. Conversely a polynomial primitive differs from $R$ by just such a function. Multiplying $R$ by $a(P)$ multiplies the differences by $a(P)$ modulo regular terms. Thus the exponent of $z-\alpha$ in the monic generator of $\mathfrak a_H$ is the greatest pole order of any difference there, zero when all agree. One can prescribe arbitrary differences from a fixed component if $H$ may vary. Group the factors of $P-\alpha$ by connected component. Their powers generate pairwise comaximal ideals. Write $f_i$ for the factor belonging to component $i$ and take $k$ at least as large as every requested pole order. Prescribe the numerator modulo $f_i^k$ to equal $s^k$ times the chosen principal part and apply the Chinese remainder theorem. Divide by $s^k$. Its derivative by $L$ is regular because the principal parts have zero derivative. This gives the principal-part construction behind the [multiplier test](../../cases/Q0028.md). For a component of a noninvertible Keller map, a pole of a coordinate at infinity can force [zeros of such a multiplier](#a-right-side-that-no-output-coordinate-integrates). For the successive quotients in the submersion case compare [Bonnet and Dimca, Proposition 11 and Lemma 12](exactness.md#bonnetdimca).
 
 ## A single estimate at finite and infinite levels
 
@@ -200,6 +200,112 @@ $$
 The principal parts thus force $K-t-1=(m-2)(t+1)$ powers of $z$. This is a degree in the single variable $z$.
 
 The test decides a problem for one prescribed polynomial. To reach JC(2) by [Q0027](../../cases/Q0027.md) one still needs to rule out success for **every** critical-point-free $P$ with at least two distinct linear factors in its highest homogeneous part. For a counterexample it suffices to produce one such $P$ passing the polynomial test with $H=1$. Indeed the two factors give at least two points at infinity on the closure of a general level. A coordinate has only one, since a polynomial parametrization of its level by the affine line extends from the projective line with just one point added. The [rectangle reduction](newton.md#why-one-can-look-for-a-rectangle) supplies the required shape if a counterexample exists.
+
+## A right side that no output coordinate integrates
+
+**Project argument, checked.** Now let $J(P,Q)=1$ and suppose that $(P,Q)$ is **not** invertible. Then a power of one source coordinate has no polynomial primitive with respect to any output coordinate. The statements of this section that assume noninvertibility are empty if every plane Keller map is invertible.
+
+Put $A=\mathbb C[x,y]$ and $D_G=J(G,\cdot)$. Let $R$ be the pullback of any polynomial coordinate of the target and choose a complementary coordinate $S$ with $J(R,S)=1$. The quotient $V_R=A/D_R(A)$ is the module $M_R$ of [relative differentials](exactness.md#three-questions-about-the-same-module). A polynomial $h$ has a primitive when its class in $V_R$ is zero.
+
+**The leading term at a pole of a coordinate.** Consider the finite normalization of the target plane in $\mathbb C(x,y)$ and a boundary divisor on which $x$ has a pole of order $p>0$. Let $e$ be its ramification index. By [(1082) in Q0076](../../cases/Q0076.md) with the change for general $e$, there is a substitution
+
+$$
+x=t^{-p},\qquad y=B(t)+t^{p+e}v,\qquad J_{t,v}(x,y)=-pt^{e-1},
+$$
+
+with a Laurent polynomial $B$, after which $R,S$ are polynomials in $t,v$. Put $r(v)=R|_{t=0}$. The image of the divisor is not isomorphic to the affine line by [Chau, Theorem 4](../curves/fibers.md#chausimple), so $\deg r\ge2$. If $G\in A$ has first term $g_j(v)t^j$ with $j\lt0$, the chain rule gives
+
+$$
+D_RG=\frac jp\thinspace r'(v)g_j(v)\thinspace t^{j-e}+\cdots .
+$$
+
+If $G$ has no pole, $D_RG$ has order at least $1-e$. Thus the order $-e$ never occurs.
+
+**Consequence.** Let $f,a\in\mathbb C[T]$ be nonzero and $d=\deg f$. The product $a(R)f(x)$ has leading term a constant times $a(r(v))t^{-dp}$.
+
+* If $dp=e$, then $a(R)f(x)$ has no primitive for any $a$.
+* If $dp>e$ and $a(R)f(x)$ has a primitive, then $r'(v)$ divides $a(r(v))$. So $a$ vanishes at every critical value of $r$, and $f(x)$ itself has no primitive.
+* If $dp>e$ and some multiplier $a$ exists, then $R$ has a reducible fiber over every critical value $\lambda$ of $r$. On an irreducible fiber the primitive would be constant, and subtracting this constant and dividing by $R-\lambda$ would give the smaller multiplier $a(T)/(T-\lambda)$.
+
+**Independent powers.** First take a determinant-one linear change of the target so that $P$ is nonconstant on every boundary divisor. This excludes only finitely many directions and leaves the set of output coordinates unchanged. Then use the source coordinates of [Q0106](../../cases/Q0106.md), Theorem 635, and the [index](../finite-maps/trace.md#the-trace-of-one-power) $\iota\ge2$. The dependence classes of Theorem 637 are proper, so the polynomial $H(x)$ distinguishing them does not lie in $\mathbb C(P,Q)$. By [Q0107](../../cases/Q0107.md), Theorem 644 and Corollary 645, some boundary divisor has $p>0$ and $e\le\iota$. The largest exponent $d$ in a linear combination of the powers $x^d$, $d\ge\iota$, then satisfies $dp\ge e$. Hence the classes of all these powers are linearly independent over $\mathbb C$ in $V_R$, for every $R$. In particular $x^\iota$ has no primitive for any output coordinate. The independence is over $\mathbb C$ and is not claimed over $\mathbb C(R)$.
+
+**Repeated integration needs growing degree.** Division in (221) passes from one right side to the next by a derivative. One can try to go back. The operator $D_S$ is bijective on $V_R$ with inverse
+
+$$
+[h]\longmapsto-\left[R_x\int_0^xh(t,y)\thinspace dt\right].
+$$
+
+Surjectivity follows from $\partial_xg=D_R(S_xg)-D_S(R_xg)$, an identity obtained by expanding and using $\partial_xJ(R,S)=0$. Injectivity is the case of [two directions](#several-directions) below. Put $B=\mathbb C[R,S]$ and $N=A/B$ as a vector space. Since $D_R(B)=B$, we have $V_R=N/D_R N$. Apply the flatness assertion in [Q0114](../../cases/Q0114.md) to $(R,S)$. Setting $D_R=0$ by base change gives a flat, hence torsion-free, module over $\mathbb C[D_S]$. A dependence between successive inverse images of a nonzero class would give polynomial torsion after applying a power of $D_S$. Let $k=\deg R\ge2$. Suppose the first $n+1$ classes, starting with $[h]\ne0$, have representatives of degree at most $M$ and $M_0=M-k+2\ge0$. From the dimension of the polynomials of degree at most $M$ subtract the dimension of $D_R(A_{\le M_0})$. This image lies in $A_{\le M}$ and the kernel of $D_R$ on $A_{\le M_0}$ is spanned by $1,R,\ldots,R^{\lfloor M_0/k\rfloor}$. Hence
+
+$$
+n+1\le\binom{M+2}2-\binom{M_0+2}2+\left\lfloor\frac{M_0}k\right\rfloor+1 .
+$$
+
+The right side is linear in $M$ with slope $k-2+1/k$, up to a bounded error. So $M$ grows at least linearly in $n$, and no fixed degree suffices for all the steps. This part holds for every pair with $J(R,S)=1$. For an automorphism $V_R=0$ and it says nothing.
+
+These statements exclude particular primitives of a hypothetical noninvertible map. They give no reason why a primitive should exist, and therefore no contradiction.
+
+### Several directions
+
+The next statement holds for every Keller pair, invertible or not. For pairwise distinct directions $R_i=a_iP+b_iQ$ with derivations $D_i=D_{R_i}$,
+
+$$
+\bigcap_{i=1}^nD_i(A)=D_1\cdots D_n(A).
+$$
+
+For two directions let $D_1u=D_2v$. The one-form with values $v,u$ on $D_1,D_2$ is closed because the derivations commute. A closed polynomial one-form on the plane is exact, so $u=D_2w$ and $v=D_1w$. Thus each $D_i$ with $i\lt n$ acts injectively on $A/D_n(A)$. So does their product. This proves the formula by induction.
+
+**Infinitely many directions.** Over any infinite set of directions the intersection is $B=\mathbb C[P,Q]$. Each $D_R$ maps $B$ onto $B$ and has kernel $\mathbb C[R]$ on $A$. Indeed, if $D_R g=0$ then $dg=f\thinspace dR$ with $f$ polynomial since $dR,dS$ form a basis. Now $D_R f=0$ and, unless $g$ is constant, $\deg f\lt\deg g$. Induction and integration in $R$ suffice. It follows that $D_R$ acts injectively on $N=A/B$.
+
+Fix a nonzero $h$ of degree $t$ in the intersection. For each solvable direction there is **at least one solution of bounded degree**. For $k=\deg R\ge2$, [Q0027](../../cases/Q0027.md), Theorem 98, gives the bound $k(k-1)(t+1)-k+1$ after a linear change of variables and rescaling to make $R$ monic. For $k=1$ integration gives $t+1$. Take the maximum over $1\le k\le\max(\deg P,\deg Q)$ and let $U\subset N$ be the image of all polynomials up to this degree.
+
+The matrix of $D_P+\lambda D_Q$ from $U$ into $D_P U+D_Q U+\mathbb C\cdot[h]$ has full column rank for every $\lambda$. Augment it by that class. The minors one size larger than the column rank vanish for infinitely many $\lambda$, hence identically. The unique solution in $U$ is regular at every finite $\lambda$ by solving with a nonvanishing maximal minor. In the chart $\mu=1/\lambda$ the equation becomes
+
+$$
+(\mu D_P+D_Q)u=\mu[h].
+$$
+
+The same rank argument gives a regular solution with $u(0)=0$ in this chart. A regular vector-valued function on the projective line is constant, so $[h]=0$ as claimed.
+
+### Two tests away from the plane
+
+On the plane $D_S$ is bijective on $V_R$, so $A=D_R(A)+D_S^n(A)$ for every $n\ge1$. How much does membership in these sums tell us about an individual primitive? Consider an étale map $(P,Q)$ from a smooth affine surface $X$ to the plane. Write $A=\mathcal O(X)$ and take linear coordinates $R,S$ in $P,Q$ with determinant one. The lifts $D_R,D_S$ of $\partial_S,-\partial_R$ commute, and $\omega=dP\wedge dQ=dR\wedge dS$ is nowhere zero. Then
+
+$$
+h\in D_R(A)+D_S^n(A)
+\quad\Longleftrightarrow\quad
+R^jh\omega\text{ is exact on }X\quad(0\le j\lt n).
+$$
+
+Indeed, $W=D_R(A)+D_S(A)$ consists of the coefficients of exact two-forms in the basis $\omega$, by differentiating one-forms in $dR,dS$. For $h=D_R u+D_S v$ and $j\ge1$, the product rule gives $R^jh\equiv jR^{j-1}v$ modulo $W$. Apply induction to $v$ and use commutativity.
+
+**A cubic.** Restrict $(P,z)\mapsto(P,Q)=(P,z^3+Pz)$ to $c=P+3z^2\ne0$. For $x=1/c$, $y=-c^3z$ one has $dx\wedge dy=c\thinspace dP\wedge dz=\omega$. Here $A=\mathbb C[c,c^{-1},z]$, so every regular two-form is exact by integration in $z$. The test holds for every $n$, even for $h=x^2$. Yet its trace is $6P/(4P^3+27Q^2)$. Indeed, over the three roots the values of $c$ sum to $-3P$, their product is $4P^3+27Q^2$, and their reciprocals sum to zero by partial fractions.
+
+**Kulikov's surface.** The next example separates the tests for $n=2$ and $n=3$ in every direction. Use [Kulikov, §§1 and 3, pp. 352–354 and 355–358](../finite-maps/surfaces.md#kulikovjac), for the geometry. His degree-three cover of the projective plane has source $\bar X$ the blowup of a plane at one point. The branch curve is a quartic with three cusps. The ramification curve $E$ is smooth and rational and maps birationally to the quartic. Over its smooth part two sheets meet simply and the third is unramified. For the local model, self-intersection and blowdown see pp. 357–358. At a cusp the local model is $b=-z^3-az$, with ramification $a=-3z^2$.
+
+Let $L$ be the pullback of a general line at infinity, meeting $E$ transversally in four points. With $H$ the line class of the blown-down plane and $B_0$ the exceptional curve, $L\sim2H-B_0$. Hence
+
+$$
+\mathop{\mathrm{div}}\nolimits_{\bar X}\omega=E-3L,\qquad E\sim3H-2B_0,\qquad E^2=5.
+$$
+
+Put $Y=\bar X\setminus L$, $E^\circ=E\cap Y$ and $X=Y\setminus E^\circ$. Both surfaces are affine since $L$ is ample by finiteness and $kL+E$ is ample for large $k$. In algebraic de Rham cohomology the residue map
+
+$$
+H^2(X)\longrightarrow H^1(E^\circ)
+$$
+
+is an isomorphism. Indeed, the Gysin sequence for the smooth rational curve $L$ gives $H^2(Y)=H^2(\bar X)/\mathbb C[L]$, generated by the image of $[E]$ since the two classes are independent. Thus $H^0(E^\circ)\to H^2(Y)$ is onto in the Gysin sequence for $E^\circ$, and $H^3(Y)=0$ by affineness. On $X$ a regular two-form represents zero precisely when it has a regular primitive.
+
+Choose a coordinate $z$ on $E$ with punctures $a_1,a_2,a_3,\infty$. Since $E^2=5$, take a rational section $\ell$ of $\mathcal O_E(E)$ with divisor $2a_1+2a_2+2a_3-\infty$. Lift its restriction to $E^\circ$ to a section of $\mathcal O_Y(E^\circ)$ by affineness. This gives a regular function $w$ on $X$ with a simple pole along $E^\circ$. The residue $\beta$ of $w^2\omega$ on $E$ has divisor $2\mathop{\mathrm{div}}\nolimits_E(\ell)-3L|_E$, by taking the leading coefficient in a local equation of $E$. Thus
+
+$$
+\beta=\text{const}\cdot(z-a_1)(z-a_2)(z-a_3)\thinspace dz,\qquad \text{const}\ne0.
+$$
+
+Each $R|_E$ has at most simple poles at the punctures, with cancellation at at most one because their four images are distinct. Hence $\beta$ and $R|_E\beta$ have polynomial primitives, while $(R|_E)^2\beta$ has a simple pole with nonzero residue at some finite puncture. By the test, $w^2$ belongs to $D_R(A)+D_S^2(A)$ and lies outside $D_R(A)+D_S^3(A)$. The two ramified sheets give the same nonzero leading coefficient in the trace of $w^2$ at the branch curve, and the third sheet contributes a regular term. Thus the trace has a simple pole.
+
+Neither square in these examples has a primitive in any linear direction. Trace commutes with differentiation. A constant directional derivative transverse to a curve raises any positive pole order by one and preserves regularity there. Every nonzero constant direction is generically transverse to each of these nonlinear irreducible branch curves.
 
 ## Sources
 

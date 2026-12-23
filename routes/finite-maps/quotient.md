@@ -14,7 +14,7 @@ contain open planes. For even $m$, $D_{m,2}$ also admits a fixed-point-free invo
 | --- | --- |
 | $\mathbb A^2\to D_{m,2}$ | [A surjection exists](surfaces.md#prescribing-the-branching) for every $m\ge2$ ([Q0085](../../cases/Q0085.md)). |
 | A self-map of the quotient $S(2,m,1)$ of degree greater than one, $m$ even | [Dubouloz and Palka, Theorems B and C](surfaces.md#dpal) supply examples. |
-| $D_{m,2}\to\mathbb A^2$ or, for even $m$, $S(2,m,1)\to\mathbb A^2$ | Either would give a counterexample. Existence is unresolved in this analysis. |
+| $D_{m,2}\to\mathbb A^2$ or, for even $m$, $S(2,m,1)\to\mathbb A^2$ | Either would give a counterexample. Existence is unresolved in this analysis for $m\ge2$. For the surface $yV=Z^2-1$, the case $m=1$, [no such map exists](surfaces.md#no-map-to-the-plane-for-exponent-one). |
 
 The last row has several equivalent formulations. The way to move between them already appears in the literature on the **second** row.
 
@@ -113,7 +113,7 @@ For $m>2$ this canonical class is nonzero. On the smooth affine hypersurface $W_
 
 ## A necessary condition that symmetry makes automatic
 
-The comparison with [Dubouloz, Kunyavskiĭ and Regeta, Proposition 6(4)](../elliptic/leading.md#dkr) explains why one should multiply a volume form by test functions. For surfaces $yV=p(Z)$ with simple roots and $\deg p\ge2$, the natural volume form has nonzero de Rham class. A wedge of two exact forms is exact, and the only units are constants. In our two-chart model for $m\ge2$, put $T=xy^m-1$. Then
+The comparison with [Dubouloz, Kunyavskiĭ and Regeta, Proposition 6(1) and (4)](../elliptic/leading.md#dkr) explains why one should multiply a volume form by test functions. For surfaces $yV=p(Z)$ with simple roots and $\deg p\ge2$, the natural volume form has nonzero de Rham class. A wedge of two exact forms is exact, and the only units are constants. Hence these surfaces have [no étale map to the plane](surfaces.md#no-map-to-the-plane-for-exponent-one), as stated in [Adachi, Proposition 6.2](surfaces.md#adadan). In our two-chart model for $m\ge2$, put $T=xy^m-1$. Then
 
 $$
 dx\wedge dy=y^{-m}\thinspace dT\wedge dy

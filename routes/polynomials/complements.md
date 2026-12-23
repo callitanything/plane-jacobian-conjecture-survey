@@ -18,7 +18,25 @@ For irreducible $C=V(h)$ with $h$ irreducible, the condition gives a particularl
 
 [Miyanishi's lectures, preface, p. ii, item (2)](../finite-maps/lines.md#milect) report a positive answer to the plane problem with this extra condition for irreducible $C$, citing Aoki and Miyanishi–Masuda. This is an attribution from the lectures. We have not verified the full classification in those two originals. The preface is dated November 2003. Its discussion of reducible curves gives no present-day status for that case.
 
-If $U$ is of logarithmic general type, [Lemma 2.2.1(2)](../finite-maps/lines.md#milect) gives invertibility of its étale endomorphisms. A weaker hypothesis requires care. In particular, an étale endomorphism of a complement need not extend to the plane. Here is a concrete obstruction in the literature on fibrations by punctured lines.
+If $U$ is of logarithmic general type, [Lemma 2.2.1(2)](../finite-maps/lines.md#milect) gives invertibility of its étale endomorphisms. A weaker hypothesis requires care. In particular, an étale endomorphism of a complement need not extend to the plane. [Below](#a-test-of-the-complement-theorem) is a concrete obstruction in the literature on fibrations by punctured lines.
+
+**A curve that no noninvertible Keller map preserves (project argument, checked).** Suppose that a noninvertible plane Keller map $E$ exists. For suitable affine automorphisms $\alpha,\beta$ put $F=E\alpha E\beta E$ and let $S_F$ be its curve of nonproper values. Then $\mathbb A^2\setminus S_F$ is of logarithmic general type. By the lemma just cited, no noninvertible Keller map $K$ satisfies $K^{-1}(S_F)\subseteq S_F$.
+
+The [union formula](../finite-maps/composition.md#nonproper-values-of-a-composite) shows that $S_F$ contains the three curves $S_E$, $E\alpha(S_E)$ and $E\alpha E\beta(S_E)$. Choose a component $C$ of $S_E$ with reduced equation $f$. Its normalization has a polynomial parametrization by the line. Take a smooth point $s$ of $C$ in the image of $E$ and $q$ over $s$. Indeed, the image omits at most finitely many points. A curve omitted up to finitely many points would have an equation pulling back to a nonconstant polynomial with at most finitely many zeros.
+
+Choose $\beta(s)=q$ with general invertible linear part. Then $\beta(C)$ misses the other points over $s$, and $E\beta(C)$ is transverse to $C$ at $s$. Next choose $a$ with $p=E(a)$ outside $S_E$ and $df(p)\ne0$. Choose $\alpha(s)=a$ so that $\alpha(C)$ and $\alpha E\beta(C)$ miss the remaining points over $p$, and neither tangent at $s$ is killed by $d(E\alpha)$ followed by $df(p)$. Each avoidance condition excludes a proper closed subset of the possible linear parts, since the inverse image of a prescribed nonzero displacement can be any nonzero vector. Each tangent condition is also open and nonempty.
+
+Thus $E\alpha(C)$ and $E\alpha E\beta(C)$ have distinct tangents and single smooth branches at $p$. Their nonconstant polynomial parametrizations are proper, so every branch comes from a parameter above $p$. Let $g,h$ be their reduced equations. In the local coordinates $u=g$, $v=h$ we have $f_uf_v\ne0$ at $p$. On the complement
+
+$$
+\omega_0=\frac{dg}g\wedge\frac{dh}h,\qquad
+\omega_1=\frac{df}f\wedge\frac{dh}h,\qquad
+\omega_2=\frac{dg}g\wedge\frac{df}f
+$$
+
+are logarithmic two-forms. On a smooth compactification with normal crossings boundary, each unit of the complement is locally a monomial in boundary equations times a unit, so its logarithmic derivative has only logarithmic poles. The ratios are $\omega_1/\omega_0=uf_u/f$ and $\omega_2/\omega_0=vf_v/f$. Their Jacobian determinant at $p$ is $f_uf_v/f^2\ne0$. Two algebraically independent ratios give logarithmic Kodaira dimension two. A Keller map preserving this complement would induce an automorphism there, hence be birational and therefore an automorphism of the plane.
+
+The criterion with $f,g,h$ holds for any such curves and uses no Keller map. The conclusion about $K$ is empty if every plane Keller map is invertible. It excludes one kind of invariant curve and forces no contradiction. Whether $\mathbb A^2\setminus S_E$ itself is of logarithmic general type is not settled here.
 
 ## A test of the complement theorem
 
@@ -104,7 +122,7 @@ The equation is preserved since $(z^2-1)H_n(z)=z^{2n}-1$. On $x\ne0$ use coordin
 * For odd $n$, each line maps to itself by $y\mapsto ny$. The map is surjective. A target point on either line has exactly one inverse image. A finite étale map to a connected surface would have constant fiber size, so this map is nonfinite.
 * Part (3) also uses the phrase “positive integer”. Applied in isolation to an **even** $n$, the formula sends both lines to $z=1$ and misses the whole line $x=0,z=-1$. Étaleness survives, surjectivity fails. At $n=1$ the map is the identity.
 
-This surface has the nonconstant unit $z$. Compare this with [pseudo-planes admitting nonproper étale self-maps](../finite-maps/surfaces.md#dpal) and [an étale surjection from the plane](../finite-maps/surfaces.md#adadan). Each example changes a hypothesis of JC(2). To apply any of them to the conjecture one must still recover a map on the entire plane with the original target.
+This surface has the nonconstant unit $z$. Compare this with [pseudo-planes admitting nonproper étale self-maps](../finite-maps/surfaces.md#dpal). On the one given by $x^2y=z^2-1$ the [Chebyshev maps](../finite-maps/surfaces.md#a-cubic-calculation) preserve $y$, so in every degree the curve $y=0$ satisfies the backward image condition. Compare also [an étale surjection from the plane](../finite-maps/surfaces.md#adadan). Each example changes a hypothesis of JC(2). To apply any of them to the conjecture one must still recover a map on the entire plane with the original target.
 
 ## Sources
 

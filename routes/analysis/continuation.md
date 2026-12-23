@@ -2,7 +2,7 @@
 
 [Survey](../../README.md) · [Global analysis](../README.md#global-analysis) · [Notation](../../guides/README.md) · [Sources](#sources)
 
-[Charbonnel, version 1 of 9 December 2026](#charlines), claims JC(2) in Theorems 1.3 and 10.4. A lifted line in three variables contradicts the general rationality assertion in Proposition 1.1(i). A square root gives different traces on the two sides of a cut, contradicting Proposition 3.2. The second issue affects the proposed proof of Proposition 8.10 and hence the plane argument. Both tests leave JC(2) open.
+[Charbonnel, version 1 of 9 December 2026](#charlines), claims JC(2) in Theorems 1.3 and 10.4. A lifted line in three variables contradicts the general rationality assertion in Proposition 1.1(i). A square root gives different traces on the two sides of a cut, contradicting Proposition 3.2. The second issue affects the proposed proof of Proposition 8.10 and hence the plane argument. Both tests leave JC(2) open. The author withdrew the preprint on 19 December 2026, stating that Proposition 3.2 is not true.
 
 ## Straight lines in the target
 
@@ -88,4 +88,4 @@ Both traces are continuous. Their difference comes from choosing different deter
 
 ### CharLines
 
-Jean-Yves Charbonnel. [Integral curves and Étale polynomial endomorphisms](https://arxiv.org/abs/2612.15156v1). Version 1 submitted 9 December 2026, PDF dated 10 December. See pp. 1–2, Proposition 1.1 and Theorem 1.3, pp. 6–9, Proposition 3.2, p. 9, Definition 4.1 and Lemma 4.2, pp. 17–20, Propositions 8.7 and 8.10, Corollary 8.8 and Lemma 8.9, and pp. 22–23, Proposition 10.3 and Theorem 10.4. We do not use the claimed solution.
+Jean-Yves Charbonnel. [Integral curves and Étale polynomial endomorphisms](https://arxiv.org/abs/2612.15156v1). Version 1 submitted 9 December 2026, PDF dated 10 December. See pp. 1–2, Proposition 1.1 and Theorem 1.3, pp. 6–9, Proposition 3.2, p. 9, Definition 4.1 and Lemma 4.2, pp. 17–20, Propositions 8.7 and 8.10, Corollary 8.8 and Lemma 8.9, and pp. 22–23, Proposition 10.3 and Theorem 10.4. [Version 2](https://arxiv.org/abs/2612.15156v2) of 19 December 2026 withdraws the paper with the comment “Proposition 3.2 is not true so that Proposition 8.6 is wrong”. We do not use the claimed solution.

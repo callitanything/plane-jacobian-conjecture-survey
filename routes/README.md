@@ -19,7 +19,7 @@
 The choice of dimension, degree bound and field changes the space in which a counterexample must live. The space of maps, the equations for a collision and a certificate of impossibility answer different questions.
 
 * [What would settle the plane problem?](foundations/scope.md) Equivalent endpoints, field and dimension, the three-variable example and its [exact check](../tools/check_collision.py).
-* [How large is the space of plane Keller maps?](foundations/parameters.md) A dimension bound for the noninvertible locus, why normalization changes the answer, and what density means.
+* [How large is the space of plane Keller maps?](foundations/parameters.md) Upper and lower dimension bounds for the noninvertible locus, what a better bound would mean, why normalization changes the answer, and what density means.
 * [What would establish existence without writing down a map?](foundations/existence.md) Certificate degrees, two extensions of one Laurent curve, finite coefficient algebras, descent and a mate for a test polynomial.
 
 ## Polynomials on the plane
@@ -33,6 +33,7 @@ Track what is fixed. An edge can determine the beginning of a formal solution. A
 * [Two weighted homogeneous generators](polynomials/homogeneous.md) A trace on a field of Laurent coefficients and a construction equivalent to the cyclic equation.
 * [Recovering the plane from weighted parts](polynomials/arcs.md) When a proper field lowers the degree, and when a rational cyclic action survives. A two-chart extension problem links this to a map from a surface.
 * [What does a resultant measure?](polynomials/resultants.md) Two levels or one slice, the first moving Puiseux coefficient and an equality that would produce a counterexample.
+* [Pairs over a coefficient curve](polynomials/base.md) Local charts, a realization criterion by ramification and a differential that detects missing charts.
 * [Elementary rows and Jordan blocks at infinity](polynomials/rows.md) A test for one unimodular row, its relation to Smith factors and graded complete intersections and the extra restriction on gradients.
 * [Fractional powers, flows and interpolation on a line](polynomials/variation.md) Integrable hierarchies and extension to the whole plane, a multiplication matrix and the first Moyal correction.
 * [Relative differentials and polynomial mates](polynomials/exactness.md) Exactness, removal of poles, torsion and a comparison with prescribed genus.
@@ -57,13 +58,14 @@ A second point in a fiber, a missing sheet in a finite normalization and a kerne
 * [Rational pullbacks and unramified boundary curves](finite-maps/pullbacks.md) A criterion for polynomiality with constant determinant, the full wreath product and indecomposable polynomial maps with rational symmetries.
 * [Differential operators and the class of the diagonal](finite-maps/diagonal.md) A test for injectivity using curvature, a twisted determinant and the role of flatness over two commuting derivatives.
 * [Trace forms, derivatives and the degree of a determinant](finite-maps/trace.md) A functional on the source, a lower bound at every matrix size and the exact obstruction to iterating a derivative.
-* [Étale maps between the plane and other surfaces](finite-maps/surfaces.md) Étale surjections onto Danielewski surfaces, degree bounds with and without equivariance and the problem of mapping back.
+* [Étale maps between the plane and other surfaces](finite-maps/surfaces.md) Étale surjections onto Danielewski surfaces, degree bounds with and without equivariance, maps to the affine quadric and the problem of mapping back.
+* [Composing Keller maps](finite-maps/composition.md) The nonproper values of a composite, ordered uniqueness of prime factorizations, finite symmetry and what stabilizes along a tower.
 * [Which open subsets are affine planes?](finite-maps/planes.md) Counting all charts without fixing a projection and testing restriction of an étale endomorphism.
 * [From a pseudo-plane back to the plane](finite-maps/quotient.md) Which maps factor through a cover, the character of the action and two integral tests on different intervals.
 * [One reduced inverse image and a surjection of fundamental groups](finite-maps/reduced.md) A criterion equivalent to the plane conjecture, even allowing contracted curves.
 * [Replacing a dominant map from the plane by an étale map](finite-maps/domination.md) Where the minimum multiplicity in a fiber enters. Compare the greatest common divisor and the maximum.
 * [Counting moved sheets at singular points](finite-maps/support.md) A local correction gives the Picard rank of the étale locus and separates two existence questions.
-* [Fibrations by affine lines and a nowhere vanishing two-form](finite-maps/lines.md) A bound for singular fibers, poles of local translations and the extra restriction from exactness.
+* [Fibrations by affine lines and a nowhere vanishing two-form](finite-maps/lines.md) A boundary number for each fiber, the resulting bound for singular fibers and the extra restriction from exactness.
 
 ## Curves and infinity
 
@@ -75,6 +77,9 @@ The branch curve of a finite germ, a curve of nonproper values and the missing d
 * [One pole, simple ramification and the full symmetric group](curves/onepole.md) A family separating distances in the base from the first meeting of points upstairs.
 * [Which curves can contain the branch locus?](curves/stabilizers.md) A primitive character, an intermediate cover and an obstruction from the stabilizer.
 * [Can a change of coordinates create a counterexample in the limit?](curves/specialization.md) An action extracted from a pole, specialization of covers and a contact estimate by dynamics.
+* [Valuations at infinity and degree growth](curves/growth.md) How valuations compare the two dynamical degrees of a Keller map, with a Hénon map computed by hand and an étale map on another surface.
+* [Neighborhoods of the line at infinity and flatness](curves/neighborhoods.md) A normal form and an obstruction to flatness, a conic example, two noninjective immersions and extension over the finite plane.
+* [Degrees of images of lines](curves/images.md) The pullback of a line image, a finite and an infinite contribution for composites, double points under Keller maps and degree bounds for tangent equations.
 * [From a cusp to a coefficient curve](curves/germs.md) Three ways to count local data, simultaneous extension at simple critical points and a finite list of covers.
 * [The inverse image of a general line](curves/generic.md) Mori's rank formula, the integral correspondence ring and geometric units after separating the boundary.
 * [Fibers, pencils and the genus of an intermediate curve](curves/fibers.md) Which component may be fixed, and where all fibers or all directions enter.
@@ -158,12 +163,14 @@ Changing the field introduces extra solutions. Some bounds survive reduction, ot
 * [Lifting a plane pair through powers of a prime](arithmetic/lifting.md) First and higher obstructions, two algebraic constructions, degree growth and an obstruction to rational changes.
 * [How much does it cost to straighten a line?](arithmetic/straightening.md) An exact radius for one lift and a lower bound on the degree of a shear even for varying lifts.
 * [Digit operators, traces and two multiplications](arithmetic/digits.md) Testing inversion and finiteness separately, what a carry changes, and [an exact check over two fields](../tools/check_digits.py).
+* [Choosing inverse images definably](arithmetic/choice.md) When one formula can pick an inverse image over a valued field, which stabilizers of points and types occur, and when one curve detects several actions.
 
 ## Operators and moments
 
 Vanishing, surjectivity and lifting depend on the operator, its domain and its coefficient ring. The following comparisons include known stronger conjectures.
 
 * [Weyl algebras, Poisson brackets and the missing lift](operators/operators.md) Rank, matrix size, the graph condition and [two exact calculations](../tools/check_weyl.py).
+* [Generalized Weyl algebras and the quadric cone](operators/weyl.md) Reduction modulo primes to one singular surface, lifting to the plane, and contracted curves as the remaining obstruction.
 * [Kernels, slices and the plinth ideal](operators/kernels.md) The extra variable in the kernel conjecture, rational slices and iterates of a Lie derivative.
 * [Moments, constant terms and images of operators](operators/moments.md) A criterion on the plane, strong vanishing principles, and the examples that distinguish them.
 

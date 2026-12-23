@@ -1,6 +1,6 @@
 # Trace forms, derivatives and the degree of a determinant
 
-[Survey](../../README.md) · [Collisions and finite maps](../README.md#collisions-and-finite-maps) · [Notation](../../guides/README.md) · [Sources](#sources)
+[Survey](../../README.md) · [Collisions and finite maps](../README.md#collisions-and-finite-maps) · [Notation](../../guides/README.md) · [Evidence](../../guides/README.md#how-to-weigh-the-evidence) · [Sources](#sources)
 
 Let $P,Q\in R=\mathbb C[x,y]$ have $J(P,Q)=1$. Use target coordinates $z=P$ and $q=Q$. Put
 
@@ -55,7 +55,7 @@ c\in W\quad\Longleftrightarrow\quad
 v_E(c)\ge 1-e\quad\text{for every such }E.
 $$
 
-To check this, localize at a prime divisor $D$ of the target. After completion and unramified extension to algebraically closed residue field, the normalization splits into the branches above $D$. Each $E$ contributes $f_E$ branches where $f_E$ is its residue degree. In characteristic zero the residue extension is separable and the unit in a uniformizer equation has an $e$-th root after this base change. In each factor one can write $s=t^e$ for the target and source uniformizers. In the basis $1,t,\ldots,t^{e-1}$, the trace of $t^j$ is zero unless $e\mid j$, when it is $e s^{j/e}$. Thus the dual is $t^{1-e}$ times the ring and the trace determinant has order $e-1$ in $s$. Intersecting the height-one localizations of the normal base gives the global criterion.
+To check this, localize at a prime divisor $D$ of the target. After completion and unramified extension to algebraically closed residue field, the normalization splits into the branches above $D$. Each $E$ contributes $f_E$ branches where $f_E$ is its residue degree. In characteristic zero the residue extension is separable and the unit in a uniformizer equation has an $e$-th root after this base change. In each factor one can write $s=t^e$ for the target and source uniformizers. In the basis $1,t,\ldots,t^{e-1}$, the trace of $t^j$ is zero unless $e\mid j$, when it is $e s^{j/e}$. Keeping all Laurent coefficients gives [the poles of one particular trace](#the-trace-of-one-power). Thus the dual is $t^{1-e}$ times the ring and the trace determinant has order $e-1$ in $s$. Intersecting the height-one localizations of the normal base gives the global criterion.
 
 The pulled-back volume form $dz\wedge dq$ has a **zero** of order $e-1$. Dividing a regular form by it may introduce a **pole** of that order. A global nowhere-zero generator of the canonical module would be an extra hypothesis, as [Speyer](#speyer) pointed out in 2009.
 
@@ -71,6 +71,37 @@ For $M=L$ see [the public calculation of relative duality, §§1–4](covers.md#
 
 1. **Taking products.** Closure of $W$ under multiplication would make it a finite $B$-algebra, hence $W=A$. Even $\mathop{\mathrm{Tr}}\nolimits_{M/K}(h^2)\in B$ for all $h\in W$ would give this by polarization and the double-dual identity $W^\vee=A$. At a ramified prime $W$ is strictly larger than $A$.
 2. **Deleting a divisor.** Take $z=t^2$, $q=v/(2t)$ on $t\ne0$. This map has Jacobian one and the finite normalization is $\mathbb C[t,q]$. Here $1/t$ lies in the trace dual, whereas $\mathop{\mathrm{Tr}}\nolimits(1/t^2)=2/z$. The open source admits $t$ as a nonconstant unit.
+
+### The trace of one power
+
+The argument at the start needs traces of all source polynomials.
+
+**A lower bound for one denominator (project argument, checked).** For a noninvertible map, one explicit power of a coordinate already has a trace with a denominator of large degree. The hypothesis is empty if every plane Keller map is invertible.
+
+Take $M=L$ and the source coordinates of [Q0106](../../cases/Q0106.md), Theorem 635, with $P$ nonconstant on every boundary divisor of $Y$. Let $\nu$ be the order along $1/x=0$ with $xy$ transcendental in the residue field, and put $\iota=[\mathbb Z:\nu(K^\times)]$. By [Q0107](../../cases/Q0107.md), Corollary 645, $\iota\ge2$. For a boundary divisor $E$ on which $x$ has a pole let $p_E$ be the pole order. For each image $C$ of such divisors, take the maximum only over divisors above $C$ at which $x$ has a pole. Put
+
+$$
+b_C=\max_{E\mapsto C}\left\lfloor\frac{\iota p_E}{e_E}\right\rfloor,\qquad
+d_C=[\mathbb C(C):\mathbb C(z)].
+$$
+
+Let $m_C$ be the pole order of $T(x^\iota)$ along $C$, zero if there is no pole, and let $h_0(z,q)$ be the denominator of $T(x^\iota)$ in lowest terms. Then $0\le m_C\le b_C$ and
+
+$$
+\sum_C b_Cd_C\ \ge\ \deg_q h_0=\sum_C m_Cd_C\ \ge\ \deg_yP>0.
+$$
+
+**The upper bound.** Near a general point of $C$ write $x=t^{-p_E}c(z,t)$ on each polar branch, with $s=t^{e_E}$. Summing $x^\iota$ over the $e_E$ roots $t$ leaves only exponents divisible by $e_E$. Hence no power below $s^{-b_C}$ occurs. Contributions of different branches may cancel, so $b_C$ is only an upper bound for $m_C$. An irreducible equation of $C$ has degree $d_C$ in $q$, which gives the equality.
+
+**The lower bound.** Put $D=\deg_xP-\deg_yP$ and $m=D/\iota$. By [Q0110](../../cases/Q0110.md), Theorem 664, large general fibers of $P$ provide $m$ distinct polynomials $\Lambda_\alpha$, and $m$ divides $\deg_yP$. Substitute
+
+$$
+z=\tau^D,\qquad q=\tau^{-D}\big(\Lambda_\alpha(\tau)+Z\big).
+$$
+
+By [Q0107](../../cases/Q0107.md), Proposition 643, $x^{-\iota}T(x^\iota)$ has residue $\iota$ at $\nu$. Write $w=xy$ and $B_0=\deg_y P$. On a general branch [Q0110](../../cases/Q0110.md) gives $P=x^D(aw^{B_0}+O(1/x))$ and $Z=w/D+O(1/\tau)$, since $J(P,Q)=1$. Thus $x^\iota$ has leading term a nonzero constant times $\tau^\iota w^{-B_0/m}$. The trace residue now gives a nonzero constant times $Z^{-B_0/m}$ as the coefficient of $\tau^\iota$ in $T(x^\iota)$. The leading coefficient of $h_0$ therefore vanishes at $Z=0$ to order at least $\deg_yP/m$. By Rouché's theorem $h_0$ has at least that many zeros near each $\Lambda_\alpha(\tau)$ for large $\tau$. The $m$ discs in the $\tau^Dq$ plane may be chosen disjoint since the centers are distinct polynomials in $\tau$, so $\deg_qh_0\ge\deg_yP$.
+
+The estimate bounds a weighted sum. It does not determine a single $m_C$, and it is not known whether all the poles are simple. No upper bound for the sum that contradicts it is known here.
 
 ## A lower bound for the degree of every nonzero determinant
 
@@ -208,6 +239,8 @@ $$
 
 The differentiated unit has strictly higher order in the product rule. This proves (2560). An earlier [public note on adjoint sections](#adjderiv) gives the local loss $1-2e$ for $l=e-1$ and a transverse direction. The plane parametrization above makes **every** nonzero constant direction transverse at the generic point. In the deleted-divisor example $z=t^2$, $q=v/(2t)$, the branch curve is a line. The function $1/t$ lies in the dual outside the integral closure but $\partial_q(1/t)=0$.
 
+The transversality used here holds for more than constant directions. At a boundary divisor on which $x$ has a pole, every polynomial coordinate of the target restricts to a polynomial of degree at least two in the parameter of the divisor. Otherwise the image curve would be isomorphic to the affine line, against [Chau, Theorem 4](../curves/fibers.md#chausimple). The [leading term of the corresponding derivative](../polynomials/primitives.md#a-right-side-that-no-output-coordinate-integrates) follows, with a consequence for polynomial primitives.
+
 ### Where low degrees actually occur
 
 For clarity, take $S$ to be a resolution as in Step 2 and $\mathcal L$ the pullback of the line at infinity. Dividing sections of $K_S+\mathcal L$ by $dz\wedge dq$ gives a subspace $V\subset W$. These sections are rational two-forms with at most the poles allowed by $\mathcal L$. Thus their ratios meet the required affine valuation bounds. By adjunction along a general line pullback and $H^0(K_S)=H^1(K_S)=0$ on this rational surface, $\dim V=g$. In the infinity chart, $dz\wedge dq$ has order $-2b_i-1$. Consequently $v_i(c)\ge b_i+1$ for every nonzero $c\in V$. Combining (2552) and (2557) gives [Q0124](../../cases/Q0124.md), Corollary 972,
@@ -221,6 +254,14 @@ $$
 
 **Why the derivative stops here.** For $0\ne c\in A$, the norm in (2556) is polynomial, so $\deg_B\Delta(c)\ge d_0$. Hence every nonzero element of $V$ lies outside $A$. Formula (2560) puts its derivative outside the trace dual in every nonzero constant direction. The degree drop and the obstruction to another step occur on different sides of the same inclusion.
 
+**Several directions at once (project argument, checked).** Let $h\in R$ and let $T(h)$ have a pole of order $m\ge1$ along an irreducible curve $C$. Then at most $m-1$ of the constant directions transverse to $C$ admit a polynomial $g$ with $Dg=h$. One further direction is possible only if $C$ is a line. Indeed, if $D_1,\ldots,D_n$ are pairwise nonproportional and each solves the equation, then $h=D_1\cdots D_ng$ for one polynomial $g$, by [exactness of closed one-forms](../polynomials/primitives.md#several-directions). Taking traces gives $T(h)=D_1\cdots D_nT(g)$. For a local equation $f$ of $C$ and a unit $v$,
+
+$$
+D(f^{-k}v)=f^{-k-1}\left(-kv\thinspace Df+f\thinspace Dv\right),
+$$
+
+so each transverse derivative raises a pole order by exactly one and creates none. Hence $m\ge n+1$. For an invertible map traces of polynomials have no poles, and the statement is empty.
+
 ## Sources
 
 ### NonzeroDual
@@ -229,7 +270,7 @@ The dcposch/jc2 project. [A nonzero target-linear functional forces plane Keller
 
 ### GaoTrace
 
-Shuhong Gao. [Counterexamples to the Jacobian conjecture in dimensions greater than two](https://arxiv.org/abs/2608.00222v2). Preprint, 4 November 2026 version. §5.3, Proposition 5.2, pp. 34–35. Only the normalization argument is used.
+Shuhong Gao. [Counterexamples to the Jacobian conjecture in dimensions greater than two](https://arxiv.org/abs/2608.00222v2). Preprint, 4 November 2026 version. §5.3, Proposition 5.2, pp. 34–35, for the normalization argument. For the three-variable example see §3.4, pp. 8–9, and the proof of Theorem A.1, step 2, p. 55.
 
 ### SerreNormal
 

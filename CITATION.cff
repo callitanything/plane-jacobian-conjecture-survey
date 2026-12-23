@@ -3,7 +3,7 @@ message: "Please cite the section or case you used and the commit you read. Cite
 title: "The plane Jacobian conjecture"
 authors:
   - name: "callitanything"
-version: "2026-12-17"
+version: "2026-12-23"
 repository-code: "https://github.com/callitanything/plane-jacobian-conjecture-survey"
 license:
   - CC-BY-4.0
@@ -19,6 +19,6 @@ preferred-citation:
   authors:
     - name: "callitanything"
   year: 2026
-  version: "2026-12-17"
+  version: "2026-12-23"
   url: "https://github.com/callitanything/plane-jacobian-conjecture-survey"
   license: CC-BY-4.0

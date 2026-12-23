@@ -61,9 +61,55 @@ Let $(f,g):\mathbb R^2\to\mathbb R^2$ be $C^2$, normalized to take zero to zero,
 
 [Braun, Jelonek and Michalska](#bjmspheres) give another test specific to the real plane. If the inverse images of all sufficiently large spheres under a nonconstant polynomial map $\mathbb R^2\to\mathbb R^m$ are connected, the map is proper. For a large regular radius, a connected inverse curve is a circle or a line. The first proof of Theorem 2.2 uses parity of Euler characteristics of algebraic fibers to exclude the line. Apply the parity statement to the squared norm and compare with a negative level. A circle separates by the Jordan theorem, and the polynomial map is unbounded on some line. The preimage of the smaller ball must therefore be bounded. Corollary 2.3 adds nonvanishing Jacobian for a plane diffeomorphism. The same preprint reports constant-Jacobian counterexamples to the sphere criterion in real dimensions at least three. The proof of that comparison includes computer algebra which we have not reproduced. In any case a complex plane has real dimension four.
 
+### The smallest degree of a component
+
+For a polynomial map $(p,q)$ of $\mathbb R^2$ with nowhere zero Jacobian, how small can $\deg p$ be if the map is not injective? [Braun, Fernandes, Gwoździewicz and Oréfice-Okamoto](#sharpreal) report the answer **seven** in a 2026 preprint. For $\deg p\le5$ they cite earlier papers. Their Corollary 5.2 settles degree six, and §6 gives an example of degree seven. The proof starts from a simple equivalence. Such a map is injective if and only if all fibers of $p$ are connected. On each connected fiber $q$ is strictly monotone along the orientation given by the nowhere zero tangent field $(-p_y,p_x)$, since its derivative is the Jacobian. Conversely an injective real polynomial self-map is surjective, as used in [§1.1](#sharpreal), and here a homeomorphism by local invertibility. Its inverse takes each vertical line onto a connected fiber.
+
+The example can be checked directly. Put $m=1+x+x^2y$, $w=(1+xy)m$ and
+
+$$
+\begin{aligned}
+p&=m\thinspace(1+y+2xy+x^2y^2),\\
+m^2q&=2(12+31w)p^3+(-6-68w+5w^2+22w^3)p^2\\
+&\quad+2(7+11w-28w^2+17w^3+w^4)wp\\
+&\quad-(7-14w+7w^2+11w^4-10w^5)w^2 .
+\end{aligned}
+$$
+
+The right side is divisible by $m^2$, since $m$ divides $p$ and $w$. We expanded the resulting polynomials exactly. Their degrees are $7$ and $29$, and
+
+$$
+\begin{aligned}
+J(p,q)&=-2(M_1^2+6M_2^2),\qquad M_2=p(w^2-p),\\
+mM_1&=-p+5p^2-6pw^2+4w^3-3w^4 .
+\end{aligned}
+$$
+
+Lemma 6.2 of the preprint shows that $M_1$ and $M_2$ have no common real zero. On the curve $m=0$ one finds $p=0$ and $q=1/x^2$. Hence the points $(1,-2)$ and $(-1,0)$ both map to $(0,1)$.
+
+[Pinchuk's map](../foundations/scope.md#a-real-local-diffeomorphism) has component degrees $10$ and $25$. In both examples the determinant varies with the point. A real map with **constant** determinant is a different matter, because its coefficients also define a complex Keller map. The theorem in degree six counts real branches at infinity. It gives no degree bound for complex pairs.
+
+## A spectral condition in the real plane
+
+A condition on eigenvalues does force injectivity for real plane maps. [Gutiérrez and Rabanal, statement (a)](#gutrab), prove the following for a differentiable map $X:\mathbb R^2\to\mathbb R^2$, with no assumption that the derivative is continuous. If for some $\varepsilon>0$ no matrix $DX(p)$ has an eigenvalue in $[0,\varepsilon)$, then $X$ is injective.
+
+The result grew out of the **Markus–Yamabe problem**. Let $X$ be a $C^1$ vector field on $\mathbb R^n$ with $X(0)=0$, and suppose that every eigenvalue of every matrix $DX(p)$ has negative real part. Must every trajectory tend to the origin? In dimension two the answer is yes. According to [Żołądek, §5.2](../foundations/scope.md#zolsurvey), Olech reduced the question to injectivity, Meisters and Olech proved the polynomial case, and Fessler, Glutsyuk and Gutiérrez proved the $C^1$ case.
+
+**What this says about Keller maps.** Suppose $F=(P,Q)$ has real coefficients and $J(P,Q)=1$. A real eigenvalue $\lambda$ of $DF$ is nonzero, and the other eigenvalue is $1/\lambda$. If $0\lt\lambda\lt\varepsilon\lt1$, the trace $P_x+Q_y=\lambda+1/\lambda$ exceeds $1/\varepsilon$. So $F$ is injective on $\mathbb R^2$ whenever the polynomial $P_x+Q_y$ is bounded above. The same test applies to $AF$ for each real matrix $A$ of determinant one. A noninjective real Keller map would violate it for every $A$. The hypothesis depends on the choice of $A$, while the Keller condition does not. The theorem also uses two **real** dimensions. A complex plane has four.
+
+**Higher dimensions.** [Cima, van den Essen, Gasull, Hubbers and Mañosas, Theorem 1.1](#cimaess), give a polynomial counterexample to the stability question in every dimension $n\ge3$. For $n=3$ put $d=x_1+x_2x_3$ and
+
+$$
+X=(-x_1+x_3d^2,\ -x_2-d^2,\ -x_3).
+$$
+
+All eigenvalues of $DX$ equal $-1$, but $(18e^{t},-12e^{2t},e^{-t})$ is a trajectory that escapes to infinity. This field is still injective. The third component gives $x_3$. Adding $x_3$ times the second component to the first gives $-d$. Then the first two components give $x_1,x_2$. Stability therefore fails while injectivity survives.
+
+The weaker question asks only for injectivity under the same condition on eigenvalues. An affirmative answer for polynomial fields in all dimensions would have implied the Jacobian conjecture in all dimensions, as recalled in §2 of the same paper. A [2026 preprint](#weakmy) uses the [example in three variables](../foundations/scope.md#a-genuine-polynomial-collision-in-three-variables) to build a polynomial field on $\mathbb R^{14}$ with all eigenvalues $-1$ and at least three distinct rational zeros. Its authors leave dimensions 3 to 13 open.
+
 ## A vanishing cycle with a specified center
 
-Set $J(u,v)=1$ and $(u,v)(0,0)=0$. Then
+Let $F=(u,v):\mathbb C^2\to\mathbb C^2$ be a polynomial map with $J(u,v)=1$ and $F(0,0)=(0,0)$. Then
 
 $$
 H=\tfrac12(u^2+v^2)=\tfrac12(u+iv)(u-iv)
@@ -71,9 +117,36 @@ $$
 
 has an isochronous Morse center at the origin. In the local coordinates $u,v$ the associated system is linear. The singular points of the affine zero level are exactly the common zeros of $u$ and $v$ because the two differentials are independent.
 
-[Gavrilov, Theorem 4.1](#gaviso) gives a vanishing result on the **compact** Riemann surface of a nearby general level. It assumes a good polynomial (all fibers regular at infinity), only simple singularities and a single critical point on the indicated level, Morse and isochronous. [Dong, Theorem 1.2](#dongiso) gives a version with a unique singular point of the same type on the critical level and no zero-residue poles of the period form at infinity on nearby levels. Isochronicity without these extra hypotheses is insufficient.
+Does the small vanishing circle around the center represent zero in the first homology of the smooth compactification of a nearby fiber? [Gavrilov, Theorem 4.1](#gaviso) answers yes for a good polynomial (all finite levels regular at infinity) having only simple (ADE) singularities, when the center is the only critical point on its level.
 
-Why is the condition on poles reasonable for this $H$? On a smooth level $H=t\ne0$ the time form is the pullback of $-du/v$ up to the choice of orientation. On the conic let $a=u+iv$, so $u-iv=2t/a$. The form is $-i\thinspace da/a$. On each component the map to the conic extends to a map between smooth projective curves. In a local parameter $s$, write $a=s^j b(s)$ with $b$ a unit. Then
+**A pole condition that fails.** [Dong, Theorem 1.2](#dongiso) proposed that for an isochronous Morse center it suffices to have a unique singular point on the affine critical level and no poles of zero residue at infinity on nearby levels. [Dong and Yang, Example 5.1 and the remark on p. 25](#dongyangiso) give a counterexample, including for the projective closure used in the earlier preprint.
+
+Write $q=x(1+x)$, $d_\ast=9(1+x)^2-3x^2$, $P_-=2x^2+8x+9$ and $P_+=22x^2+28x+9$. Their Hamiltonian of degree twelve is
+
+$$
+H_\ast=(1+(1+x)P_- d_\ast y)^2+8((1+x)P_- qy)^2.
+$$
+
+The two factors of $H_\ast$ over $\mathbb C$ meet only at $(0,-1/81)$. Indeed, at an intersection $(1+x)P_-y\ne0$ and $q=0$. Each factor defines a smooth graph over an open set of the $x$-line. The point is a real isochronous Morse center of period $\pi/(18\sqrt2)$ by the integral on p. 24. Since $P_-P_+=d_\ast^2+8q^2$, for small $h\ne0$ the level $H_\ast=h$ is birational to a double cover of the $x$-line. Its equation and time form are
+
+$$
+w^2=hP_-P_+-8q^2,\qquad
+\omega_h=\frac{dx}{2(1+x)P_-w}.
+$$
+
+Indeed, set $w=-d_\ast-(1+x)P_-^2P_+y$. Then $\partial_y H_\ast=-2(1+x)P_-w$, and on a dense open set $y=-(w+d_\ast)/((1+x)P_-^2P_+)$. On the smooth compact model $dx/w$ is holomorphic and nowhere zero. Thus $\omega_h$ has six poles, all simple, over $-1$ and the two roots of $P_-$. It is regular at the omitted point over each root of $P_+$ and at both points over $x=\infty$. On the normalization at $h=0$ the poles over $-1$ become double but still have nonzero residues.
+
+For small positive $h$ there are two branch points near zero and two near $-1$. The center oval lifts the interval joining the first pair. Its complement is connected because a loop around either remaining branch point interchanges the sheets. Thus the oval is nonzero in the homology of this compact genus-one curve. It remains nonzero on the projective closure since identifying finitely many points induces an injection on first homology. At the second pair $x\to-1$ and $w\to0$ as $h\to0$, forcing $y$ to go to infinity. The earlier example of Cima, Mañosas and Villadelprat has other affine singularities on the critical level, as explained in [Dong and Yang, §5.1, p. 23](#dongyangiso).
+
+**A test using monodromy.** By [Dong and Yang, Theorem 1.4](#dongyangiso), the vanishing cycle $\gamma$ of an isochronous Morse point becomes zero on compactification if some positive power of local monodromy on the first rational homology of the affine fiber acts by
+
+$$
+\alpha\longmapsto\alpha+c\langle\alpha,\gamma\rangle\gamma,\qquad c\in\mathbb Q^\times,
+$$
+
+where the pairing is intersection. By their [Corollary 1.5](#dongyangiso), the conclusion holds if the critical level is regular at infinity and every other affine singularity on it is isolated and analytically unibranch. Their Theorems 1.2 and 1.3 give criteria in terms of periods on a semistable model and the global monodromy orbit, respectively.
+
+**Back to the Keller map.** Its Hamiltonian $H$ does satisfy the condition on the poles. On a smooth level $H=t\ne0$ the time form is the pullback of $-du/v$ up to the choice of orientation. On the conic let $a=u+iv$, so $u-iv=2t/a$. The form is $-i\thinspace da/a$. On each component the map to the conic extends to a map between smooth projective curves. In a local parameter $s$, write $a=s^j b(s)$ with $b$ a unit. Then
 
 $$
 \frac{da}{a}=j\thinspace\frac{ds}{s}+\frac{db}{b}.
@@ -81,11 +154,13 @@ $$
 
 A pole therefore has nonzero residue. This argument permits a branch at infinity to approach an ordinary point of the affine conic. There is simply no pole on such a branch.
 
-**Where the choice of center matters.** [Gavrilov, Proposition 6.1](#gaviso) is stated as nonvanishing of the cycle for a noninjective map. In the proof on pp. 446–447 two distinct points over zero are joined first on $u+iv=0$ and then on $u-iv=0$. With connected inverse curves one can choose paths avoiding the other crossings, smooth the loop on a nearby level and intersect the vanishing cycle once. Locally the picture is $XY=2t$. A real hyperbolic arc crosses the circle $X=\sqrt{2t}\thinspace e^{i\theta}$, $Y=\sqrt{2t}\thinspace e^{-i\theta}$ transversely.
+On each component of the normalized zero level, $v=\pm iu$ and the time form is $\pm i\thinspace du/u$. Local invertibility of $F$ makes $u$ nonconstant there. The same calculation of residues therefore applies at $t=0$.
+
+**Where the choice of center matters.** [Gavrilov, Proposition 6.1](#gaviso) is stated as nonvanishing of the cycle for a noninjective map. In the proof on pp. 446–447 two distinct points over zero are joined first on $u+iv=0$ and then on $u-iv=0$. With connected inverse curves one can choose paths avoiding the other crossings, smooth the loop on a nearby level and intersect the vanishing cycle once. Locally write $X=u+iv$, $Y=u-iv$. For small $t>0$ the arc of $XY=2t$ in the positive real quadrant crosses the circle $X=\sqrt{2t}\thinspace e^{i\theta}$, $Y=\sqrt{2t}\thinspace e^{-i\theta}$ transversely.
 
 For a hypothetical noninvertible polynomial Keller map one can arrange precisely this picture at a **general** target value. Choose the value outside $S_F$ so there are several preimages, also avoiding the finitely many exceptional levels of the two prescribed linear combinations. Translate source and target. This uses [primitivity of Keller components](../curves/fibers.md) and leaves a valid example of the intersection calculation. Its critical level has several singular points.
 
-[Dong, Corollary 1.3](#dongiso) concerns a **fixed** normalized map whose zero fiber has just one point. The last step cites Proposition 6.1. In that application the two points over zero required by the intersection argument are precisely what is missing. Noninjectivity somewhere allows translation to a different fiber, which changes the Hamiltonian and the cycle. We could not justify the transfer of the nonvanishing conclusion back to the specified center. This limits what we infer from the cited proof. It does not disprove the singleton-fiber implication.
+[Dong, Corollary 1.3](#dongiso) would imply that a **fixed** normalized Keller map with just one point over zero is invertible. Precomposing $F$ with $DF(0)^{-1}$ gives the identity linear part in Dong's (1.2) and preserves the singleton fiber at the origin. The proof on p. 17 invokes both the failed pole criterion and Gavrilov's Proposition 6.1. The two points over zero needed for the intersection argument are missing in this application. Translating to another fiber changes the Hamiltonian and the cycle. The degree-twelve example refutes the general criterion. It leaves the singleton-fiber implication for Keller maps undecided.
 
 A distinct use of Hamiltonians in [Q0086](../../cases/Q0086.md) starts with a cubic having nodal levels at $0$ and $1$. Its periods vary and satisfy
 
@@ -164,6 +239,22 @@ Francisco Braun, Luis Renato Gonçalves Dias and Jean Venato-Santos. [Surjectivi
 
 M. Sabatini. [Commutativity of flows and injectivity of nonsingular mappings](https://doi.org/10.4064/ap76-1-16). Annales Polonici Mathematici 76 (2001), conventions on p. 161, Lemmas 4–5 and Theorem 2, pp. 164–166.
 
+### SharpReal
+
+Francisco Braun, Filipe Fernandes, Janusz Gwoździewicz and Bruna Oréfice-Okamoto. [A sharp degree bound in the real Jacobian conjecture](https://arxiv.org/abs/2605.12302v2). Preprint, version 2 of 24 May 2026. Introduction, §1 and §6, pp. 1–3 and 27–29, Lemmas 6.1–6.4 and Corollary 6.5. The proof in §§2–5 for degree six was not checked.
+
+### GutRab
+
+Carlos Gutiérrez and Roland Rabanal. [The Markus-Yamabe Conjecture for Differentiable vector fields of R²](https://arxiv.org/abs/math/0311386v2). Version 2 of 13 August 2004. Statements (a) and (b) in the abstract on p. 1. The proof was not read.
+
+### CimaEss
+
+Anna Cima, Arno van den Essen, Armengol Gasull, Engelbert Hubbers and Francesc Mañosas. [A polynomial counterexample to the Markus-Yamabe Conjecture](https://www.cs.ru.nl/E.Hubbers/pubs/yamabe.pdf). Author's copy, pp. 1–4, Theorem 1.1 and §2. Published in Advances in Mathematics 131 (1997).
+
+### WeakMY
+
+Álvaro Castañeda, Gerardo Honorato and Francisco Valenzuela-Henríquez. [The weak Markus-Yamabe conjecture fails in dimension 14](https://arxiv.org/abs/2608.05392v1). Preprint, version 1 of 5 August 2026. Introduction and Lemmas 2.2–2.3, pp. 1–3. The construction in §§4–5 was not checked.
+
 ### BJMSpheres
 
 Francisco Braun, Zbigniew Jelonek and Maria Michalska. [Global invertibility of polynomial mappings and connectedness of preimages of large spheres](https://arxiv.org/abs/2610.33875v2). Preprint, v2 (October 2026), Lemma 1.1, p. 2, Theorem 2.2 and Corollary 2.3, p. 3, and Theorem 2.8, starting on p. 6. The parity result is quoted there from real algebraic geometry.
@@ -174,7 +265,11 @@ Lubomir Gavrilov. [Isochronicity of plane polynomial Hamiltonian systems](https:
 
 ### DongIso
 
-Guangfeng Dong. [Topological properties on isochronous centers of polynomial Hamiltonian differential systems](https://arxiv.org/abs/2104.12988v8). Preprint, v8 (2023), equations (1.2)–(1.3), Theorem 1.2 and Corollary 1.3, pp. 2–3, proofs on pp. 16–17. We have not independently verified the analytic continuation argument in Theorem 1.2.
+Guangfeng Dong. [Topological properties on isochronous centers of polynomial Hamiltonian differential systems](https://arxiv.org/abs/2104.12988v8). Preprint, v8 (2023), equations (1.2)–(1.3), Theorem 1.2 and Corollary 1.3, pp. 2–3, proofs on pp. 16–17. For the counterexample to Theorem 1.2 see Dong and Yang, Example 5.1.
+
+### DongYangIso
+
+Guangfeng Dong and Jiazhong Yang. [Isochronous Hamiltonian centers, boundary cycles, and the monodromy of a polynomial pencil](https://arxiv.org/abs/2612.20379v1). Preprint, v1 (13 December 2026), introduction, pp. 1–2, Theorems 1.2–1.4 and Corollary 1.5, pp. 3–5, §5.1, Example 5.1 and the following remark, pp. 23–25. We checked the example and cite the general criteria as stated.
 
 ### GMY
 

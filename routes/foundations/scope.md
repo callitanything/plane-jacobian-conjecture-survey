@@ -46,6 +46,14 @@ For a book-length account, see [van den Essen](#vdemonograph). The chapters on i
 
 In the historical reconstruction, one eliminates a variable and follows a branch of a fiber of the first coordinate. At a finite smooth point the nonzero Jacobian makes the second coordinate a local parameter. At infinity take a parameter $s$ with $x=s^{-m}$, $m>0$. The system obtained by differentiating along the branch contains $x'(s)=-ms^{-m-1}$. Evaluating this system at $s=0$ as if it were a nonsingular system of finite numbers is invalid. In particular it cannot certify an unramified second coordinate there. See [Rodríguez Díaz, p. 5, equation (8)](#kraus). This is a diagnostic for modern proofs too. Any inference about ramification on a compactified fiber must include the pole orders of the original coordinates.
 
+### Later claims that were withdrawn
+
+The record also contains recent corrections. An article of 2022 in Differential Equations announced a proof for two variables. Its [retraction note](#deretract) of 2 June 2023 says that the main results "have not been strictly proven". Certain formulas hold only when an auxiliary function vanishes identically, and even then a further step needs a proof.
+
+Authors have withdrawn preprints in both directions. A preprint with a general proof was withdrawn in August 2026 with the comment ["The main result is not true"](#integralwd). A preprint with an example in five variables was withdrawn one day after submission because of ["a crucial mistake in the proof"](#fivewd). Withdrawal removes that argument as evidence. The five-variable existence claim has an independent proof. Appending two identity coordinates to the map below gives a collision in dimension five by a different route.
+
+The guide explains [what to check in a claimed proof](../../guides/README.md#claimed-proofs-and-formal-proofs).
+
 ## Examples that test the hypotheses
 
 Each example drops a specific input. They also test arguments that use the Keller condition only through local consequences.
@@ -61,13 +69,19 @@ Each example drops a specific input. They also test arguments that use the Kelle
 
 ### A real local diffeomorphism
 
-Over $\mathbb C$, a polynomial without a zero is constant. This step fails over $\mathbb R$. [Pinchuk, §2](#pinchuk) constructs a real map using $t=xy-1$, $h=t(xt+1)$, $f=(xt+1)^2(t^2+y)$ and $P=f+h$. His choice of $Q$ gives
+Over $\mathbb C$, a polynomial without a zero is constant. This step fails over $\mathbb R$. [Pinchuk, §2](#pinchuk) constructs a real map using $t=xy-1$, $h=t(xt+1)$, $f=(xt+1)^2(t^2+y)$ and $P=f+h$. With the second component as given in [Campbell, formula (1)](#campbellreal),
+
+$$
+Q=-t^2-6th(h+1)-170fh-91h^2-195fh^2-69h^3-75fh^3-\tfrac{75}4h^4
+$$
+
+the degrees of $P,Q$ are $10$ and $25$, and exact expansion gives
 
 $$
 J(P,Q)=t^2+f^2+\big(t+f(13+15h)\big)^2.
 $$
 
-If $t=0$, then $f=1/x\ne0$. Thus the determinant is strictly positive. It varies with the point. [Campbell, §§2–2.1](#campbellreal) explains the failure of injectivity and the behavior of level sets. [Drużkowski, pp. 163–164](#druz) distinguishes the real and complex **nowhere-zero** formulations. Replacing complex coordinates by real and imaginary parts doubles the number of variables. The resulting real determinant is the squared modulus of the complex one. A fixed real dimension two does not cover a complex plane by this operation.
+If $t=0$, then $f=1/x\ne0$. Thus the determinant is strictly positive. It varies with the point. The map is not injective. At $(1,0)$ and at $(-1,-2)$ one has $xt+1=0$, hence $f=h=0$, and $t=-1$ or $t=1$. Both points go to $(0,-1)$. A [2026 survey by Żołądek, pp. 162 and 203](#zolsurvey), states that Pinchuk's paper contains mistakes and that its map is not a counterexample. The two calculations here use only the formulas displayed above and can be repeated by substitution. [Campbell, §§2–2.1](#campbellreal) explains the failure of injectivity and the behavior of level sets. [Drużkowski, pp. 163–164](#druz) distinguishes the real and complex **nowhere-zero** formulations. Replacing complex coordinates by real and imaginary parts doubles the number of variables. The resulting real determinant is the squared modulus of the complex one. A fixed real dimension two does not cover a complex plane by this operation.
 
 ### A genuine polynomial collision in three variables
 
@@ -89,7 +103,63 @@ $$
 
 all map to $(-1/4,0,0)$. Rescaling the first target coordinate gives determinant one and preserves the collision. Appending identity coordinates gives examples in every dimension at least three. The [Archive of Formal Proofs entry](#afp) attributes the announced map to Levent Alpöge. The displayed expressions match its theory. [Check the identity and the three images](../../tools/check_collision.py) with `python3 -I tools/check_collision.py` from the survey directory. It expands all six determinant terms in $\mathbb Z[x,y,z]$ and substitutes the points using exact fractions. We did not rebuild Isabelle.
 
-A second check is visible in $F_3=x(2-3xy-x^2z)$. An automorphism takes a coordinate to an irreducible polynomial. Thus even this component precludes an inverse. Neither check exhibits a two-dimensional self-map. Restricting to a plane through the inputs generally leaves three outputs, and projecting to two outputs changes the determinant to a minor. Any proposed descent needs a new proof of a constant, nonzero two-dimensional Jacobian.
+A second check is visible in $F_3=x(2-3xy-x^2z)$. An automorphism takes a coordinate to an irreducible polynomial. Thus even this component precludes an inverse.
+
+**Injectivity on one hyperplane.** Exactly one of the three inputs lies on $x=0$. In fact,
+
+$$
+F(0,y,z)=(z+4y^2,y,0).
+$$
+
+The restriction maps this plane isomorphically onto the target plane with third coordinate zero. Its inverse sends $(u,v,0)$ to $(0,v,u-4v^2)$, as in [Gao, proof of Theorem A.1, step 2](../finite-maps/trace.md#gaotrace).
+For a Keller map of $\mathbb C^2$, injectivity on a single source line already forces a polynomial automorphism by [Gwoździewicz, Theorem 1.1](../curves/fibers.md#oneline).
+Thus the same test with a hyperplane fails in dimension three.
+
+Could one keep the collision by restricting to a different plane? The three inputs span the plane $y=-3x/2$.
+Use $(x,z)$ as coordinates and keep the first two outputs. The collision persists, but now $c=1-3x^2/2$.
+Where $c=0$, both $z$-derivatives $c^3$ and $3xc^2$ vanish, so the two-dimensional Jacobian vanishes there.
+
+### Why this construction does not descend to the plane
+
+The example has a short description by cubic forms. With $c=1+xy$ as above, expansion gives
+
+$$
+2F_1x^3-F_2x^2c+2xc^2-F_3c^3=0 .
+$$
+
+Thus the target point $(F_1,F_2,F_3)$ determines the binary cubic
+
+$$
+G(X,C)=2F_1X^3-F_2X^2C+2XC^2-F_3C^3,
+$$
+
+whose coefficient of $XC^2$ is fixed, and the source point supplies the root $[x:c]$. The partial derivatives at that root are
+
+$$
+G_X(x,c)=2c,\qquad G_C(x,c)=-2x .
+$$
+
+They do not vanish together, so the marked root is always simple. Conversely, a simple root has a unique representative $(x,c)$ with this normalization. The two equations then recover $y$. It is $(c-1)/x$ where $x\ne0$ and $F_2-3F_1x/c$ where $c\ne0$. The definitions of $F_3$ and $F_1$ recover $z$ on the same two sets. The source is therefore the space of cubics of this kind with a marked simple root, and the map forgets the mark. A general cubic has three roots, so the geometric degree is three. When two roots collide, the corresponding source points escape to infinity.
+
+[Van Dobben de Bruyn, Appendix A](#dobbende) gives a coordinate-free version. Identify the space of $n$ unordered points on $\mathbb P^1$ with $\mathbb P^n$. Adding a marked point is a map
+
+$$
+\varphi:\mathbb P^1\times\mathbb P^{n-1}\longrightarrow\mathbb P^n .
+$$
+
+Remove a hyperplane $H$ from the target, and $\varphi^{-1}(H)$ and the ramification divisor $R$ from the source. For $n=3$ the remaining source is an affine space exactly when $H$ is tangent, but not osculating, to the curve of triple points (Theorem A.7).
+
+**The same recipe with two points fails.** For $n=2$ both $R$ and $\varphi^{-1}(H)$ have bidegree $(1,1)$ in $\mathbb P^1\times\mathbb P^1$. The first is the diagonal, with an antisymmetric equation. The second has a symmetric equation. Their quotient is a nonconstant function without zeros or poles on the complement. An affine plane has no such function. For $n=3$ the bidegrees are $(2,1)$ and $(1,1)$. They form a basis of $\mathbb Z^2$, as the Picard group requires. This calculation concerns the recipe with two points. It says nothing about other maps of the plane.
+
+Other partial results have different scopes and different status.
+
+| Result | Status and scope |
+| --- | --- |
+| [Graded plane Keller maps are invertible](../polynomials/newton.md#a-grading-of-the-whole-map) | Preprint. The displayed example is graded, with weights $1,-1,-2$ for $x,y,z$. The preprint excludes graded examples in the plane. |
+| [A note on forgetting a root](#rootnote) | Repository note without external review. It starts from the cubics $CT^3-2T^2U+\beta TU^2-2AU^3$ with $\beta$ constant and a polynomial root $[t:u]$ in two variables, $t,u$ coprime. It proves that $(A,C)$ is never a Keller map. We followed this proof. Other choices of the fixed coefficients are treated only in a remark. |
+| [Poles hidden along a line or a hyperbola](#polehide) | Deposit of July 2026. Its repository reports a gap in the proof of one theorem and has **suspended** the claim of completeness for the case of a line. |
+
+In dimension three the construction is flexible. A [repository note](#fiberfam) gives a map of determinant one and geometric degree $n$ for every $n\ge3$. It replaces the cubic by the tangent lines of other plane curves. None of these results excludes a plane counterexample that arises in another way.
 
 ## What a disproof would have to deliver
 
@@ -123,6 +193,10 @@ Lázaro O. Rodríguez Díaz. [On the origin of the Jacobian conjecture](https://
 
 Ludwik M. Drużkowski. [The Jacobian conjecture: survey of some results](https://doi.org/10.4064/-31-1-163-171). Banach Center Publications 31 (1995), 163–171, §1 and §4. Historical survey.
 
+### ZolSurvey
+
+Henryk Żołądek. [The Jacobian Conjecture. Algebra, topology and dynamics](https://doi.org/10.18778/8445-238-7.11). Survey chapter, Łódź University Press, 21 December 2026. Page 162 and Proposition 4.2 on p. 203, on Pinchuk's formulas, and §5.2 on pp. 209–211, on the [Markus–Yamabe problem](../analysis/analytic.md#a-spectral-condition-in-the-real-plane). Only these passages were compared.
+
 ### Pinchuk
 
 Sergey Pinchuk. [A counterexample to the strong real Jacobian conjecture](https://doi.org/10.1007/BF02571929). Mathematische Zeitschrift 217 (1994), 1–4. Printed title and formulas on pp. 1–3, especially Lemmas 2.1–2.2 and the final sum of squares.
@@ -130,6 +204,34 @@ Sergey Pinchuk. [A counterexample to the strong real Jacobian conjecture](https:
 ### CampbellReal
 
 L. Andrew Campbell. [Pinchuk maps, function fields, and real Jacobian conjectures](https://arxiv.org/abs/1202.2949v4). Version 4 (2013), §§2–2.1, pp. 2–4, and §3, p. 11, on the two inputs for [Vitushkin's rational map](../arithmetic/bidisc.md#which-examples-are-defined-on-the-whole-bidisc).
+
+### DobbenDe
+
+Remy van Dobben de Bruyn. [Divisors in projective bundles over the projective line whose complement is affine space](https://arxiv.org/abs/2608.27341v2). Preprint, version 2 of 14 September 2026, which corrects the main theorem. Introduction, Theorem 1 and Appendix A, pp. 1–2 and 7–10, especially Theorems A.2 and A.7 and Lemmas A.5–A.6.
+
+### RootNote
+
+Aaron Casas. [No plane Keller map arises from the root-forgetting construction](https://github.com/sasac27/keller-plane-obstruction/tree/3addb7945191444e278da7991a7b2320fa334a10). Repository note of 26 July 2026, produced in collaboration with an AI system. Read in full, 3 pages. The README says that Lean checks two identities and that the rest was checked by hand.
+
+### PoleHide
+
+Liam Corrigan and Claude (Fable 5, Anthropic). [Sterility of triangular pole-hiding over lines and hyperbolas in ℂ²](https://doi.org/10.5281/zenodo.21518214). Zenodo, 23 July 2026. Only the description and the README of the [repository](https://github.com/claudes-world/jacobian-plane-sterility/tree/bc95b2eb1c09133bb397d5af2f7af72ea4854027), revision of 19 October 2026, were read. The README reports the gap in Theorem 3.1 and the suspension.
+
+### FiberFam
+
+Alexis Gallagher. [An infinite family of counterexamples to the Jacobian Conjecture in dimension three: every generic fiber degree n ≥ 3 occurs](https://doi.org/10.5281/zenodo.21479195). Zenodo, 20 July 2026. The description, the provenance note and `RESEARCH.md`, §§1–5, in the [repository](https://github.com/algal/jacobianfun/tree/6a7a4ab2dd1b5b8d2615cd318c28da5c3f3eac15) were read. The provenance note says that the work had substantial AI assistance. The general determinant formula was not checked here.
+
+### DeRetract
+
+V. V. Amel'kin. [Retraction Note: Proof of the Jacobian Conjecture in the Two-Dimensional Case and Global Isochronous Centers of Polynomial Hamiltonian Differential Systems](https://doi.org/10.1134/S001226612303014X). Differential Equations 59 (2023), 439. Text of the note on the publisher's page. The retracted article was not read.
+
+### IntegralWd
+
+Jean-Yves Charbonnel. [Integral curves and Jacobian Conjecture](https://arxiv.org/abs/2304.14675v5). Withdrawn preprint, version 5 of 6 August 2026. Abstract and author's comment only.
+
+### FiveWd
+
+Sergey Sverchkov. [A Counterexample to the Global Injectivity of a Jacobian Mapping in ℂ⁵ and Its Analytical Roots](https://arxiv.org/abs/2607.20049v2). Withdrawn preprint, version 2 of 23 July 2026. Abstract and author's comment only.
 
 ### AFP
 

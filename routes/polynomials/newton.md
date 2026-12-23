@@ -59,6 +59,59 @@ For $\lambda>0$, a finite pole of $h$ of order $j$ at a root of $A$ of multiplic
 
 A different edge can be ruled out by a residue. Normalize $c=1$. Since $y\thinspace dx-Q\thinspace dP$ is closed on the plane, it is $dH$ for a polynomial $H$. On a branch of $P=0$ this gives $dH=y\thinspace dx$. A Puiseux series starting with $y=c_1x^{-1}+\cdots$, $c_1\ne0$, gives a nonzero residue, impossible for a derivative. A slope-one edge with a nonzero characteristic root in this chart would give just such a branch. See [Makar-Limanov, pp. 8–10](#mlpolygon). Applying the argument after choosing the axes correctly is stronger than retaining the possible translated slope-one root in [Q0002](../../cases/Q0002.md). The same paper gives a positive-genus comparison on p. 10. Exactness of $y\thinspace dx$ on one smooth curve alone is insufficient to characterize a line.
 
+## How large must a counterexample be
+
+The bounds in this section concern the **degrees of the two polynomials**. The number $N$ of points in a general fiber is a different quantity. The automorphism $(x+y^d,y)$ has degree $d$ and $N=1$. Lower bounds for $N$ are in [the table of low geometric degrees](../curves/boundary.md#jaswal).
+
+A first bound needs only the greatest common divisor. Start with any counterexample. While one degree divides the other, subtract a multiple of a power of one component from the other, as at the start of this chapter. This never raises the larger degree. It ends at a counterexample with degrees $mg$ and $ng$, $\gcd(m,n)=1$ and $m,n\ge2$. Heitmann's theorem, reproved in [GGV, §6](#ggvshape), gives $g\ge16$ for every counterexample. The larger of $m,n$ is at least three. Hence the original counterexample already has a component of degree at least $48$. The stronger bounds exclude individual shapes of the Newton polygon.
+
+| Claim about $D=\max(\deg P,\deg Q)$ for a counterexample | Kind of evidence |
+| --- | --- |
+| $D>100$ | Journal article by [Moh](#moh), 1983. [Guccione and collaborators, pp. 1–2](#gghvdeg), note that it gives a detailed proof only for the smallest case, which has degree 64. |
+| $D>104$ | [Nguyen, Theorem 3.6](#nguyendeg), with a journal version. The proof assumes Moh's bound. It also uses a theorem of Żołądek on greatest common divisors, discussed below. |
+| $D\ge125$, or the degrees are 72 and 108 | [Guccione and collaborators, Theorem 2.1](#gghvdeg), a preprint of 2022. |
+| $D\ge125$ | Two computer calculations, by [Helali](#helalideg) and by [Suzuki](#suzukideg). Both start from the reduction in the 2022 preprint. |
+| $D>404$ | A [public Lean development](#leandeg) of 22 December 2026. We found no independent replay. |
+
+**The step to 104.** Moh's bound leaves the degrees 101 to 104. For 102 and 104 Nguyen needs to exclude the greatest common divisors 34 and 26, each twice a prime. In case 4 of Theorem 3.6 the preprint gives $84$ twice where the third positive multiple of $26$ below $104$ is $78$. Indeed $\gcd(84,104)=4$ and $\gcd(78,104)=26$. A separate issue concerns the input, a theorem of Żołądek from 2008. [GGV, p. 2 and p. 36](#ggvshape), object to a lemma on which that theorem relies. Their own Corollary 7.9 excludes twice a prime only for the **smallest** greatest common divisor among all counterexamples. That is not a statement about a pair of prescribed degrees. We have not settled whether the step can be repaired.
+
+**The step to 125.** The 2022 preprint lists ten shapes with $D\lt125$. It takes five as excluded in earlier work, excludes four more, and leaves one shape for the degrees 72 and 108. Helali and Suzuki report exact calculations that exclude it. Helali's description states that the bound 125 remains conditional on the correctness and completeness of the published reduction and on its faithful transcription. We did not run either calculation.
+
+**The claim through 404.** The formal statement is short enough to compare with the conjecture. Let $K$ be a field of characteristic zero and let $P,Q\in K[x,y]$ have total degrees at most $404$. If $P_xQ_y-P_yQ_x$ is a nonzero constant, then the substitution homomorphism $K[x,y]\to K[x,y]$ with $x\mapsto P$, $y\mapsto Q$ is bijective. The development also derives the two polynomial identities of a two-sided inverse. This is JC(2) with a bound on the degree. The README reports that the finite lists of shapes are proved complete inside Lean and that only the three standard axioms occur. If an independent build confirms this, the bound does not depend on the 2022 reduction. We read the definitions and the final statements, and built nothing. See [how to read such a claim](../../guides/README.md#claimed-proofs-and-formal-proofs).
+
+### A family excluded by residues
+
+Most exclusions compare finitely many coefficients. The following argument of [Niedbala Giraudin](#residuefam) treats infinitely many pairs of degrees at once. It is a preprint whose author states that specialists have not examined it.
+
+Let $m\ge2$ and $n=2m-1$. The family consists of standard pairs in the sense of [GGV, Definition 4.3](#ggvshape) with degrees $25m,25n$ and $J(P,Q)=\kappa\ne0$. In [Standing data 1.1](#residuefam) the starting triple is $((5,20),(1,0),(5,-1))$, and the next edge direction of $P$ counterclockwise from $(1,0)$ satisfies $(-1,1)\lt\mathrm{Succ}_P(1,0)\lt(-1,0)$. See [GGV, Definitions 3.4 and 6.2](#ggvshape). Lemma 3.1 uses this direction constraint. Put $t=xy^5$ and rescale as in (D1). On the edge with weight $5i-j$ the leading forms are $x^mh(t)^m$ and $\mu x^nh(t)^n$. Here $\mu\ne0$, the polynomial $h$ is monic of degree four, $h(0)\ne0$, and $h$ has a root of multiplicity exactly two. The proof rests on three facts from the preprint.
+
+1. **The left side of the polygon (Lemma 3.1).** For some polynomial $g$ the substitution $x=zv^4+g(v)$, $y=v^{-1}$ turns $P,Q$ into polynomials $\widehat P,\widehat Q$ in $z,v$ whose bracket is $-\kappa v^2$.
+2. **The right side (Corollary 4.2 and Lemma 4.3).** Let $\Gamma$ be a general fiber of $\widehat P$, completed to a smooth projective curve. At its places at infinity $y$ vanishes. A pole of $\widehat Q$ can occur only over a double root $c$ of $h$. If there is one, exactly two places lie over $c$. At them $y$ has orders $n$ and $1$, $\widehat Q$ has poles of orders $n$ and $1$, and $y\widehat Q$ takes the values $-G_c/n$ and $G_c$ with $G_c\ne0$. Moreover $G_c^3=C/U_c$, where $U_c$ is the coefficient of $(t-c)^2$ in $th(t)$ at $c$ and $C\ne0$ does not depend on $c$.
+3. **Two double roots (Lemma 5.1).** If $h=(t-c_1)^2(t-c_2)^2$ with $c_1\ne c_2$, then $c_1^2-3c_1c_2+c_2^2=0$.
+
+Consider the form $\omega=y^2\widehat Q\thinspace d\widehat Q$ on $\Gamma$. On the fiber
+
+$$
+d\widehat Q=-\kappa v^2\thinspace\frac{dv}{\widehat P_z},
+$$
+
+so the factor $v^2$ cancels $y^2=v^{-2}$ at the points with $v=0$. A general fiber has $\widehat P_z\ne0$ there. Thus $\omega$ is regular at all finite points, and also at each place at infinity where $\widehat Q$ is regular. At the remaining places write $\omega=(y\widehat Q)^2\thinspace d\widehat Q/\widehat Q$. A pole of order $r$ of $\widehat Q$ contributes the residue $-r$ of $d\widehat Q/\widehat Q$. The residue theorem gives
+
+$$
+0=\sum_c\left(-n\thinspace\frac{G_c^2}{n^2}-G_c^2\right)
+=-\frac{2m}{2m-1}\sum_cG_c^2 .
+$$
+
+The sum runs over the double roots at which $\widehat Q$ has a pole. There are at most two.
+
+* **None.** Then $\widehat Q$ is constant on each component of $\Gamma$, although $dP$ and $dQ$ are independent at every point of the plane.
+* **One.** Then $G_c^2=0$, contrary to $G_c\ne0$.
+* **Two.** Now $G_{c_1}^2=-G_{c_2}^2$. Cubing and using fact 2 gives $U_{c_1}^2=-U_{c_2}^2$. Since $U_{c_i}=c_i(c_1-c_2)^2$, this says $c_1^2+c_2^2=0$. Fact 3 then gives $c_1c_2=0$, contrary to $h(0)\ne0$.
+
+Fact 3 comes from a differential equation. After removing constant multiples of powers of $P^{1/m}$ from $Q$, the first remaining coefficient yields a rational solution $\psi$ of $5u\psi'-4u'\psi=u$ with $u=th(t)$. Comparing leading terms at poles shows that $\psi$ is a polynomial. The same comparison at the roots of $u$ gives $\psi(0)=0$, $\psi'(0)=1$, $\psi(c_i)=0$, $\psi'(c_i)=-1/3$. The degree is at most four, so $\psi=t(t-c_1)(t-c_2)(\alpha t+\beta)$. The three derivatives determine $\alpha,\beta$ and leave exactly the condition on $c_1,c_2$.
+
+We checked the residue calculation and the derivation of fact 3 from the differential equation. We did not check facts 1 and 2 or the classification that produces the family. The conclusion covers one shape. Another shape with degrees 50 and 75, for example, lies outside it.
+
 ## Three levels of a coefficient criterion
 
 **A fixed pair.** Suppose $P$ is monic of degree $n>0$ in $y$. Put $t=P^{-1/n}$ with the leading choice $y^{-1}$ and expand $Q=\sum_j g_j(x)t^j$. [Abhyankar, (20.2) and (20.4)](#abh) gives the equivalence
@@ -169,7 +222,7 @@ Leonid Makar-Limanov. [On the Newton polytope of a Jacobian pair](https://arxiv.
 
 ### GGVshape
 
-Jorge A. Guccione, Juan J. Guccione and Christian Valqui. [On the shape of possible counterexamples to the Jacobian Conjecture](https://arxiv.org/abs/1401.1784v3). Version of 2016. Theorem 2.6 and Remark 2.7, §4 on minima and standard pairs, Proposition 5.20 and Corollary 5.21, §7 on the earlier proof and Corollary 7.9 on p. 45.
+Jorge A. Guccione, Juan J. Guccione and Christian Valqui. [On the shape of possible counterexamples to the Jacobian Conjecture](https://arxiv.org/abs/1401.1784v3). Version of 2016. Theorem 2.6 and Remark 2.7, Definition 3.4 on successors, §4 on minima and standard pairs, Proposition 5.20 and Corollary 5.21, Definition 6.2 on starting triples, §6 on the bound for the greatest common divisor, §7 on the earlier proof and Corollary 7.9 on p. 45.
 
 ### GGHValg
 
@@ -185,7 +238,31 @@ Kyungyong Lee and Li Li. [On the two-dimensional Jacobian conjecture: Magnus' fo
 
 ### Moh
 
-T. T. Moh. [On the Jacobian conjecture and the configurations of roots](https://gdz.p.sub.uni-goettingen.de/download/pdf/PPN243919689_0340/LOG_0011.pdf#page=3). Journal für die reine und angewandte Mathematik 340 (1983), 140–212. Introductory description of discs and approximate roots on pp. 141–142 only. No degree bound from the article is used. [DOI](https://doi.org/10.1515/crll.1983.340.140). The Göttingen scan ends on p. 212. The DOI metadata list p. 213 as the last page.
+T. T. Moh. [On the Jacobian conjecture and the configurations of roots](https://gdz.p.sub.uni-goettingen.de/download/pdf/PPN243919689_0340/LOG_0011.pdf#page=3). Journal für die reine und angewandte Mathematik 340 (1983), 140–212. Introductory description of discs and approximate roots on pp. 141–142 only. The [degree bound](#how-large-must-a-counterexample-be) is quoted from the later papers named there. Its proof was not read. [DOI](https://doi.org/10.1515/crll.1983.340.140). The Göttingen scan ends on p. 212. The DOI metadata list p. 213 as the last page.
+
+### GGHVdeg
+
+Jorge A. Guccione, Juan J. Guccione, Rodrigo Horruitiner and Christian Valqui. [Increasing the degree of a possible counterexample to the Jacobian Conjecture from 100 to 108](https://arxiv.org/abs/2204.14178v1). Preprint, 2022. Introduction, Theorem 2.1, the table on p. 3 and §3, pp. 1–5. The calculations in §§4–6 were not checked.
+
+### NguyenDeg
+
+Nguyen Thi Bich Thuy. [Some classes satisfying the 2-dimensional Jacobian conjecture and a proof of the complex conjecture until degree 104](https://arxiv.org/abs/1902.05923v5). Version 5 (2025), §3, pp. 10–12, Theorems 3.1–3.6. The arXiv page names a [journal version](https://doi.org/10.2989/16073606.2025.2482655) in Quaestiones Mathematicae 48 (2025), which was not compared.
+
+### HelaliDeg
+
+Billel Helali. [Exact Computer-Assisted Exclusion of the (72,108) Frontier in the Two-Dimensional Jacobian Problem](https://doi.org/10.5281/zenodo.21479814). Zenodo, version 1.0.1, 21 July 2026. Only the depositor's description was read. No code was run.
+
+### SuzukiDeg
+
+Eiki Suzuki. [Exclusion of the (8,28) Newton-Polygon Case in the Plane Jacobian Conjecture](https://doi.org/10.5281/zenodo.21483635). Zenodo, version 1.1.4, 22 July 2026. Only the depositor's description was read. No code was run.
+
+### LeanDeg
+
+Siqi Liu. [A Lean proof of the Jacobian conjecture in two variables through degree 404](https://github.com/siqiliu-tsinghua/jc2/tree/330c2d843f7b4c6dbb2273a6e330c236340a276d). Public repository, revision of 22 December 2026. README, `J2/Basic.lean` with the definitions `Keller`, `IsAuto` and `JC₂`, `J2/Field404.lean` with `jc2_le_404_field`, and the restatement in `Checks/Field404.lean`. The README states that the project was completed with the assistance of an AI system. The proof files were not read and nothing was built.
+
+### ResidueFam
+
+David Niedbala Giraudin. [A residue obstruction for the whole family F2 in the plane Jacobian problem](https://hexagonmath.org/2611.00685v1). Hexagon preprint v1, dated 19 November 2026. Read in full, 5 pages. The [scope section](https://hexagonmath.org/pdf/2611.00685v1) says that the argument was checked only by the author with AI assistance.
 
 ### GGHVint
 

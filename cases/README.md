@@ -12,16 +12,16 @@ A source belongs to the subject of its home chapter. Primary counts use the firs
 
 | Subject | Chapters | Sources | Primary cases | All cases | Proof | Construction | Existence |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Statements and existence](../routes/README.md#statements-and-existence) | 3 | 33 | 1 | 6 | 4 | 5 | 3 |
-| [Polynomials on the plane](../routes/README.md#polynomials-on-the-plane) | 17 | 85 | 22 | 61 | 59 | 44 | 4 |
-| [Collisions and finite maps](../routes/README.md#collisions-and-finite-maps) | 16 | 75 | 25 | 54 | 53 | 36 | 5 |
-| [Curves and infinity](../routes/README.md#curves-and-infinity) | 27 | 127 | 43 | 78 | 76 | 54 | 4 |
+| [Statements and existence](../routes/README.md#statements-and-existence) | 3 | 44 | 1 | 6 | 4 | 5 | 3 |
+| [Polynomials on the plane](../routes/README.md#polynomials-on-the-plane) | 18 | 95 | 22 | 61 | 59 | 44 | 4 |
+| [Collisions and finite maps](../routes/README.md#collisions-and-finite-maps) | 17 | 82 | 25 | 54 | 53 | 36 | 5 |
+| [Curves and infinity](../routes/README.md#curves-and-infinity) | 30 | 139 | 43 | 78 | 76 | 54 | 4 |
 | [Elliptic curves and cubic equations](../routes/README.md#elliptic-curves-and-cubic-equations) | 25 | 66 | 23 | 24 | 24 | 24 | 0 |
-| [Global analysis](../routes/README.md#global-analysis) | 6 | 28 | 3 | 5 | 5 | 3 | 0 |
-| [Arithmetic and change of characteristic](../routes/README.md#arithmetic-and-change-of-characteristic) | 11 | 70 | 6 | 12 | 12 | 10 | 2 |
-| [Operators and moments](../routes/README.md#operators-and-moments) | 3 | 30 | 0 | 7 | 7 | 6 | 1 |
-| [Inversion and tensors](../routes/README.md#inversion-and-tensors) | 5 | 70 | 1 | 3 | 3 | 2 | 2 |
-| **All subjects** | 113 | 584 | 124 | 124 | 121 | 93 | 10 |
+| [Global analysis](../routes/README.md#global-analysis) | 6 | 33 | 3 | 5 | 5 | 3 | 0 |
+| [Arithmetic and change of characteristic](../routes/README.md#arithmetic-and-change-of-characteristic) | 12 | 74 | 6 | 12 | 12 | 10 | 2 |
+| [Operators and moments](../routes/README.md#operators-and-moments) | 4 | 40 | 0 | 7 | 7 | 6 | 1 |
+| [Inversion and tensors](../routes/README.md#inversion-and-tensors) | 5 | 71 | 1 | 3 | 3 | 2 | 2 |
+| **All subjects** | 120 | 644 | 124 | 124 | 121 | 93 | 10 |
 
 Cases tag 101 chapters and cite 243 source entries directly. A chapter can cover work beyond the case collection. A citation may explain a failed test.
 
@@ -31,6 +31,7 @@ Cases tag 101 chapters and cite 243 source entries directly. A chapter can cover
 * [A curve must approach a branch value](../routes/curves/approach.md) — [Q0077](Q0077.md), [Q0079](Q0079.md)
 * [Recovering the plane from weighted parts](../routes/polynomials/arcs.md) — [Q0075](Q0075.md), [Q0076](Q0076.md)
 * [Integral points, radii and the lost part of a fiber](../routes/arithmetic/arithmetic.md) — [Q0041](Q0041.md), [Q0077](Q0077.md), [Q0078](Q0078.md)
+* [Pairs over a coefficient curve](../routes/polynomials/base.md) — No case study yet.
 * [A collision on a closed non-Archimedean bidisc](../routes/arithmetic/bidisc.md) — [Q0084](Q0084.md)
 * [Nonproper values and the boundary at infinity](../routes/curves/boundary.md) — [Q0003](Q0003.md), [Q0005](Q0005.md), [Q0006](Q0006.md), [Q0007](Q0007.md), [Q0008](Q0008.md), [Q0011](Q0011.md), [Q0012](Q0012.md), [Q0013](Q0013.md), [Q0014](Q0014.md), [Q0015](Q0015.md), [Q0017](Q0017.md), [Q0021](Q0021.md), [Q0061](Q0061.md), [Q0093](Q0093.md), [Q0100](Q0100.md), [Q0101](Q0101.md), [Q0102](Q0102.md), [Q0103](Q0103.md), [Q0104](Q0104.md), [Q0105](Q0105.md), [Q0106](Q0106.md), [Q0107](Q0107.md), [Q0108](Q0108.md), [Q0109](Q0109.md), [Q0110](Q0110.md), [Q0112](Q0112.md), [Q0117](Q0117.md), [Q0121](Q0121.md), [Q0124](Q0124.md)
 * [When a coefficient must survive](../routes/arithmetic/cartier.md) — [Q0071](Q0071.md)
@@ -38,10 +39,12 @@ Cases tag 101 chapters and cite 243 source entries directly. A chapter can cover
 * [Missing characters on the generic curve](../routes/curves/characters.md) — [Q0072](Q0072.md)
 * [Alternating degree descent on two surfaces](../routes/elliptic/charts.md) — [Q0051](Q0051.md), [Q0052](Q0052.md)
 * [Four points on a line and two nodal curves](../routes/elliptic/chebyshev.md) — [Q0088](Q0088.md)
+* [Choosing inverse images definably](../routes/arithmetic/choice.md) — No case study yet.
 * [How many coefficients detect exactness at a prime?](../routes/arithmetic/coefficients.md) — [Q0080](Q0080.md)
 * [When can two inputs have the same image?](../routes/finite-maps/collisions.md) — [Q0004](Q0004.md), [Q0005](Q0005.md), [Q0006](Q0006.md), [Q0008](Q0008.md), [Q0009](Q0009.md), [Q0010](Q0010.md), [Q0016](Q0016.md), [Q0114](Q0114.md), [Q0115](Q0115.md), [Q0116](Q0116.md), [Q0117](Q0117.md), [Q0119](Q0119.md)
 * [Common zeros in different degrees](../routes/elliptic/common.md) — [Q0043](Q0043.md), [Q0044](Q0044.md), [Q0046](Q0046.md)
 * [Invariant curves and endomorphisms of complements](../routes/polynomials/complements.md) — No case study yet.
+* [Composing Keller maps](../routes/finite-maps/composition.md) — No case study yet.
 * [Can the adjoint map have a curve as its image?](../routes/curves/conics.md) — [Q0033](Q0033.md)
 * [Contact with a critical curve and repeated changes of plane](../routes/elliptic/contact.md) — [Q0036](Q0036.md), [Q0037](Q0037.md), [Q0038](Q0038.md), [Q0039](Q0039.md), [Q0040](Q0040.md), [Q0042](Q0042.md)
 * [Can a local inverse be continued rationally along lines?](../routes/analysis/continuation.md) — No case study yet.
@@ -75,8 +78,10 @@ Cases tag 101 chapters and cite 243 source entries directly. A chapter can cover
 * [A fixed component and intermediate curves of genus zero](../routes/curves/genus.md) — [Q0029](Q0029.md), [Q0030](Q0030.md), [Q0031](Q0031.md), [Q0032](Q0032.md), [Q0033](Q0033.md), [Q0055](Q0055.md)
 * [From a cusp to a coefficient curve](../routes/curves/germs.md) — [Q0018](Q0018.md), [Q0019](Q0019.md), [Q0020](Q0020.md), [Q0022](Q0022.md), [Q0023](Q0023.md), [Q0024](Q0024.md), [Q0025](Q0025.md), [Q0082](Q0082.md)
 * [A genus bound that would produce a polynomial mate](../routes/curves/gonality.md) — [Q0095](Q0095.md), [Q0096](Q0096.md)
+* [Valuations at infinity and degree growth](../routes/curves/growth.md) — No case study yet.
 * [Gradient maps and the number of variables](../routes/inversion/hessian.md) — No case study yet.
 * [Two weighted homogeneous generators](../routes/polynomials/homogeneous.md) — [Q0065](Q0065.md), [Q0074](Q0074.md), [Q0075](Q0075.md)
+* [Degrees of images of lines](../routes/curves/images.md) — No case study yet.
 * [Two pullbacks of area and a trivial field intersection](../routes/finite-maps/intersection.md) — [Q0084](Q0084.md)
 * [Inverse coefficients, trees and changes of dimension](../routes/inversion/inversion.md) — No case study yet.
 * [Wreath products after a change of coordinates](../routes/analysis/iteration.md) — No case study yet.
@@ -91,6 +96,7 @@ Cases tag 101 chapters and cite 243 source entries directly. A chapter can cover
 * [Reduction modulo primes and the role of a degree bound](../routes/arithmetic/modular.md) — [Q0078](Q0078.md)
 * [Moments, constant terms and images of operators](../routes/operators/moments.md) — No case study yet.
 * [A pullback with the same monodromy for every Keller pair](../routes/finite-maps/monodromy.md) — [Q0085](Q0085.md)
+* [Neighborhoods of the line at infinity and flatness](../routes/curves/neighborhoods.md) — No case study yet.
 * [Weighted edges, approximate roots and coefficient tests](../routes/polynomials/newton.md) — [Q0001](Q0001.md), [Q0002](Q0002.md), [Q0003](Q0003.md), [Q0004](Q0004.md), [Q0005](Q0005.md), [Q0006](Q0006.md), [Q0007](Q0007.md), [Q0009](Q0009.md), [Q0010](Q0010.md), [Q0013](Q0013.md), [Q0014](Q0014.md), [Q0016](Q0016.md), [Q0017](Q0017.md), [Q0018](Q0018.md), [Q0021](Q0021.md), [Q0022](Q0022.md), [Q0023](Q0023.md), [Q0059](Q0059.md), [Q0062](Q0062.md), [Q0092](Q0092.md), [Q0094](Q0094.md), [Q0104](Q0104.md), [Q0106](Q0106.md), [Q0110](Q0110.md)
 * [Two nodes and the order of the modular invariant](../routes/elliptic/nodes.md) — [Q0053](Q0053.md), [Q0054](Q0054.md)
 * [Boundary charts and the symmetries of a single component](../routes/polynomials/normalized.md) — [Q0082](Q0082.md), [Q0083](Q0083.md)
@@ -139,6 +145,7 @@ Cases tag 101 chapters and cite 243 source entries directly. A chapter can cover
 * [Counting functions near a node](../routes/elliptic/valuation.md) — [Q0054](Q0054.md), [Q0055](Q0055.md)
 * [Fractional powers, flows and interpolation on a line](../routes/polynomials/variation.md) — [Q0025](Q0025.md), [Q0026](Q0026.md), [Q0027](Q0027.md), [Q0116](Q0116.md)
 * [Jacobi polynomials and a prescribed Jacobian on a cubic](../routes/elliptic/weights.md) — [Q0038](Q0038.md), [Q0039](Q0039.md), [Q0044](Q0044.md), [Q0046](Q0046.md)
+* [Generalized Weyl algebras and the quadric cone](../routes/operators/weyl.md) — No case study yet.
 * [Two groups of vanishing cycles and one differential equation](../routes/elliptic/wronskian.md) — [Q0086](Q0086.md)
 
 ## By purpose

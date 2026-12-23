@@ -128,6 +128,8 @@ Consequently the assertion restricted to potentials having an affine direction i
 
 [Tang, Theorem 1.1](#tang) states that every four-variable Keller potential over $\mathbb C$ either has invertible gradient or is of the doubling form after a linear change. This is enough for JC(2) to imply HC(4). [Adamus and Hajto, Theorem 1.1 and Corollary 12.1](#affdir) state the stronger existence of an affine direction over an algebraically closed field, and separate out precisely the doublings with a noninjective plane map. Over an arbitrary field, their linear coordinates in this alternative can be over its algebraic closure. Their Remark 9.1 credits Tang for the dichotomy and the strategy of the weight analysis.
 
+[Little](#leanhess) has deposited a Lean development of the equivalence, with a proof informed by Tang's preprint. The stated theorem concerns an algebraically closed field $K$ of characteristic zero. It says that JC(2) over $K$ is equivalent to HC(4) over $K$, both in the form with a two-sided polynomial inverse. Over any field of characteristic zero the displayed theorem `hc4_of_planarJC2` assumes planar injectivity and proves injectivity of polynomial gradients in four variables with Hessian determinant one. Neither conjecture is proved. The description says that external mathematical review is pending, and we built nothing. See [what a formal proof certifies](../../guides/README.md#claimed-proofs-and-formal-proofs).
+
 The dimension issue appears already in [de Bondt, Theorem 2.2](#lowhess). In at most three variables one can arrange, by a linear change and positive weights, that the leading form still has nonzero Hessian determinant. For a **constant** nonzero determinant the weight of that determinant must then be zero. In his proof of Theorem 2.1 this forces a pattern of zero entries below the anti-diagonal for degree at least three. The reversed gradient becomes triangular with constant nonzero diagonal.
 
 In four variables, if $E$ is the maximum weight for $h$ and $h_w$ the leading form, every term of the Hessian determinant has weight at most
@@ -161,6 +163,10 @@ Elżbieta Adamus and Zbigniew Hajto. [The Legendre potential and invertibility c
 ### Tang
 
 Qiyue Tang. [Equivalence of the Four-Variable Hessian and Planar Jacobian Conjectures](https://hexagonmath.org/2611.00156v2). Hexagon preprint v2, posted 6 November 2026. [text](https://hexagonmath.org/pdf/2611.00156v2), Theorem 1.1 and Lemma 1.2 on pp. 3–4, §5 on p. 30. The [disclosure](../../guides/README.md#preprint-disclosures) lists a mix of human and AI writing and human understanding of some parts.
+
+### LeanHess
+
+Jamie Little. [A Lean 4 Formalisation of the Equivalence of the Planar Jacobian Conjecture and the Four-Dimensional Hessian Conjecture](https://doi.org/10.5281/zenodo.24586295). Zenodo, version 1.0.0, 27 November 2026. The description and the README of the [repository](https://github.com/JamieLittle16/HessianConjecture4/tree/41d00c40464f77c7dea78854e40e3707866190e2) were read, with the statements `referenceJC2_iff_referenceHC4` and `hc4_of_planarJC2` as quoted there. The description says that the work had substantial AI assistance.
 
 ### AffDir
 

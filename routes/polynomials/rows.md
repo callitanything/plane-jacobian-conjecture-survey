@@ -1,10 +1,10 @@
 # Elementary rows and Jordan blocks at infinity
 
-[Survey](../../README.md) · [Polynomials on the plane](../README.md#polynomials-on-the-plane) · [Notation](../../guides/README.md) · [Sources](#sources)
+[Survey](../../README.md) · [Polynomials on the plane](../README.md#polynomials-on-the-plane) · [Notation](../../guides/README.md) · [Evidence](../../guides/README.md#how-to-weigh-the-evidence) · [Sources](#sources)
 
 A plane Keller pair gives two rows with determinant one. Either row generates the unit ideal. This says nothing about how many elementary operations will reduce the row, or even whether any sequence will do so. The distinction is visible in a finite intersection at infinity.
 
-There are three different bodies of prior work here. One treats factorization of matrices and tests for coordinates. Another describes all invariant factors of a resultant matrix. A third gives **the same list of partitions** that occurs in the criterion below, in a different realization problem. We give the dictionary before the proof. The link to investigate for priority is the test on a **specified** row, especially the recursion for a determinant-one completion.
+There are three different bodies of prior work here. One treats factorization of matrices, with [decision procedures](#factorization-and-gradients), and tests for coordinates. Another describes all invariant factors of a resultant matrix. A third gives **the same list of partitions** that occurs in the criterion below, in a different realization problem. We give the dictionary before the proof. Theorem 893 below describes elementary rows by an invariant of the row alone, with a formula for the least degree of a determinant-one completion and a recursion. It is a description and is not offered as a new decision method.
 
 ## The row and its partition
 
@@ -32,6 +32,14 @@ $$
 
 The superscript on a singleton is its multiplicity. The sequence, if it exists, is unique. The constant case uses the empty union. Every such sequence occurs. For a gradient satisfying (2365), [coordinate degrees](#which-rows-are-gradients-of-coordinates) impose divisibility on the shifted degrees $s_i+1$.
 
+**Counting the blocks (project argument, checked).** For $s>0$ write $a_s,b_s$ for the parts of degree $s$, allowing one to be zero. Then
+
+$$
+\lvert\Lambda(A)\rvert=\deg\gcd(a_s,b_s).
+$$
+
+Indeed, in each local intersection ring the quotient by the equation of the line at infinity has dimension one per Jordan block. On the line this quotient is cut out by $a_s,b_s$. Its length at a point is the smaller of their two vanishing orders, taking the order of zero to be infinite. Summing gives the degree of the common factor. In (2365) the number of blocks is $s$ by telescoping. Thus an elementary row has linearly dependent top parts. The lengths give further information.
+
 **One immediate failure.** Take [Cohn's row after Proposition 7.3](#cohnrow), $(1+XY,X^2)$. It has a determinant-one completion $(-Y^2,1-XY)$. In the chart $Y=1$ at its only intersection at infinity the ideal is $(Z^2+X,X^2)$. The local algebra is $k[Z]/(Z^4)$, so the partition is $(4)$. For $s=2$ the possibilities in (2365) are $(3,1)$ and $(2,2)$. In contrast, the gradient of $P=Y+X^3$ gives $(2,2)$ from $(3X^2,Z^2)$ in the same chart.
 
 ## What the literature already gives
@@ -39,6 +47,9 @@ The superscript on a singleton is its multiplicity. The sequence, if it exists, 
 ### Factorization and gradients
 
 * [Cohn, Proposition 7.3](#cohnrow) uses a hypothesis on the **ring** to deduce dependence for equal-degree regular rows. The example immediately following it separates invertibility and elementary generation. We prove the needed reduction for an individual elementary row below. [Chapovskyi, Kozachok and Petravchuk, Lemmas 3 and 5](#ckprow) show that two nonconstant entries of a unimodular row have a common factor in their leading forms and that an entry $X^2+Y$ suffices for elementary reduction. Their Theorem 2 compares homogeneous components of a Bézout identity for entries of equal degree with both entries and both coefficients nonconstant.
+* [Park, Theorem 5.2.1](#parkthesis) treats a matrix in $\mathrm{SL}_2(k[x_1,\ldots,x_n])$ that is a product of elementary matrices. For any fixed monomial order, either its matrix of leading terms has rank two or one row of leading terms is a monomial multiple of the other. We use §5.3 with the following stopping rule, repeated also after scalar subtraction. First accept a matrix with any constant entry. A nonzero constant is a unit pivot, and a zero forces the two opposite entries to be units. Otherwise the leading products must cancel since the determinant is one, so the leading rows have rank one. If neither is a monomial multiple of the other, reject the matrix. Otherwise subtract the indicated multiple of the corresponding full row and repeat, including the constant-entry test.
+
+  Both leading terms of the changed row cancel. Thus the pair of row maxima in decreasing order drops lexicographically, even for a scalar multiple. This proves termination for any monomial order. Remark 5.3.3 raises a concern about lexicographic order because a monomial can have infinitely many predecessors. Well-ordering still rules out an infinite descent. For the matrix with rows $(1+XY,X^2)$ and $(-Y^2,1-XY)$ the leading rows are $X\cdot(Y,X)$ and $-Y\cdot(Y,X)$, so the procedure rejects it at the first step. Park attributes an earlier algorithm for the same task to a 1995 paper of Tolhuizen, Hollmann and Kalker. We know that paper only through his account.
 * [Drużkowski, Theorem 4.1](../foundations/scope.md#druz) attributes to [Wright](#wrightrow) the equivalence, for a complex plane polynomial map with Jacobian one, between invertibility of the map and elementary factorization of its Jacobian matrix. The theorem has been checked here in the survey. The 1978 article itself is a bibliographic reference.
 * [Shpilrain and Yu, Proposition 2.1 and the first assertion of Proposition 2.4](#syrow) give the implication from coordinate to elementary gradient and the converse. There is a qualification about the last assertion of Proposition 2.4 in the author's manuscript. Read literally it would make the **given** second row a gradient. The elementary matrix with rows $(1,0)$ and $(Y,1)$ disproves that assertion since $\partial_Y Y\ne\partial_X 1$. Its first row is the gradient of a coordinate and a different second row $(0,1)$ works. The independent proof below never integrates a chosen completion.
 
@@ -173,7 +184,7 @@ There must be a term involving $Y$ since the gradient is unimodular. Increase th
 
 Upon substituting $Y-aX^u$ for $Y$ the derivative in $X$ of the transformed $\Phi$ vanishes. It becomes a scalar multiple of $Y^{m/u}$. All terms of lower weight transform to ordinary degree less than $m$. Induction reduces to an affine coordinate. This proof only used elementarity of one row.
 
-**Divisibility of coordinate degrees.** Here we use the [pure-power case of the leading-form argument in Q0122, [Lemma 872](../foundations/parameters.md#step-2-the-shape-of-a-leading-form)](parameters.md#step-2-the-shape-of-a-leading-form). First, every coordinate has top form a power of a linear form up to a constant. Its zero curve is parametrized by the inverse automorphism on a line. Homogenizing the parametrization to the larger degree extends it to $\mathbb P^1$ with just one point over infinity. Thus the projective closure has just one point on the line at infinity.
+**Divisibility of coordinate degrees.** Here we use the pure-power case of the leading-form argument in [Lemma 872](../foundations/parameters.md#step-2-the-shape-of-a-leading-form) of [Q0122](../../cases/Q0122.md). First, every coordinate has top form a power of a linear form up to a constant. Its zero curve is parametrized by the inverse automorphism on a line. Homogenizing the parametrization to the larger degree extends it to $\mathbb P^1$ with just one point over infinity. Thus the projective closure has just one point on the line at infinity.
 
 In a nonlinear automorphism the two leading forms have zero Jacobian by degree, hence the same linear direction. Make this direction $X$. Use the shear in [Lemma 872](../foundations/parameters.md#step-2-the-shape-of-a-leading-form) to lower the maximum degree while this direction persists, stopping at degree one or at a different direction. The original pair is now
 
@@ -191,7 +202,7 @@ Conversely choose $P_l=X,\ P_{l+1}=Y$ and set $P_i=P_{i+2}+P_{i+1}^{m_i/m_{i+1}}
 
 Given a Keller pair $(P,Q)$, a positive answer to (2365) for $dP$ suffices. With a coordinate partner $T$ write $Q$ in $k[P,T]$. Its derivative in $T$ is a nonzero constant, so $Q=aT+b(P)$ and the pair is invertible. The missing implication is that **having a second closed row** with determinant one forces the partition. Knowing unimodularity of the first gradient is insufficient, as the [examples with and without a polynomial section](../foundations/existence.md#one-polynomial-and-its-mate) illustrate.
 
-The partition is computable by linear algebra. In the multiplication matrix above take the least $t$-adic order of all $i$-rowed minors for each $i$. Successive differences, beginning at order zero for the empty minor, are the sorted Smith exponents. This uses the determinantal ideals in a principal ideal domain. A single determinant gives only the sum $s^2$, which holds for every unimodular row.
+The partition is computable by linear algebra. In the multiplication matrix above take the least $t$-adic order of all $i$-rowed minors for each $i$. Successive differences, beginning at order zero for the empty minor, are the sorted Smith exponents. This uses the determinantal ideals in a principal ideal domain. A single determinant gives only the sum $s^2$, which holds for every unimodular row. For deciding whether a given matrix is a product of elementary matrices, [Park's procedure](#parkthesis) already suffices. The partition adds a single invariant of the row that records all the degrees in the reduction.
 
 ## Sources
 
@@ -202,6 +213,10 @@ Paul M. Cohn. [On the structure of the GL2 of a ring](https://www.numdam.org/art
 ### CKPRow
 
 Yevhenii Chapovskyi, Oleksandra Kozachok and Anatoliy Petravchuk. [Decomposition of matrices from SL₂(K&#91;x,y&#93;)](https://doi.org/10.12958/adm2362). Algebra and Discrete Mathematics 38 (2024), 204–214. Lemmas 3 and 5 and Theorem 2, pp. 206, 208 and 212.
+
+### ParkThesis
+
+Hyung-Ju Park. [A Computational Theory of Laurent Polynomial Rings and Multidimensional FIR Systems](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1995/2775.html). Ph.D. thesis, University of California, Berkeley, 1995, Memorandum UCB/ERL M95/39. Chapter 5, pp. 51–55, Theorem 5.2.1 on p. 52, §5.3 and Remark 5.3.3 on pp. 54–55. The attribution to Tolhuizen, Hollmann and Kalker is on p. 51.
 
 ### WrightRow
 

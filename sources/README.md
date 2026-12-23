@@ -2,9 +2,9 @@
 
 [Survey](../README.md) · [Chapters](../routes/README.md) · [Case studies](../cases/README.md)
 
-The index has 584 entries. It counts separately cited editions, preprints and research documents alongside published papers. Follow a key to the edition, evidence level and passages in its home chapter. The links under each entry show direct references throughout the survey. They help trace a correction. A link can mark a comparison or a limitation.
+The index has 644 entries. It counts separately cited editions, preprints and research documents alongside published papers. Follow a key to the edition, evidence level and passages in its home chapter. The links under each entry show direct references throughout the survey. They help trace a correction. A link can mark a comparison or a limitation.
 
-Jump by source key · [A](#abch) · [B](#badolocal) · [C](#calcrem) · [D](#daigle) · [E](#econ) · [F](#favredyn) · [G](#gale) · [H](#haaseschicho) · [I](#illusie) · [J](#jacobirod) · [K](#kadets) · [L](#lamlitt) · [M](#macaulaynull) · [N](#nakaintegration) · [O](#oa107a) · [P](#pakcurve) · [R](#ramgenus) · [S](#sabbah) · [T](#taktak) · [U](#ufd) · [V](#valtree) · [W](#wahl) · [X](#xaviercomp) · [Y](#yakdiv) · [Z](#zannier)
+Jump by source key · [A](#abch) · [B](#badolocal) · [C](#calcrem) · [D](#daigle) · [E](#econ) · [F](#fallaloray) · [G](#gale) · [H](#haaseschicho) · [I](#illusie) · [J](#jacobirod) · [K](#kadets) · [L](#lamlitt) · [M](#macaulaynull) · [N](#nakaintegration) · [O](#oa107a) · [P](#pakcurve) · [R](#ramgenus) · [S](#sabbah) · [T](#taktak) · [U](#ufd) · [V](#valtree) · [W](#wahl) · [X](#xaviercomp) · [Y](#yakdiv) · [Z](#zannier)
 
 Use your browser's Find command for an author, title, DOI or preprint number. The local search tools also match across accents.
 
@@ -30,13 +30,13 @@ Direct references · [inversion](../routes/inversion/inversion.md)
 
 [Abh](../routes/polynomials/newton.md#abh) · S. S. Abhyankar. [Lectures on Expansion Techniques in Algebraic Geometry](https://mathweb.tifr.res.in/Documents/Publications/Lectures/tifr57.pdf). Tata Institute, 1977. Chapter 6, (17.4), (18.2), (18.13)–(18.15), (19.2)–(19.5) and (20.1)–(20.4). For the coefficient calculation see PDF pp. 150–152.
 
-Direct references · [Q0001](../cases/Q0001.md), [newton](../routes/polynomials/newton.md)
+Direct references · [Q0001](../cases/Q0001.md), [parameters](../routes/foundations/parameters.md), [newton](../routes/polynomials/newton.md)
 
 ### AbhyDiv
 
 [AbhyDiv](../routes/curves/specialization.md#abhydiv) · The Stacks Project Authors. [Abhyankar's lemma for regular divisor](https://stacks.math.columbia.edu/tag/0EYG). Lemma 58.31.5, tag 0EYG, accessed 16 December 2026.
 
-Direct references · [specialization](../routes/curves/specialization.md)
+Direct references · [choice](../routes/arithmetic/choice.md), [specialization](../routes/curves/specialization.md)
 
 ### AbhyRed
 
@@ -94,15 +94,21 @@ Direct references · [boundary](../routes/curves/boundary.md)
 
 ### AdaDan
 
-[AdaDan](../routes/finite-maps/surfaces.md#adadan) · Ryosuke Adachi. [Étale surjections from the affine plane onto Danielewski surfaces](https://hexagonmath.org/2612.02925v1). Hexagon preprint v1, posted 16 December 2026. [PDF](https://hexagonmath.org/pdf/2612.02925v1), Theorems 1.1 and 1.3, Corollary 1.2 and Example 1.4 on p. 2, §§2–5, especially Remarks 4.3 and 5.1 on pp. 9–10, and §6, Proposition 6.2 and Questions 6.1, 6.3 and 6.4 on p. 11. The [disclosure](../guides/README.md#preprint-disclosures) lists primarily AI-generated text and human understanding of some parts.
+[AdaDan](../routes/finite-maps/surfaces.md#adadan) · Ryosuke Adachi. [Étale surjections from the affine plane onto Danielewski surfaces](https://hexagonmath.org/2612.02925v2). Hexagon preprint v2, dated 20 December 2026. [PDF](https://hexagonmath.org/pdf/2612.02925v2), Theorems 1.1 and 1.3, Corollary 1.2 and Example 1.4 on pp. 2–3, §1.3, pp. 3–4, §§2–5, especially Remarks 4.3 and 5.1 on pp. 9–11, and §6, Question 6.1, Propositions 6.2 and 6.4 and Remark 6.3 on p. 11 and Questions 6.5 and 6.6 on p. 12. Version 1 has different numbers from Proposition 6.2 onward. The [disclosure](../guides/README.md#preprint-disclosures) lists primarily AI-generated text and human understanding of some parts.
 
-Direct references · [Q0085](../cases/Q0085.md), [surfaces](../routes/finite-maps/surfaces.md), [complements](../routes/polynomials/complements.md)
+Direct references · [Q0085](../cases/Q0085.md), [lines](../routes/finite-maps/lines.md), [quotient](../routes/finite-maps/quotient.md), [surfaces](../routes/finite-maps/surfaces.md), [complements](../routes/polynomials/complements.md)
 
 ### AdaElliptic
 
 [AdaElliptic](../routes/curves/boundary.md#adaelliptic) · Ryosuke Adachi. [An elliptic obstruction for Orevkov maps with the data 𝔖(e), e ≡ 1 (mod 3)](https://hexagonmath.org/2612.01005v1). Hexagon preprint v1, posted 10 December 2026. Abstract and Theorem 1.1, pp. 1–2, Definition 4.1, p. 19, Proposition 5.2 and Lemma 5.4, pp. 22–23, Lemma 5.6 and Proposition 5.7, pp. 25–26. For the [prescribed Jacobian](../routes/elliptic/weights.md), also Proposition 3.7, p. 15, Theorem 4.3, p. 20, §5.2, p. 24, (5.5) and (6.1), pp. 25–27, Lemma 6.4, Propositions 6.5–6.9 and Theorem 6.10, pp. 28–31, and the question in §7(a), p. 32. For [the obstruction from three sections](../routes/elliptic/four.md#an-application-with-three-sections), Definitions 2.10, 3.1, 3.5 and 3.6 on pp. 8, 11, 14–15 and Proposition 3.7 on p. 15. The division between geometry and formalization follows the abstract and Appendix A. The [disclosure](../guides/README.md#preprint-disclosures) lists a mix of human and AI writing and human understanding of some parts.
 
 Direct references · [Q0035](../cases/Q0035.md), [Q0036](../cases/Q0036.md), [Q0038](../cases/Q0038.md), [Q0039](../cases/Q0039.md), [Q0052](../cases/Q0052.md), [Q0055](../cases/Q0055.md), [genus-one](../guides/genus-one.md), [boundary](../routes/curves/boundary.md), [contact](../routes/elliptic/contact.md), [four](../routes/elliptic/four.md), [models](../routes/elliptic/models.md), [sections](../routes/elliptic/sections.md), [weights](../routes/elliptic/weights.md)
+
+### AdaFibers
+
+[AdaFibers](../routes/finite-maps/lines.md#adafibers) · Ryosuke Adachi. [Singular Fibers of Affine Line Fibrations on Surfaces with Trivial Canonical Bundle](https://hexagonmath.org/2612.04431v3). Hexagon preprint v3 (2026). Main statements on pp. 2–4, boundary in §2, pp. 6–14, leading coefficients in §§3–5, pp. 14–33, étale maps to the plane on pp. 34–35, examples in §7, pp. 35–47, and questions on p. 48. Its [disclosure](../guides/README.md#preprint-disclosures) describes the text as primarily AI-generated and reports human understanding of some parts.
+
+Direct references · [lines](../routes/finite-maps/lines.md)
 
 ### AdaLocal
 
@@ -112,9 +118,9 @@ Direct references · [boundary](../routes/curves/boundary.md), [excess](../route
 
 ### AdaPencil
 
-[AdaPencil](../routes/curves/boundary.md#adapencil) · Ryosuke Adachi. [A pencil at infinity for Orevkov maps](https://hexagonmath.org/2612.01169v1). Hexagon preprint v1, posted 11 December 2026. Theorems 1.2–1.3, condition (1) and the semigroup bound, pp. 3–4. The [disclosure](../guides/README.md#preprint-disclosures) lists a mix of human and AI writing and human understanding of some parts.
+[AdaPencil](../routes/curves/boundary.md#adapencil) · Ryosuke Adachi. [A pencil at infinity for Orevkov maps](https://hexagonmath.org/2612.01169v1). Hexagon preprint v1, posted 11 December 2026. Theorems 1.2–1.3, condition (1) and the semigroup bound, pp. 3–4. Corollary 1.5 on p. 4 concerns numerical data. Corollary 1.6 on p. 5 uses (In1) and (In2), described on p. 4 and stated in §6.3 on p. 47. The [disclosure](../guides/README.md#preprint-disclosures) lists a mix of human and AI writing and human understanding of some parts.
 
-Direct references · [boundary](../routes/curves/boundary.md), [downstairs](../routes/elliptic/downstairs.md), [four](../routes/elliptic/four.md)
+Direct references · [boundary](../routes/curves/boundary.md), [neighborhoods](../routes/curves/neighborhoods.md), [downstairs](../routes/elliptic/downstairs.md), [four](../routes/elliptic/four.md)
 
 ### AdjaMod
 
@@ -150,7 +156,7 @@ Direct references · [hessian](../routes/inversion/hessian.md)
 
 [AFP](../routes/foundations/scope.md#afp) · Arthur Freitas Ramos, David Barros Hulak and Ruy Jose Guerra Barretto de Queiroz. [Formal Verification of an Explicit Counterexample to the Jacobian Conjecture](https://isa-afp.org/entries/Jacobian_Counterexample.html). Archive of Formal Proofs, 20 July 2026. [Theory](https://isa-afp.org/browser_info/current/AFP/Jacobian_Counterexample/Jacobian_Counterexample.html) viewed 16 December 2026. See `eval_alpoge_map`, `alpoge_jacobian_det`, `collision_points_distinct` and `alpoge_collision`.
 
-Direct references · [analytic](../routes/analysis/analytic.md), [continuation](../routes/analysis/continuation.md), [arithmetic](../routes/arithmetic/arithmetic.md), [scope](../routes/foundations/scope.md)
+Direct references · [Reading guide](../guides/README.md), [analytic](../routes/analysis/analytic.md), [continuation](../routes/analysis/continuation.md), [arithmetic](../routes/arithmetic/arithmetic.md), [scope](../routes/foundations/scope.md)
 
 ### AglerAtoral
 
@@ -228,7 +234,7 @@ Direct references · [Q0057](../cases/Q0057.md), [ruling](../routes/curves/rulin
 
 [Ax](../routes/foundations/scope.md#ax) · James Ax. [Injective endomorphisms of varieties and schemes](https://msp.org/pjm/1969/31-1/pjm-v31-n1-p01-s.pdf). Pacific Journal of Mathematics 31 (1969), 1–7. Corollary 1 and §1, pp. 1–3.
 
-Direct references · [scope](../routes/foundations/scope.md)
+Direct references · [choice](../routes/arithmetic/choice.md), [surfaces](../routes/finite-maps/surfaces.md), [scope](../routes/foundations/scope.md)
 
 ### Azo
 
@@ -271,6 +277,12 @@ Direct references · [Q0114](../cases/Q0114.md), [diagonal](../routes/finite-map
 [Bavula](../routes/operators/operators.md#bavula) · Volodymyr V. Bavula. [Holonomic modules and 1-generation in the Jacobian Conjecture](https://doi.org/10.5802/crmath.556). Comptes Rendus Mathématique 362 (2024), 731–738. Theorems 1 and 4, (1)–(2), Proposition 5 and Theorem 6, pp. 732–734. Theorems 1 and 4 are quoted from earlier work.
 
 Direct references · [diagonal](../routes/finite-maps/diagonal.md), [operators](../routes/operators/operators.md)
+
+### BavulaJordan
+
+[BavulaJordan](../routes/operators/weyl.md#bavulajordan) · V. V. Bavula and D. A. Jordan. [Isomorphism problems and groups of automorphisms for generalized Weyl algebras](https://doi.org/10.1090/S0002-9947-00-02678-7). Transactions of the American Mathematical Society 353 (2001), 769–794. Statements on p. 770 and Theorem 3.29, p. 784.
+
+Direct references · [weyl](../routes/operators/weyl.md)
 
 ### BBFlow
 
@@ -349,6 +361,12 @@ Direct references · [Q0060](../cases/Q0060.md), [lower](../routes/curves/lower.
 [BFH](../routes/elliptic/contact.md#bfh) · Jérémy Blanc, Jean-Philippe Furter and Mattias Hemmig. [Exceptional isomorphisms between complements of affine plane curves](https://arxiv.org/abs/1609.06682v4). Preprint, v4 (2019), Theorem 1, p. 2 and Proposition 3.4, p. 16.
 
 Direct references · [contact](../routes/elliptic/contact.md)
+
+### BFJgrowth
+
+[BFJgrowth](../routes/curves/growth.md#bfjgrowth) · Sébastien Boucksom, Charles Favre and Mattias Jonsson. [Degree growth of meromorphic surface maps](https://arxiv.org/abs/math/0608267v3). arXiv version 3 (2007), Main Theorem, p. 1. The theorem concerns dominant meromorphic self-maps of compact Kähler surfaces.
+
+Direct references · [growth](../routes/curves/growth.md)
 
 ### BGRMates
 
@@ -432,7 +450,7 @@ Direct references · [bidisc](../routes/arithmetic/bidisc.md)
 
 [BKK](../routes/operators/operators.md#bkk) · Alexei Belov-Kanel and Maxim Kontsevich. [The Jacobian Conjecture is stably equivalent to the Dixmier Conjecture](https://arxiv.org/abs/math/0512171v2). Preprint, v2 (2005), pp. 2–4, Theorem 1, Remark 3 and Conjecture 1. The quantifiers in the finite-characteristic reformulation include a degree bound.
 
-Direct references · [operators](../routes/operators/operators.md)
+Direct references · [operators](../routes/operators/operators.md), [weyl](../routes/operators/weyl.md)
 
 ### BKMS
 
@@ -614,6 +632,12 @@ Direct references · [Q0085](../cases/Q0085.md), [surfaces](../routes/finite-map
 
 Direct references · [Q0085](../cases/Q0085.md), [surfaces](../routes/finite-maps/surfaces.md)
 
+### Castellan
+
+[Castellan](../routes/operators/weyl.md#castellan) · Simone Castellan. [Automorphism groups of deformations and quantizations of Kleinian singularities](https://arxiv.org/abs/2309.17350v2). Preprint, v2. Theorems 2.26, 2.28 and 2.29, pp. 17–18.
+
+Direct references · [weyl](../routes/operators/weyl.md)
+
 ### CDK
 
 [CDK](../routes/polynomials/primitives.md#cdk) · Shaoshi Chen, Lixin Du and Manuel Kauers. [Lazy Hermite Reduction and Creative Telescoping for Algebraic Functions](https://arxiv.org/abs/2102.06538v2). Version 2 (2021), §4, Lemma 9, Definition 11 and (4.3), pp. 10–11, Definition 15 and Theorem 16, pp. 13–15.
@@ -650,9 +674,15 @@ Direct references · [splitting](../routes/curves/splitting.md)
 
 Direct references · [Q0050](../cases/Q0050.md), [quartic](../routes/elliptic/quartic.md)
 
+### ChangJow
+
+[ChangJow](../routes/curves/images.md#changjow) · Chih-Wei Chang and Shin-Yao Jow. [Asymptotic constructions and invariants of graded linear series](https://arxiv.org/abs/1903.05967v1). Preprint, v1 (2019), Theorem 1.5, p. 4, on moving intersection numbers and the volume of a graded linear series on a complete variety, with the factorial normalization in part (1).
+
+Direct references · [images](../routes/curves/images.md)
+
 ### CharLines
 
-[CharLines](../routes/analysis/continuation.md#charlines) · Jean-Yves Charbonnel. [Integral curves and Étale polynomial endomorphisms](https://arxiv.org/abs/2612.15156v1). Version 1 submitted 9 December 2026, PDF dated 10 December. See pp. 1–2, Proposition 1.1 and Theorem 1.3, pp. 6–9, Proposition 3.2, p. 9, Definition 4.1 and Lemma 4.2, pp. 17–20, Propositions 8.7 and 8.10, Corollary 8.8 and Lemma 8.9, and pp. 22–23, Proposition 10.3 and Theorem 10.4. We do not use the claimed solution.
+[CharLines](../routes/analysis/continuation.md#charlines) · Jean-Yves Charbonnel. [Integral curves and Étale polynomial endomorphisms](https://arxiv.org/abs/2612.15156v1). Version 1 submitted 9 December 2026, PDF dated 10 December. See pp. 1–2, Proposition 1.1 and Theorem 1.3, pp. 6–9, Proposition 3.2, p. 9, Definition 4.1 and Lemma 4.2, pp. 17–20, Propositions 8.7 and 8.10, Corollary 8.8 and Lemma 8.9, and pp. 22–23, Proposition 10.3 and Theorem 10.4. [Version 2](https://arxiv.org/abs/2612.15156v2) of 19 December 2026 withdraws the paper with the comment “Proposition 3.2 is not true so that Proposition 8.6 is wrong”. We do not use the claimed solution.
 
 Direct references · [continuation](../routes/analysis/continuation.md)
 
@@ -660,13 +690,13 @@ Direct references · [continuation](../routes/analysis/continuation.md)
 
 [Chau03](../routes/curves/boundary.md#chau03) · Nguyen Van Chau. [Two remarks on non-zero constant Jacobian polynomial maps of C²](https://doi.org/10.4064/ap82-1-4). Annales Polonici Mathematici 82 (2003), Theorems 1–2 and Corollary 3, pp. 39–40, convention on tangency below Theorem 1, §§3–4.
 
-Direct references · [Q0091](../cases/Q0091.md), [boundary](../routes/curves/boundary.md)
+Direct references · [Q0091](../cases/Q0091.md), [boundary](../routes/curves/boundary.md), [base](../routes/polynomials/base.md)
 
 ### Chau04
 
 [Chau04](../routes/curves/boundary.md#chau04) · Nguyen Van Chau. [Note on the Jacobian condition and the non-proper value set](https://doi.org/10.4064/ap84-3-2). Annales Polonici Mathematici 84 (2004), Theorem 1 and Corollaries 1–2, pp. 203–204, §2, (7) and Lemma 1, pp. 205–206, and the end of §5 on p. 209. See the separate coefficient check above.
 
-Direct references · [Q0056](../cases/Q0056.md), [Q0076](../cases/Q0076.md), [Q0095](../cases/Q0095.md), [Q0117](../cases/Q0117.md), [boundary](../routes/curves/boundary.md), [translations](../routes/curves/translations.md), [descent](../routes/elliptic/descent.md), [pullbacks](../routes/finite-maps/pullbacks.md), [arcs](../routes/polynomials/arcs.md)
+Direct references · [Q0056](../cases/Q0056.md), [Q0076](../cases/Q0076.md), [Q0095](../cases/Q0095.md), [Q0117](../cases/Q0117.md), [choice](../routes/arithmetic/choice.md), [boundary](../routes/curves/boundary.md), [translations](../routes/curves/translations.md), [descent](../routes/elliptic/descent.md), [composition](../routes/finite-maps/composition.md), [pullbacks](../routes/finite-maps/pullbacks.md), [arcs](../routes/polynomials/arcs.md)
 
 ### Chau07
 
@@ -678,7 +708,7 @@ Direct references · [Q0097](../cases/Q0097.md), [arithmetic](../routes/arithmet
 
 [Chau99](../routes/curves/fibers.md#chau99) · Nguyen Van Chau. [Non-zero constant Jacobian polynomial maps of C²](https://doi.org/10.4064/ap-71-3-287-310). Annales Polonici Mathematici 71 (1999), 287–310. Theorem B, p. 288, (2.5), (2.8) and Definition 2.2, pp. 290–291, Lemma 3.1 on pp. 293–294, Definition 3.4, Remark 3.5(iv), Theorem 3.6 and Corollary 3.7 on pp. 296–297, Theorem 4.1 on pp. 301–302, Lemma 4.3 and the following remark on p. 304, §4.3, (4.4) on p. 305, Theorems 4.4 and 4.5 and proof of Theorem C on pp. 304–306.
 
-Direct references · [Q0006](../cases/Q0006.md), [Q0013](../cases/Q0013.md), [Q0014](../cases/Q0014.md), [Q0017](../cases/Q0017.md), [Q0021](../cases/Q0021.md), [Q0024](../cases/Q0024.md), [Q0027](../cases/Q0027.md), [Q0029](../cases/Q0029.md), [Q0031](../cases/Q0031.md), [Q0061](../cases/Q0061.md), [Q0064](../cases/Q0064.md), [Q0070](../cases/Q0070.md), [Q0077](../cases/Q0077.md), [Q0094](../cases/Q0094.md), [Q0123](../cases/Q0123.md), [approach](../routes/curves/approach.md), [boundary](../routes/curves/boundary.md), [changing](../routes/curves/changing.md), [degree](../routes/curves/degree.md), [fibers](../routes/curves/fibers.md), [genus](../routes/curves/genus.md), [restriction](../routes/curves/restriction.md), [thresholds](../routes/curves/thresholds.md), [diagonal](../routes/finite-maps/diagonal.md), [resultants](../routes/polynomials/resultants.md)
+Direct references · [Q0006](../cases/Q0006.md), [Q0013](../cases/Q0013.md), [Q0014](../cases/Q0014.md), [Q0017](../cases/Q0017.md), [Q0021](../cases/Q0021.md), [Q0024](../cases/Q0024.md), [Q0027](../cases/Q0027.md), [Q0029](../cases/Q0029.md), [Q0031](../cases/Q0031.md), [Q0061](../cases/Q0061.md), [Q0064](../cases/Q0064.md), [Q0070](../cases/Q0070.md), [Q0077](../cases/Q0077.md), [Q0094](../cases/Q0094.md), [Q0123](../cases/Q0123.md), [approach](../routes/curves/approach.md), [boundary](../routes/curves/boundary.md), [changing](../routes/curves/changing.md), [degree](../routes/curves/degree.md), [fibers](../routes/curves/fibers.md), [genus](../routes/curves/genus.md), [restriction](../routes/curves/restriction.md), [thresholds](../routes/curves/thresholds.md), [composition](../routes/finite-maps/composition.md), [diagonal](../routes/finite-maps/diagonal.md), [resultants](../routes/polynomials/resultants.md)
 
 ### ChauDiagonal
 
@@ -726,7 +756,7 @@ Direct references · [fibers](../routes/curves/fibers.md)
 
 [ChauSimple](../routes/curves/fibers.md#chausimple) · Nguyen Van Chau. [Plane Jacobian conjecture for simple polynomials](https://www.impan.pl/shop/en/publication/transaction/download/product/85382). Annales Polonici Mathematici 93 (2008), Theorems 2–4 on p. 248 and §§3–4, especially Lemma 1 and the proof of Theorem 2.
 
-Direct references · [Q0110](../cases/Q0110.md), [boundary](../routes/curves/boundary.md), [excess](../routes/curves/excess.md), [fibers](../routes/curves/fibers.md), [transport](../routes/curves/transport.md), [diagonal](../routes/finite-maps/diagonal.md), [normalized](../routes/polynomials/normalized.md)
+Direct references · [Q0110](../cases/Q0110.md), [boundary](../routes/curves/boundary.md), [excess](../routes/curves/excess.md), [fibers](../routes/curves/fibers.md), [transport](../routes/curves/transport.md), [diagonal](../routes/finite-maps/diagonal.md), [trace](../routes/finite-maps/trace.md), [normalized](../routes/polynomials/normalized.md), [primitives](../routes/polynomials/primitives.md)
 
 ### ChauWithdrawn
 
@@ -751,6 +781,12 @@ Direct references · [analytic](../routes/analysis/analytic.md)
 [Chyzak](../routes/arithmetic/digits.md#chyzak) · Frédéric Chyzak and Philippe Dumas. [A Gröbner-basis theory for divide-and-conquer recurrences](https://mathexp.eu/dumas/publications/Chyzak_Dumas_2020_GBT.pdf). [ISSAC 2020](https://doi.org/10.1145/3373207.3404055). Author copy, §1.1, formula (3), PDF p. 2, for the carry in a product of Laurent series.
 
 Direct references · [digits](../routes/arithmetic/digits.md)
+
+### CimaEss
+
+[CimaEss](../routes/analysis/analytic.md#cimaess) · Anna Cima, Arno van den Essen, Armengol Gasull, Engelbert Hubbers and Francesc Mañosas. [A polynomial counterexample to the Markus-Yamabe Conjecture](https://www.cs.ru.nl/E.Hubbers/pubs/yamabe.pdf). Author's copy, pp. 1–4, Theorem 1.1 and §2. Published in Advances in Mathematics 131 (1997).
+
+Direct references · [analytic](../routes/analysis/analytic.md)
 
 ### CKK
 
@@ -866,6 +902,12 @@ Direct references · [fibers](../routes/curves/fibers.md), [units](../routes/cur
 
 Direct references · [units](../routes/curves/units.md)
 
+### DebesGhazi
+
+[DebesGhazi](../routes/arithmetic/choice.md#debesghazi) · Pierre Dèbes and Nour Ghazi. [Specializations of Galois covers of the line](https://pro.univ-lille.fr/fileadmin/user_upload/pages_pros/pierre_debes/A48-DebesGhazi1.pdf). Author manuscript dated 16 February 2011. Theorems 4.1 and 4.2, pp. 10–11. Published pagination not checked.
+
+Direct references · [choice](../routes/arithmetic/choice.md)
+
 ### Dedekind
 
 [Dedekind](../routes/finite-maps/trace.md#dedekind) · The Stacks Project Authors. [The Dedekind different](https://stacks.math.columbia.edu/tag/0BW0). §49.8, definition of the complementary module and Lemma 49.8.2, accessed 16 December 2026.
@@ -889,6 +931,12 @@ Direct references · [coefficients](../routes/arithmetic/coefficients.md)
 [DelHodge](../routes/arithmetic/periods.md#delhodge) · Pierre Deligne. [Théorie de Hodge II](https://doi.org/10.1007/BF02684692). Publications Mathématiques de l'IHÉS 40 (1971), 5–57. [Published text](https://www.numdam.org/item/PMIHES_1971__40__5_0.pdf#page=37), Theorem (4.1.1)(ii), p. 40, and Corollary (4.1.2), p. 42. We use the surjectivity statement with smooth separated base.
 
 Direct references · [Q0072](../cases/Q0072.md), [periods](../routes/arithmetic/periods.md)
+
+### DeRetract
+
+[DeRetract](../routes/foundations/scope.md#deretract) · V. V. Amel'kin. [Retraction Note: Proof of the Jacobian Conjecture in the Two-Dimensional Case and Global Isochronous Centers of Polynomial Hamiltonian Differential Systems](https://doi.org/10.1134/S001226612303014X). Differential Equations 59 (2023), 439. Text of the note on the publisher's page. The retracted article was not read.
+
+Direct references · [scope](../routes/foundations/scope.md)
 
 ### Derksen
 
@@ -956,6 +1004,12 @@ Direct references · [trace](../routes/finite-maps/trace.md)
 
 Direct references · [contact](../routes/elliptic/contact.md)
 
+### DixmierSL
+
+[DixmierSL](../routes/operators/weyl.md#dixmiersl) · Jacques Dixmier. [Quotients simples de l'algèbre enveloppante de sl₂](https://doi.org/10.1016/0021-8693%2873%2990127-0). Journal of Algebra 24 (1973), 551–564. §1.10, p. 554, and §§7.1–7.2, p. 564. The embedding in §7.2 is credited there to N. Conze.
+
+Direct references · [weyl](../routes/operators/weyl.md)
+
 ### DJJReal
 
 [DJJReal](../routes/elliptic/common.md#djjreal) · D. Dominici, S. J. Johnston and K. Jordaan. [Real zeros of 2F1 hypergeometric polynomials](https://doi.org/10.1016/j.cam.2012.12.024). Journal of Computational and Applied Mathematics 247 (2013), 152–161. [Institutional copy](https://repository.up.ac.za/bitstreams/245d339d-758d-4a9f-a034-0a36426099bb/download), p. 2, Theorem 1(i).
@@ -984,7 +1038,7 @@ Direct references · [division](../routes/elliptic/division.md)
 
 [DKR](../routes/elliptic/leading.md#dkr) · Adrien Dubouloz, Boris Kunyavskiĭ and Andriy Regeta. [Bracket Width of Simple Lie Algebras](https://ems.press/content/serial-article-files/26631). Documenta Mathematica 26 (2021), 1601–1627. Theorem B, pp. 1603–1604, §4.2.1, Proposition 6 and its proof, pp. 1617–1619, and §4, the map before Hypothesis (J), Theorem 2 and its proof, pp. 1621–1622.
 
-Direct references · [Q0047](../cases/Q0047.md), [Q0051](../cases/Q0051.md), [Q0057](../cases/Q0057.md), [Q0062](../cases/Q0062.md), [charts](../routes/elliptic/charts.md), [leading](../routes/elliptic/leading.md), [single](../routes/elliptic/single.md), [quotient](../routes/finite-maps/quotient.md)
+Direct references · [Q0047](../cases/Q0047.md), [Q0051](../cases/Q0051.md), [Q0057](../cases/Q0057.md), [Q0062](../cases/Q0062.md), [charts](../routes/elliptic/charts.md), [leading](../routes/elliptic/leading.md), [single](../routes/elliptic/single.md), [quotient](../routes/finite-maps/quotient.md), [surfaces](../routes/finite-maps/surfaces.md)
 
 ### DLMFChuV
 
@@ -1010,6 +1064,12 @@ Direct references · [Q0059](../cases/Q0059.md), [lower](../routes/curves/lower.
 
 Direct references · [wronskian](../routes/elliptic/wronskian.md)
 
+### DobbenDe
+
+[DobbenDe](../routes/foundations/scope.md#dobbende) · Remy van Dobben de Bruyn. [Divisors in projective bundles over the projective line whose complement is affine space](https://arxiv.org/abs/2608.27341v2). Preprint, version 2 of 14 September 2026, which corrects the main theorem. Introduction, Theorem 1 and Appendix A, pp. 1–2 and 7–10, especially Theorems A.2 and A.7 and Lemmas A.5–A.6.
+
+Direct references · [scope](../routes/foundations/scope.md)
+
 ### DomainDual
 
 [DomainDual](../routes/arithmetic/digits.md#domaindual) · The dcposch/jc2 project. [A nonzero dual detects finiteness for a generically finite domain algebra](https://github.com/dcposch/jc2/blob/db01d6034600ce8e85ed706db2d4e8fa4359f4fe/xmodel/generic-dual-finiteness-swarmHQ-root-20260923T162800Z.md). Public working note, 23 September 2026, sections “Exact statement” and “Direct proof”. The embedding into a finite free module works without separability.
@@ -1024,9 +1084,9 @@ Direct references · [boundary](../routes/curves/boundary.md)
 
 ### DomFirst
 
-[DomFirst](../routes/curves/boundary.md#domfirst) · A. V. Domrina and S. Yu. Orevkov. [On four-sheeted polynomial mappings of C². I. The case of an irreducible ramification curve](https://www.mathnet.ru/eng/mzm1464). Mathematical Notes 64 (1998), 732–744. Theorem 0.2 and proof outline in the [English author copy](https://www.math.univ-toulouse.fr/~orevkov/do.pdf), §0. [English translation DOI](https://doi.org/10.1007/bf02313031).
+[DomFirst](../routes/curves/boundary.md#domfirst) · A. V. Domrina and S. Yu. Orevkov. [On four-sheeted polynomial mappings of C². I. The case of an irreducible ramification curve](https://www.mathnet.ru/eng/mzm1464). Mathematical Notes 64 (1998), 732–744. [English author copy](https://www.math.univ-toulouse.fr/~orevkov/do.pdf), §0 for Theorem 0.2, the proof outline and the example of degree 36 on p. 2, and condition (2d) with Proposition 2.1 on pp. 6–7 for the splice diagram. [English translation DOI](https://doi.org/10.1007/bf02313031).
 
-Direct references · [boundary](../routes/curves/boundary.md)
+Direct references · [boundary](../routes/curves/boundary.md), [neighborhoods](../routes/curves/neighborhoods.md)
 
 ### DomSecond
 
@@ -1036,7 +1096,13 @@ Direct references · [Q0033](../cases/Q0033.md), [boundary](../routes/curves/bou
 
 ### DongIso
 
-[DongIso](../routes/analysis/analytic.md#dongiso) · Guangfeng Dong. [Topological properties on isochronous centers of polynomial Hamiltonian differential systems](https://arxiv.org/abs/2104.12988v8). Preprint, v8 (2023), equations (1.2)–(1.3), Theorem 1.2 and Corollary 1.3, pp. 2–3, proofs on pp. 16–17. We have not independently verified the analytic continuation argument in Theorem 1.2.
+[DongIso](../routes/analysis/analytic.md#dongiso) · Guangfeng Dong. [Topological properties on isochronous centers of polynomial Hamiltonian differential systems](https://arxiv.org/abs/2104.12988v8). Preprint, v8 (2023), equations (1.2)–(1.3), Theorem 1.2 and Corollary 1.3, pp. 2–3, proofs on pp. 16–17. For the counterexample to Theorem 1.2 see Dong and Yang, Example 5.1.
+
+Direct references · [analytic](../routes/analysis/analytic.md)
+
+### DongYangIso
+
+[DongYangIso](../routes/analysis/analytic.md#dongyangiso) · Guangfeng Dong and Jiazhong Yang. [Isochronous Hamiltonian centers, boundary cycles, and the monodromy of a polynomial pencil](https://arxiv.org/abs/2612.20379v1). Preprint, v1 (13 December 2026), introduction, pp. 1–2, Theorems 1.2–1.4 and Corollary 1.5, pp. 3–5, §5.1, Example 5.1 and the following remark, pp. 23–25. We checked the example and cite the general criteria as stated.
 
 Direct references · [analytic](../routes/analysis/analytic.md)
 
@@ -1048,9 +1114,9 @@ Direct references · [genus](../routes/curves/genus.md)
 
 ### DPal
 
-[DPal](../routes/finite-maps/surfaces.md#dpal) · Adrien Dubouloz and Karol Palka. [The Jacobian Conjecture fails for pseudo-planes](https://arxiv.org/abs/1701.01425v2). Preprint, v2 (2018), introduction and Theorems B and C on pp. 1–2, Proposition 2.10 on p. 6, Example 2.12 on p. 7, Lemma 2.16 on p. 9, §3C beginning on p. 14, Theorem D and (4.3)–(4.7), pp. 17–19 and Example 4.3, pp. 20–21. For the quotients see §5A, (5.1)–(5.2), Lemma 5.1 and Corollary 5.2, pp. 21–22. For lifts see Example 2.11, p. 6, Proposition 5.5 and Remark 5.6, pp. 23–24. The cubic identity above can be checked independently of the ramification description in the proof.
+[DPal](../routes/finite-maps/surfaces.md#dpal) · Adrien Dubouloz and Karol Palka. [The Jacobian Conjecture fails for pseudo-planes](https://arxiv.org/abs/1701.01425v2). Preprint, v2 (2018), introduction, (1.1) and Theorems A, B and C on pp. 1–2, Question 1.3 on p. 3, Proposition 2.10 on p. 6, Example 2.12 on p. 7, Lemma 2.16 on p. 9, §3C beginning on p. 14, and (4.2)–(4.7) on pp. 17–18. See Theorem D on p. 18 and the proof on pp. 19–20, then Example 4.3 on pp. 20–21. For the quotients see §5A, (5.1)–(5.2), Lemma 5.1 and Corollary 5.2, pp. 21–22. For lifts see Example 2.11, p. 6, Proposition 5.5 and Remark 5.6, pp. 23–24. The cubic identity above can be checked independently of the ramification description in the proof.
 
-Direct references · [Q0058](../cases/Q0058.md), [Q0059](../cases/Q0059.md), [Q0061](../cases/Q0061.md), [Q0062](../cases/Q0062.md), [Q0073](../cases/Q0073.md), [Q0075](../cases/Q0075.md), [Q0085](../cases/Q0085.md), [conics](../routes/curves/conics.md), [planes](../routes/finite-maps/planes.md), [quotient](../routes/finite-maps/quotient.md), [reduced](../routes/finite-maps/reduced.md), [surfaces](../routes/finite-maps/surfaces.md), [arcs](../routes/polynomials/arcs.md), [complements](../routes/polynomials/complements.md)
+Direct references · [Q0058](../cases/Q0058.md), [Q0059](../cases/Q0059.md), [Q0061](../cases/Q0061.md), [Q0062](../cases/Q0062.md), [Q0073](../cases/Q0073.md), [Q0075](../cases/Q0075.md), [Q0085](../cases/Q0085.md), [conics](../routes/curves/conics.md), [growth](../routes/curves/growth.md), [composition](../routes/finite-maps/composition.md), [planes](../routes/finite-maps/planes.md), [quotient](../routes/finite-maps/quotient.md), [reduced](../routes/finite-maps/reduced.md), [surfaces](../routes/finite-maps/surfaces.md), [parameters](../routes/foundations/parameters.md), [arcs](../routes/polynomials/arcs.md), [complements](../routes/polynomials/complements.md)
 
 ### DPol
 
@@ -1102,7 +1168,7 @@ Direct references · [discs](../routes/elliptic/discs.md)
 
 ### DubComplete
 
-[DubComplete](../routes/finite-maps/lines.md#dubcomplete) · Adrien Dubouloz. [Fibrations by affine lines on rational affine surfaces with irreducible boundaries](https://arxiv.org/abs/2205.15098v1). Preprint, v1 (2022), Theorem 1, p. 1 and §1.2, p. 3 between Lemma 3 and Theorem 4, for the class group and canonical divisor.
+[DubComplete](../routes/finite-maps/lines.md#dubcomplete) · Adrien Dubouloz. [Fibrations by affine lines on rational affine surfaces with irreducible boundaries](https://arxiv.org/abs/2205.15098v1). Preprint, v1 (2022), Theorem 1, p. 1 and §1.2, p. 3 between Lemma 3 and Theorem 4, for the class group and canonical divisor. Example 6, p. 4, for the diagonal, and Lemmas 9 and 11, pp. 4–5, for the pencils with one multiple fiber.
 
 Direct references · [Q0057](../cases/Q0057.md), [ruling](../routes/curves/ruling.md), [lines](../routes/finite-maps/lines.md)
 
@@ -1176,7 +1242,7 @@ Direct references · [matrices](../routes/inversion/matrices.md)
 
 [DZ](../routes/foundations/existence.md#dz) · Umberto Zannier. [On Davenport's bound for the degree of f³ − g² and Riemann's Existence Theorem](https://doi.org/10.4064/aa-71-2-107-137). Acta Arithmetica 71 (1995), 107–137. §4, (6) and Theorem 1, pp. 113–114. See also §5, p. 119, for the [cubes and squares case](../routes/elliptic/deficit.md#separating-two-differences-of-powers).
 
-Direct references · [lower](../routes/curves/lower.md), [deficit](../routes/elliptic/deficit.md), [existence](../routes/foundations/existence.md)
+Direct references · [choice](../routes/arithmetic/choice.md), [lower](../routes/curves/lower.md), [deficit](../routes/elliptic/deficit.md), [existence](../routes/foundations/existence.md)
 
 ### DZFlow
 
@@ -1230,6 +1296,12 @@ Direct references · [matrices](../routes/inversion/matrices.md)
 
 Direct references · [matrices](../routes/inversion/matrices.md)
 
+### Eigenval
+
+[Eigenval](../routes/curves/growth.md#eigenval) · Charles Favre and Mattias Jonsson. [Eigenvaluations](https://doi.org/10.1016/j.ansens.2007.01.002). Annales scientifiques de l'École Normale Supérieure 40 (2007), 309–349. [Published PDF](https://www.numdam.org/article/ASENS_2007_4_40_2_309_0.pdf). Theorem A′, p. 310, Definition 4.4, p. 323, Proposition 7.2, Theorems 7.3–7.4 and Lemma 7.6, pp. 334–337, Theorem 7.7 and Remark 7.8, p. 338, Theorems A.3 and A.7, pp. 341–342. For the 2011 paper see [FavreDyn](../routes/analysis/escape.md#favredyn).
+
+Direct references · [growth](../routes/curves/growth.md), [images](../routes/curves/images.md)
+
 ### EllipticSurfaces
 
 [EllipticSurfaces](../routes/curves/differentials.md#ellipticsurfaces) · Matthias Schütt and Tetsuji Shioda. [Elliptic Surfaces](https://arxiv.org/abs/0907.0298v3). Version 3 (2010), Definition 2.1 and the Weierstrass equations on pp. 3–4, Definition 3.1 and §3.3 on pp. 7–9, Theorem 6.8 and Corollaries 6.9 and 6.11 on pp. 26–27. For [the two nodes](../routes/elliptic/nodes.md#from-the-diagram-to-the-lattice), see also §2.6, p. 5, Figure 4 and Table 1, pp. 13–14, Theorem 6.3 and Proposition 6.6, pp. 23–24, and §8.8, p. 41. The arXiv record spells the first surname Schuett.
@@ -1240,7 +1312,7 @@ Direct references · [Q0030](../cases/Q0030.md), [Q0053](../cases/Q0053.md), [di
 
 [Equivariant](../routes/polynomials/symmetry.md#equivariant) · Masayoshi Miyanishi. [Equivariant Jacobian Conjecture in dimension two](https://arxiv.org/abs/2110.06709v1). Preprint, v1 (2021), pp. 1–3, §1, p. 5, Lemma 2.1, pp. 7–8, Theorem 2.4, pp. 10–11, Lemma 3.5, pp. 19–21, and §4, pp. 23–25. [Publication record and abstract](https://doi.org/10.1007/s00031-022-09727-7), Transformation Groups 28 (2023), 951–971. The reading of the proof concerns the preprint.
 
-Direct references · [stabilizers](../routes/curves/stabilizers.md), [arcs](../routes/polynomials/arcs.md), [symmetry](../routes/polynomials/symmetry.md)
+Direct references · [stabilizers](../routes/curves/stabilizers.md), [weyl](../routes/operators/weyl.md), [arcs](../routes/polynomials/arcs.md), [symmetry](../routes/polynomials/symmetry.md)
 
 ### Essen9625
 
@@ -1290,17 +1362,41 @@ Direct references · [diagonal](../routes/finite-maps/diagonal.md)
 
 Direct references · [chebyshev](../routes/elliptic/chebyshev.md)
 
+### FallaLoray
+
+[FallaLoray](../routes/curves/neighborhoods.md#fallaloray) · Maycol Falla Luza and Frank Loray. [Projective structures, neighborhoods of rational curves and Painlevé equations](https://arxiv.org/abs/1707.07868v4). arXiv version 4 (2021). Introduction, p. 3, for the functions of the example, Theorem 2.4, p. 5, Propositions 2.8, 2.10 and 2.12, pp. 7–8, Theorem 4.2, Proposition 4.4, Corollary 4.5 and (17), pp. 14–16, Theorem 5.1, p. 17, Proposition 5.5, Corollary 5.6, Remark 5.7 and (19), p. 19, Proposition 5.10, p. 20, Remark 5.12, p. 21, and Proposition 7.1, p. 28. The proof of Proposition 4.4 is in an extended version that we did not compare. The original papers behind the cited results were not compared either.
+
+Direct references · [neighborhoods](../routes/curves/neighborhoods.md)
+
+### FallaSad
+
+[FallaSad](../routes/curves/neighborhoods.md#fallasad) · Maycol Falla Luza and Paulo Sad. [Positive neighborhoods of rational curves](https://arxiv.org/abs/1602.07445v1). arXiv version 1 (2016). Theorem on p. 1.
+
+Direct references · [neighborhoods](../routes/curves/neighborhoods.md)
+
 ### FavreDyn
 
 [FavreDyn](../routes/analysis/escape.md#favredyn) · Charles Favre and Mattias Jonsson. [Dynamical compactifications of ℂ²](https://annals.math.princeton.edu/2011/173-1/p06). Annals of Mathematics 173 (2011), §3, Theorem 3.1, especially part (b), p. 222. The hypotheses include a nondivisorial eigenvaluation and $\lambda_2<\lambda_1^2$.
 
-Direct references · [escape](../routes/analysis/escape.md)
+Direct references · [escape](../routes/analysis/escape.md), [growth](../routes/curves/growth.md), [images](../routes/curves/images.md)
 
 ### FGvS
 
 [FGvS](../routes/curves/germs.md#fgvs) · B. Fantechi, L. Göttsche and D. van Straten. [Euler number of the compactified Jacobian and multiplicity of rational curves](https://arxiv.org/abs/alg-geom/9708012v1). arXiv v1, 14 August 1997. Introduction and §G, Example 1, pp. 1–2 and 13–14.
 
 Direct references · [Q0019](../cases/Q0019.md), [germs](../routes/curves/germs.md)
+
+### FiberFam
+
+[FiberFam](../routes/foundations/scope.md#fiberfam) · Alexis Gallagher. [An infinite family of counterexamples to the Jacobian Conjecture in dimension three: every generic fiber degree n ≥ 3 occurs](https://doi.org/10.5281/zenodo.21479195). Zenodo, 20 July 2026. The description, the provenance note and `RESEARCH.md`, §§1–5, in the [repository](https://github.com/algal/jacobianfun/tree/6a7a4ab2dd1b5b8d2615cd318c28da5c3f3eac15) were read. The provenance note says that the work had substantial AI assistance. The general determinant formula was not checked here.
+
+Direct references · [scope](../routes/foundations/scope.md)
+
+### FiveWd
+
+[FiveWd](../routes/foundations/scope.md#fivewd) · Sergey Sverchkov. [A Counterexample to the Global Injectivity of a Jacobian Mapping in ℂ⁵ and Its Analytical Roots](https://arxiv.org/abs/2607.20049v2). Withdrawn preprint, version 2 of 23 July 2026. Abstract and author's comment only.
+
+Direct references · [scope](../routes/foundations/scope.md)
 
 ### FKZChange
 
@@ -1328,7 +1424,7 @@ Direct references · [boundary](../routes/curves/boundary.md), [ruling](../route
 
 ### Fri01
 
-[Fri01](../routes/polynomials/exactness.md#fri01) · Shmuel Friedland. [Some finitely generated modules and cohomologies and the Jacobian conjecture](https://eudml.org/doc/280971). Annales Polonici Mathematici 76 (2001), 101–112. (0.1)–(0.4), (1.2)–(1.4) on pp. 104–105, Theorem 1 and Corollaries 1–2 on pp. 105–106. The holomorphic versions have additional choices of domain. [DOI](https://doi.org/10.4064/ap76-1-10).
+[Fri01](../routes/polynomials/exactness.md#fri01) · Shmuel Friedland. [Some finitely generated modules and cohomologies and the Jacobian conjecture](https://eudml.org/doc/280971). Annales Polonici Mathematici 76 (2001), 101–112. (0.1)–(0.4) on pp. 101–102, (1.2)–(1.7) on pp. 104–106, Theorem 1 and Corollaries 1–2 on pp. 105–106. The holomorphic versions have additional choices of domain. [DOI](https://doi.org/10.4064/ap76-1-10).
 
 Direct references · [Q0072](../cases/Q0072.md), [periods](../routes/arithmetic/periods.md), [common](../routes/elliptic/common.md), [exactness](../routes/polynomials/exactness.md), [primitives](../routes/polynomials/primitives.md)
 
@@ -1388,9 +1484,9 @@ Direct references · [Q0034](../cases/Q0034.md), [restriction](../routes/curves/
 
 ### GaoTrace
 
-[GaoTrace](../routes/finite-maps/trace.md#gaotrace) · Shuhong Gao. [Counterexamples to the Jacobian conjecture in dimensions greater than two](https://arxiv.org/abs/2608.00222v2). Preprint, 4 November 2026 version. §5.3, Proposition 5.2, pp. 34–35. Only the normalization argument is used.
+[GaoTrace](../routes/finite-maps/trace.md#gaotrace) · Shuhong Gao. [Counterexamples to the Jacobian conjecture in dimensions greater than two](https://arxiv.org/abs/2608.00222v2). Preprint, 4 November 2026 version. §5.3, Proposition 5.2, pp. 34–35, for the normalization argument. For the three-variable example see §3.4, pp. 8–9, and the proof of Theorem A.1, step 2, p. 55.
 
-Direct references · [trace](../routes/finite-maps/trace.md)
+Direct references · [choice](../routes/arithmetic/choice.md), [trace](../routes/finite-maps/trace.md), [scope](../routes/foundations/scope.md)
 
 ### GavIso
 
@@ -1434,6 +1530,12 @@ Direct references · [Q0097](../cases/Q0097.md), [Q0099](../cases/Q0099.md), [sp
 
 Direct references · [newton](../routes/polynomials/newton.md)
 
+### GGHVdeg
+
+[GGHVdeg](../routes/polynomials/newton.md#gghvdeg) · Jorge A. Guccione, Juan J. Guccione, Rodrigo Horruitiner and Christian Valqui. [Increasing the degree of a possible counterexample to the Jacobian Conjecture from 100 to 108](https://arxiv.org/abs/2204.14178v1). Preprint, 2022. Introduction, Theorem 2.1, the table on p. 3 and §3, pp. 1–5. The calculations in §§4–6 were not checked.
+
+Direct references · [newton](../routes/polynomials/newton.md)
+
 ### GGHVint
 
 [GGHVint](../routes/polynomials/newton.md#gghvint) · Jorge Alberto Guccione, Juan José Guccione, Rodrigo Horruitiner and Christian Valqui. [The Jacobian Conjecture: Approximate roots and intersection numbers](https://arxiv.org/abs/1708.09367v2). Version of 2018, pp. 5, 7–8, 10–13 and 18–19. Definitions 2.7 and 3.11, Proposition 3.13, Theorems 3.15 and 3.25, (3.15)–(3.17). The [journal abstract](https://revistas.pucp.edu.pe/index.php/promathematica/article/view/21094) also reports the inequality.
@@ -1448,9 +1550,9 @@ Direct references · [sparse](../routes/polynomials/sparse.md)
 
 ### GGVshape
 
-[GGVshape](../routes/polynomials/newton.md#ggvshape) · Jorge A. Guccione, Juan J. Guccione and Christian Valqui. [On the shape of possible counterexamples to the Jacobian Conjecture](https://arxiv.org/abs/1401.1784v3). Version of 2016. Theorem 2.6 and Remark 2.7, §4 on minima and standard pairs, Proposition 5.20 and Corollary 5.21, §7 on the earlier proof and Corollary 7.9 on p. 45.
+[GGVshape](../routes/polynomials/newton.md#ggvshape) · Jorge A. Guccione, Juan J. Guccione and Christian Valqui. [On the shape of possible counterexamples to the Jacobian Conjecture](https://arxiv.org/abs/1401.1784v3). Version of 2016. Theorem 2.6 and Remark 2.7, Definition 3.4 on successors, §4 on minima and standard pairs, Proposition 5.20 and Corollary 5.21, Definition 6.2 on starting triples, §6 on the bound for the greatest common divisor, §7 on the earlier proof and Corollary 7.9 on p. 45.
 
-Direct references · [Q0002](../cases/Q0002.md), [Q0027](../cases/Q0027.md), [Q0066](../cases/Q0066.md), [Q0067](../cases/Q0067.md), [Q0068](../cases/Q0068.md), [cyclic](../routes/polynomials/cyclic.md), [newton](../routes/polynomials/newton.md)
+Direct references · [Q0002](../cases/Q0002.md), [Q0027](../cases/Q0027.md), [Q0066](../cases/Q0066.md), [Q0067](../cases/Q0067.md), [Q0068](../cases/Q0068.md), [parameters](../routes/foundations/parameters.md), [cyclic](../routes/polynomials/cyclic.md), [newton](../routes/polynomials/newton.md)
 
 ### GGVsystem
 
@@ -1463,6 +1565,12 @@ Direct references · [Q0001](../cases/Q0001.md), [existence](../routes/foundatio
 [GIPetrov](../routes/elliptic/dual.md#gipetrov) · Lubomir Gavrilov and Iliya D. Iliev. [Cubic perturbations of elliptic Hamiltonian vector fields of degree three](https://arxiv.org/abs/1406.0208v1). Preprint, v1 (arXiv 2014), (1) on p. 2, family of ovals on p. 3, §3 on pp. 14–15 and Proposition 5 on p. 15.
 
 Direct references · [dual](../routes/elliptic/dual.md)
+
+### GLPPolar
+
+[GLPPolar](../routes/polynomials/base.md#glppolar) · Janusz Gwoździewicz, Andrzej Lenarcik and Arkadiusz Płoski. [Polar invariants of plane curve singularities: intersection theoretical approach](https://doi.org/10.1515/dema-2010-0207). Demonstratio Mathematica 43, 2010, 303–324. Proposition 2.15 and proof, p. 312.
+
+Direct references · [base](../routes/polynomials/base.md)
 
 ### GMAone
 
@@ -1512,11 +1620,23 @@ Direct references · [Q0079](../cases/Q0079.md), [excess](../routes/curves/exces
 
 Direct references · [Q0069](../cases/Q0069.md), [Q0070](../cases/Q0070.md), [cyclic](../routes/polynomials/cyclic.md)
 
+### GuedjLarge
+
+[GuedjLarge](../routes/curves/growth.md#guedjlarge) · Vincent Guedj. [Ergodic properties of rational mappings with large topological degree](https://doi.org/10.4007/annals.2005.161.1589). Annals of Mathematics 161 (2005), 1589–1607. Theorem 2.1, p. 1596.
+
+Direct references · [growth](../routes/curves/growth.md)
+
 ### GuoSum
 
 [GuoSum](../routes/finite-maps/collisions.md#guosum) · Hongbo Guo, Michiel de Bondt, Xiankun Du and Xiaosong Sun. [Polynomial maps with invertible sums of Jacobian matrices and of directional derivatives](https://arxiv.org/abs/1106.0792v1). Preprint, v1 (2011), Lemma 2.1 and Proposition 2.2, pp. 2–5, Corollary 2.3, Theorem 2.6 and Remark 2.7, pp. 5–7. See also Remark 2.10 and the subsequent lemma on p. 8 for equal weights.
 
 Direct references · [collisions](../routes/finite-maps/collisions.md), [matrices](../routes/inversion/matrices.md)
+
+### GutRab
+
+[GutRab](../routes/analysis/analytic.md#gutrab) · Carlos Gutiérrez and Roland Rabanal. [The Markus-Yamabe Conjecture for Differentiable vector fields of R²](https://arxiv.org/abs/math/0311386v2). Version 2 of 13 August 2004. Statements (a) and (b) in the abstract on p. 1. The proof was not read.
+
+Direct references · [analytic](../routes/analysis/analytic.md)
 
 ### GuttSquare
 
@@ -1548,11 +1668,35 @@ Direct references · [rotation](../routes/elliptic/rotation.md), [exactness](../
 
 Direct references · [Q0028](../cases/Q0028.md), [rotation](../routes/elliptic/rotation.md), [exactness](../routes/polynomials/exactness.md)
 
+### HelaliDeg
+
+[HelaliDeg](../routes/polynomials/newton.md#helalideg) · Billel Helali. [Exact Computer-Assisted Exclusion of the (72,108) Frontier in the Two-Dimensional Jacobian Problem](https://doi.org/10.5281/zenodo.21479814). Zenodo, version 1.0.1, 21 July 2026. Only the depositor's description was read. No code was run.
+
+Direct references · [newton](../routes/polynomials/newton.md)
+
 ### HitchHalf
 
 [HitchHalf](../routes/elliptic/division.md#hitchhalf) · George H. Hitching. [Quartic equations and 2-division on elliptic curves](https://arxiv.org/abs/0706.4379v1). Version 1, posted in 2007, §7, diagram (13), p. 11 and Proposition 5, p. 12. The PDF title page bears the date 30 October 2018.
 
 Direct references · [division](../routes/elliptic/division.md)
+
+### HKInt
+
+[HKInt](../routes/arithmetic/choice.md#hkint) · Ehud Hrushovski and David Kazhdan. [Integration in valued fields](https://arxiv.org/abs/math/0510133v3). arXiv version 3. Lemma 3.7, p. 23.
+
+Direct references · [choice](../routes/arithmetic/choice.md)
+
+### HLBook
+
+[HLBook](../routes/arithmetic/choice.md#hlbook) · Ehud Hrushovski and François Loeser. [Non-archimedean tame topology and stably dominated types](https://webusers.imj-prg.fr/~francois.loeser/HL_book.pdf). Author-hosted text of Annals of Mathematics Studies 192, Princeton University Press, 2016. Proposition 8.1.2, p. 105, Lemma 8.2.9, p. 111, Proposition 8.2.11, pp. 112–113, and Theorem 11.1.1 and Definition 11.1.2, pp. 154–155. The proofs were not checked here.
+
+Direct references · [choice](../routes/arithmetic/choice.md)
+
+### HodgesA
+
+[HodgesA](../routes/operators/weyl.md#hodgesa) · Timothy J. Hodges. [Noncommutative deformations of type-A Kleinian singularities](https://doi.org/10.1006/jabr.1993.1219). Journal of Algebra 161 (1993), 271–290. Examples 4.7 and 4.8, pp. 287–288.
+
+Direct references · [weyl](../routes/operators/weyl.md)
 
 ### HOV
 
@@ -1608,6 +1752,12 @@ Direct references · [lifting](../routes/arithmetic/lifting.md)
 
 Direct references · [moments](../routes/operators/moments.md)
 
+### IntegralWd
+
+[IntegralWd](../routes/foundations/scope.md#integralwd) · Jean-Yves Charbonnel. [Integral curves and Jacobian Conjecture](https://arxiv.org/abs/2304.14675v5). Withdrawn preprint, version 5 of 6 August 2026. Abstract and author's comment only.
+
+Direct references · [scope](../routes/foundations/scope.md)
+
 ### Invol
 
 [Invol](../routes/polynomials/symmetry.md#invol) · Vered Moskowicz. [Involutions and the Jacobian conjecture](https://arxiv.org/abs/1410.7705v1). Preprint, v1 (2014), §2, Lemma 2.1, Theorems 2.3 and 2.7, pp. 1–3. The issue above concerns conjugating all involutions to one fixed involution.
@@ -1630,7 +1780,7 @@ Direct references · [onepole](../routes/curves/onepole.md)
 
 [Jaswal](../routes/curves/boundary.md#jaswal) · Manvir Jaswal. [Plane Keller maps of geometric degree six, seven and eight](https://hexagonmath.org/2612.01596v1). Hexagon preprint v1, posted 13 December 2026. Theorem 1.1, Corollary 1.2, §§2–6, in particular Lemma 6.1, Proposition 6.2 and Corollary 6.3, pp. 18–19, and Proposition 7.2, p. 21. The [disclosure](../guides/README.md#preprint-disclosures) lists primarily AI-generated text and human understanding of no parts.
 
-Direct references · [Q0109](../cases/Q0109.md), [boundary](../routes/curves/boundary.md), [subfields](../routes/finite-maps/subfields.md)
+Direct references · [Q0109](../cases/Q0109.md), [boundary](../routes/curves/boundary.md), [subfields](../routes/finite-maps/subfields.md), [newton](../routes/polynomials/newton.md)
 
 ### JedrSquare
 
@@ -1648,7 +1798,7 @@ Direct references · [Q0088](../cases/Q0088.md), [boundary](../routes/curves/bou
 
 [Jelonek](../routes/curves/boundary.md#jelonek) · Zbigniew Jelonek. [The set of points at which a polynomial map is not proper](https://doi.org/10.4064/ap-58-3-259-266). Annales Polonici Mathematici 58 (1993), 259–266, Propositions 6–7, 11 and 14, Lemma 13, Theorem 15 and Corollary 16, especially pp. 261–264.
 
-Direct references · [Q0005](../cases/Q0005.md), [Q0029](../cases/Q0029.md), [Q0119](../cases/Q0119.md), [analytic](../routes/analysis/analytic.md), [boundary](../routes/curves/boundary.md), [genus](../routes/curves/genus.md), [division](../routes/elliptic/division.md), [monodromy](../routes/finite-maps/monodromy.md), [trace](../routes/finite-maps/trace.md)
+Direct references · [Q0005](../cases/Q0005.md), [Q0029](../cases/Q0029.md), [Q0119](../cases/Q0119.md), [analytic](../routes/analysis/analytic.md), [boundary](../routes/curves/boundary.md), [genus](../routes/curves/genus.md), [images](../routes/curves/images.md), [division](../routes/elliptic/division.md), [monodromy](../routes/finite-maps/monodromy.md), [trace](../routes/finite-maps/trace.md)
 
 ### JelonekComp
 
@@ -1703,6 +1853,12 @@ Direct references · [matrices](../routes/inversion/matrices.md)
 [JonesCycle](../routes/elliptic/deficit.md#jonescycle) · Gareth A. Jones. [Primitive permutation groups containing a cycle](https://arxiv.org/abs/1209.5169v1). Version 1 (2012), Corollary 1.3, p. 2.
 
 Direct references · [Q0087](../cases/Q0087.md), [deficit](../routes/elliptic/deficit.md)
+
+### JWheights
+
+[JWheights](../routes/curves/growth.md#jwheights) · Mattias Jonsson and Elizabeth Wulcan. [Canonical heights for plane polynomial maps of small topological degree](https://intlpress.com/site/pub/files/_fulltext/journals/mrl/2012/0019/0006/MRL-2012-0019-0006-a003.pdf). Mathematical Research Letters 19 (2012), 1207–1217. Main Theorem, p. 1207.
+
+Direct references · [growth](../routes/curves/growth.md)
 
 ### Kadets
 
@@ -1770,6 +1926,12 @@ Direct references · [digits](../routes/arithmetic/digits.md)
 
 Direct references · [digits](../routes/arithmetic/digits.md)
 
+### KavehKh
+
+[KavehKh](../routes/curves/images.md#kavehkh) · Kiumars Kaveh and A. G. Khovanskii. [Newton–Okounkov bodies, semigroups of integral points, graded algebras and intersection theory](https://doi.org/10.4007/annals.2012.176.2.5). Annals of Mathematics 176 (2012), 925–978. Theorem 4.9(1), p. 970, in the finite mapping degree case expresses the self-intersection index of a space of rational functions as $n!$ times the degree of its Kodaira map times the volume of the Newton–Okounkov body, divided by an index. Otherwise the self-intersection index and volume both vanish.
+
+Direct references · [images](../routes/curves/images.md)
+
 ### KBApprox
 
 [KBApprox](../routes/polynomials/variation.md#kbapprox) · Alexei Kanel-Belov, Sergey Grigoriev, Andrey Elishev, Jie-Tai Yu and Wenchao Zhang. [Lifting of Polynomial Symplectomorphisms and Deformation Quantization](https://arxiv.org/abs/1707.06450v4). 2018 revision. §1, p. 3, Main Theorems 2–3, statements about formal approximation.
@@ -1787,6 +1949,24 @@ Direct references · [operators](../routes/operators/operators.md)
 [Keller](../routes/foundations/scope.md#keller) · Ott-Heinrich Keller. [Ganze Cremona-Transformationen](https://doi.org/10.1007/BF01695502). Monatshefte für Mathematik und Physik 47 (1939), 299–306. Bibliographic record checked. We used BCW and Rodríguez Díaz for the historical attribution. The original proof was not consulted.
 
 Direct references · [scope](../routes/foundations/scope.md)
+
+### KellerBounds
+
+[KellerBounds](../routes/foundations/parameters.md#kellerbounds) · Ryosuke Adachi. [Dimension Bounds for Noninvertible Components of Varieties of Plane Keller Maps](https://hexagonmath.org/2612.05788v1). Hexagon preprint v1 (2026). [PDF](https://hexagonmath.org/pdf/2612.05788v1), Theorems 1.1–1.2, p. 2, Lemmas 2.2–2.5, pp. 5–10, Definition 3.1 and Lemma 3.2, p. 10, Proposition 3.3, pp. 11–12, and Propositions 4.1–4.2, pp. 12–16. See §5 on induction, pp. 16–17, §6 on affine symmetries, pp. 17–19, Corollary 6.1 and Proposition 7.1, p. 19, and Questions 7.2–7.3, p. 20. The [disclosure](../guides/README.md#preprint-disclosures) describes the text as primarily AI-generated and reports human understanding of some parts.
+
+Direct references · [parameters](../routes/foundations/parameters.md)
+
+### KellerDim
+
+[KellerDim](../routes/foundations/parameters.md#kellerdim) · Ryosuke Adachi. [Dimensions of Varieties of Plane Keller Maps](https://hexagonmath.org/2612.03184v1). Hexagon preprint v1 (2026). Theorem 1.1 and Corollary 1.2, p. 1, §2 on leading forms, Lemma 3.1, pp. 6–7, and §4 on shears and the induction, pp. 8–9. The [disclosure](../guides/README.md#preprint-disclosures) describes the text as primarily AI-generated and reports human understanding of some parts.
+
+Direct references · [parameters](../routes/foundations/parameters.md)
+
+### KellerEigen
+
+[KellerEigen](../routes/curves/growth.md#kellereigen) · Ryosuke Adachi. [Divisorial Eigenvaluations and the Topological Degree of Plane Keller Maps](https://hexagonmath.org/2612.06045v1). Hexagon preprint v1, dated 22 December 2026. [PDF](https://hexagonmath.org/pdf/2612.06045v1), Theorems 1.1–1.2, p. 2, §2.1, p. 3, Lemma 2.2, pp. 4–5, Proposition 3.1, pp. 5–6, Lemmas 4.1–4.2 and the proof of Theorem 1.2, pp. 6–7, and Remarks 4.3–4.4, p. 7. The [disclosure](../guides/README.md#preprint-disclosures) describes the text as primarily AI-generated and reports human understanding of some parts.
+
+Direct references · [growth](../routes/curves/growth.md)
 
 ### Kiehne
 
@@ -1806,11 +1986,17 @@ Direct references · [Q0113](../cases/Q0113.md), [kernels](../routes/operators/k
 
 Direct references · [operators](../routes/operators/operators.md)
 
+### KitchinLaunois
+
+[KitchinLaunois](../routes/operators/weyl.md#kitchinlaunois) · A. P. Kitchin and S. Launois. [Endomorphisms of quantum generalized Weyl algebras](https://arxiv.org/abs/1311.3907v1). Preprint, v1 (2013). Theorem 1.2, p. 2, and §2, p. 3.
+
+Direct references · [weyl](../routes/operators/weyl.md)
+
 ### KLFlow
 
 [KLFlow](../routes/elliptic/descent.md#klflow) · Frank Kutzschebauch and Matthias Leuenberger. [Lie algebra generated by locally nilpotent derivations on Danielewski surfaces](https://arxiv.org/abs/1311.1075v2). Preprint, v2 (2014), §2, pp. 3–5, especially Definition 2.3 and the displayed flows on p. 4.
 
-Direct references · [Q0040](../cases/Q0040.md), [descent](../routes/elliptic/descent.md)
+Direct references · [Q0040](../cases/Q0040.md), [descent](../routes/elliptic/descent.md), [surfaces](../routes/finite-maps/surfaces.md)
 
 ### KNBlocks
 
@@ -1864,7 +2050,13 @@ Direct references · [radius](../routes/arithmetic/radius.md)
 
 [KuhlStable](../routes/arithmetic/radius.md#kuhlstable) · Franz-Viktor Kuhlmann. [Elimination of Ramification I: The Generalized Stability Theorem](https://arxiv.org/abs/1003.5678v1). Version 1, 29 March 2010, Theorem 1.1 on p. 2 and the end of its proof on p. 29, with reference K6 on p. 31.
 
-Direct references · [radius](../routes/arithmetic/radius.md)
+Direct references · [choice](../routes/arithmetic/choice.md), [radius](../routes/arithmetic/radius.md)
+
+### KulikovJac
+
+[KulikovJac](../routes/finite-maps/surfaces.md#kulikovjac) · Vik. S. Kulikov. [Generalized and local Jacobian problems](https://doi.org/10.1070/IM1993v041n02ABEH002265). English translation, 1993. [Text](https://www.mathnet.ru/eng/im920), §1, pp. 352–354, for the correspondence with subgroups of the fundamental group and §3, pp. 355–358, for the example of degree three.
+
+Direct references · [neighborhoods](../routes/curves/neighborhoods.md), [surfaces](../routes/finite-maps/surfaces.md), [primitives](../routes/polynomials/primitives.md)
 
 ### KulOrbit
 
@@ -1943,6 +2135,18 @@ Direct references · [Q0118](../cases/Q0118.md), [digits](../routes/arithmetic/d
 [LangZar](../routes/arithmetic/reductions.md#langzar) · Jeffrey Lang. [The factoriality of Zariski rings](https://www.numdam.org/item/CM_1987__63_3_273_0.pdf#page=4). Compositio Mathematica 63 (1987), 273–290. Remarks 1.5 and 1.7, Theorems 1.6 and 1.8(i), p. 275. The attribution of the formula and the distinction between degrees are Lang's.
 
 Direct references · [Q0071](../cases/Q0071.md), [reductions](../routes/arithmetic/reductions.md)
+
+### LeanDeg
+
+[LeanDeg](../routes/polynomials/newton.md#leandeg) · Siqi Liu. [A Lean proof of the Jacobian conjecture in two variables through degree 404](https://github.com/siqiliu-tsinghua/jc2/tree/330c2d843f7b4c6dbb2273a6e330c236340a276d). Public repository, revision of 22 December 2026. README, `J2/Basic.lean` with the definitions `Keller`, `IsAuto` and `JC₂`, `J2/Field404.lean` with `jc2_le_404_field`, and the restatement in `Checks/Field404.lean`. The README states that the project was completed with the assistance of an AI system. The proof files were not read and nothing was built.
+
+Direct references · [Reading guide](../guides/README.md), [newton](../routes/polynomials/newton.md)
+
+### LeanHess
+
+[LeanHess](../routes/inversion/hessian.md#leanhess) · Jamie Little. [A Lean 4 Formalisation of the Equivalence of the Planar Jacobian Conjecture and the Four-Dimensional Hessian Conjecture](https://doi.org/10.5281/zenodo.24586295). Zenodo, version 1.0.0, 27 November 2026. The description and the README of the [repository](https://github.com/JamieLittle16/HessianConjecture4/tree/41d00c40464f77c7dea78854e40e3707866190e2) were read, with the statements `referenceJC2_iff_referenceHC4` and `hc4_of_planarJC2` as quoted there. The description says that the work had substantial AI assistance.
+
+Direct references · [Reading guide](../guides/README.md), [hessian](../routes/inversion/hessian.md)
 
 ### LeeLi
 
@@ -2078,9 +2282,21 @@ Direct references · [Q0045](../cases/Q0045.md), [dual](../routes/elliptic/dual.
 
 ### LTWeyl
 
-[LTWeyl](../routes/operators/operators.md#ltweyl) · Niels Lauritzen and Jesper Funch Thomsen. [Lifts of endomorphisms of Weyl algebras modulo p²](https://arxiv.org/abs/2601.23110v1). Preprint, v1 (January 2026), Theorems 2.6–2.7 and 3.10, pp. 8, 10 and 16.
+[LTWeyl](../routes/operators/operators.md#ltweyl) · Niels Lauritzen and Jesper Funch Thomsen. [Lifts of endomorphisms of Weyl algebras modulo p²](https://arxiv.org/abs/2601.23110v1). Preprint, v1 (January 2026), Theorems 2.6–2.7 and 3.10, pp. 8, 10 and 16, and Example 3.14 on p. 19.
 
-Direct references · [lifting](../routes/arithmetic/lifting.md), [operators](../routes/operators/operators.md)
+Direct references · [lifting](../routes/arithmetic/lifting.md), [operators](../routes/operators/operators.md), [weyl](../routes/operators/weyl.md)
+
+### LvovFields
+
+[LvovFields](../routes/curves/neighborhoods.md#lvovfields) · Serge Lvovski. [On fields of meromorphic functions on neighborhoods of rational curves](https://arxiv.org/abs/2408.14061v3). arXiv version 3 (2025). Propositions 1.1 and 1.2, p. 1. They concern the functions on one connected surface.
+
+Direct references · [neighborhoods](../routes/curves/neighborhoods.md)
+
+### LvovGerms
+
+[LvovGerms](../routes/curves/neighborhoods.md#lvovgerms) · Serge Lvovski. [On algebraic and non-algebraic neighborhoods of rational curves](https://arxiv.org/abs/2301.10447v3). arXiv version 3 (2024). Remark 1.1, p. 3, Propositions 3.1 and 3.3, pp. 7–8, Lemma 3.6, p. 9, Lemma 5.1, Construction 5.3 and Proposition 5.4, p. 14.
+
+Direct references · [neighborhoods](../routes/curves/neighborhoods.md)
 
 ### MacaulayNull
 
@@ -2094,11 +2310,23 @@ Direct references · [elimination](../routes/curves/elimination.md)
 
 Direct references · [Q0023](../cases/Q0023.md), [primitives](../routes/polynomials/primitives.md), [resultants](../routes/polynomials/resultants.md)
 
+### MamaniTik
+
+[MamaniTik](../routes/operators/weyl.md#mamanitik) · Ruben Mamani-Velasco and Akaki Tikaradze. [Center and derivations of generalized Weyl algebras over ℤ/pⁿℤ](https://arxiv.org/abs/2606.04183v3). Preprint, v3. §3, p. 9.
+
+Direct references · [weyl](../routes/operators/weyl.md)
+
 ### Marked
 
 [Marked](../routes/finite-maps/covers.md#marked) · José A. R. Fonollosa. [Coordinate descents, monodromy, and finite normalization of marked-root maps](https://arxiv.org/abs/2609.33491v1). Preprint of 27 September 2026, pp. 3–4 and 16–18, Theorem 1.3, equations (15) and (18)–(19). The local illustration uses the finite-root chart.
 
 Direct references · [covers](../routes/finite-maps/covers.md)
+
+### MarkerVF
+
+[MarkerVF](../routes/arithmetic/choice.md#markervf) · David Marker. [Model theory of valued fields](https://homepages.math.uic.edu/~marker/valued_fields.pdf). Lecture notes, University of Illinois at Chicago, Fall 2018 version. Theorem 4.4, p. 37, Theorem 5.6, p. 50, and Definition 5.20 and Lemma 5.21, p. 54. The notes attribute the theorem to Robinson, whose original was not consulted.
+
+Direct references · [choice](../routes/arithmetic/choice.md)
 
 ### Martinet
 
@@ -2184,9 +2412,15 @@ Direct references · [hessian](../routes/inversion/hessian.md)
 
 Direct references · [hessian](../routes/inversion/hessian.md)
 
+### MiAffine
+
+[MiAffine](../routes/finite-maps/lines.md#miaffine) · Masayoshi Miyanishi. [Affine Algebraic Geometry: Geometry of Polynomial Rings](https://lccn.loc.gov/2023031983). Series on University Mathematics 11, World Scientific (2024). Lemma 2.1.1, p. 191, on the boundary of an affine surface.
+
+Direct references · [lines](../routes/finite-maps/lines.md)
+
 ### MiApproach
 
-[MiApproach](../routes/finite-maps/lines.md#miapproach) · Masayoshi Miyanishi. [A geometric approach to the Jacobian conjecture in dimension two](https://doi.org/10.1016/j.jalgebra.2006.02.020). Journal of Algebra 304 (2006), 1014–1025. Bibliographic lead. The full text has not been checked.
+[MiApproach](../routes/finite-maps/lines.md#miapproach) · Masayoshi Miyanishi. [A geometric approach to the Jacobian conjecture in dimension two](https://doi.org/10.1016/j.jalgebra.2006.02.020). Journal of Algebra 304 (2006), 1014–1025. The generalized Sard property and its status, pp. 1014–1015, Lemma 1.2(3), p. 1016, Theorem 1.5, p. 1018, Theorem 1.10, p. 1020, and Theorem 2.3 for affine pseudo-planes, p. 1022. Example 3.4, p. 1024, shows that the property can fail for a finite map that is not étale.
 
 Direct references · [lines](../routes/finite-maps/lines.md)
 
@@ -2200,7 +2434,7 @@ Direct references · [complements](../routes/polynomials/complements.md)
 
 [MiLect](../routes/finite-maps/lines.md#milect) · Masayoshi Miyanishi. [Lectures on Geometry and Topology of Polynomials – Surrounding the Jacobian Conjecture](https://arxiv.org/abs/1504.07179v1). Lecture notes, v1 (2015). See also [the preface, p. ii](https://arxiv.org/pdf/1504.07179v1#page=4), Lemma 2.2.1 on p. 69, Example 2.2.6 on pp. 79–80 and Theorem 2.3.4 on p. 91 for [curve complements and a comparison surface](../routes/polynomials/complements.md). For affine lines see Lemma 1.4.3(1)–(2) on p. 20, Lemma 2.5.2 and its context on pp. 106–107, Lemma 2.5.5 on pp. 114–115, Theorem 2.5.4(4) on p. 110, terminology on p. 114 and the use of three multiple fibers on p. 119, Theorem 2.5.6 on [p. 116](https://arxiv.org/pdf/1504.07179v1#page=122), Conjecture 2.5.8 and Remark 2.5.9 on [p. 121](https://arxiv.org/pdf/1504.07179v1#page=127). Theorem 2.5.4 itself has additional covering hypotheses.
 
-Direct references · [Q0089](../cases/Q0089.md), [Q0102](../cases/Q0102.md), [domination](../routes/finite-maps/domination.md), [lines](../routes/finite-maps/lines.md), [support](../routes/finite-maps/support.md), [surfaces](../routes/finite-maps/surfaces.md), [complements](../routes/polynomials/complements.md)
+Direct references · [Q0089](../cases/Q0089.md), [Q0102](../cases/Q0102.md), [domination](../routes/finite-maps/domination.md), [lines](../routes/finite-maps/lines.md), [support](../routes/finite-maps/support.md), [surfaces](../routes/finite-maps/surfaces.md), [parameters](../routes/foundations/parameters.md), [complements](../routes/polynomials/complements.md)
 
 ### MilneCor
 
@@ -2219,6 +2453,12 @@ Direct references · [Q0113](../cases/Q0113.md), [digits](../routes/arithmetic/d
 [MinModel](../routes/elliptic/nodes.md#minmodel) · The Stacks project authors. [Lemma 55.10.1](https://stacks.math.columbia.edu/tag/0C6B), Tag 0C6B, consulted 16 December 2026. Uniqueness of the minimal model for a smooth projective curve of positive genus with no extra constant functions.
 
 Direct references · [Q0053](../cases/Q0053.md), [nodes](../routes/elliptic/nodes.md)
+
+### MiNoncomplete
+
+[MiNoncomplete](../routes/finite-maps/lines.md#minoncomplete) · Masayoshi Miyanishi. [Non-complete Algebraic Surfaces](https://doi.org/10.1007/BFb0090459). Lecture Notes in Mathematics 857, Springer (1981). Chapter I, Theorem 4.11.1, pp. 87–88. For rational surfaces, the section at the boundary is in the proof of Lemma 4.4, pp. 52–53.
+
+Direct references · [lines](../routes/finite-maps/lines.md)
 
 ### MiOWR
 
@@ -2272,7 +2512,7 @@ Direct references · [exactness](../routes/polynomials/exactness.md)
 
 [MLpolygon](../routes/polynomials/newton.md#mlpolygon) · Leonid Makar-Limanov. [On the Newton polygon of a Jacobian mate](https://archive.mpim-bonn.mpg.de/2861/1/preprint_2013_53.pdf). MPIM preprint 2013–53. Printed p. 2 and pp. 5–10, equation (1), the trapezoid argument and the slope-one edge argument, especially (3)–(4). For the Davenport equation see the conclusion on p. 11.
 
-Direct references · [Q0001](../cases/Q0001.md), [Q0002](../cases/Q0002.md), [Q0004](../cases/Q0004.md), [Q0006](../cases/Q0006.md), [Q0007](../cases/Q0007.md), [Q0058](../cases/Q0058.md), [Q0106](../cases/Q0106.md), [lower](../routes/curves/lower.md), [subfields](../routes/finite-maps/subfields.md), [newton](../routes/polynomials/newton.md)
+Direct references · [Q0001](../cases/Q0001.md), [Q0002](../cases/Q0002.md), [Q0004](../cases/Q0004.md), [Q0006](../cases/Q0006.md), [Q0007](../cases/Q0007.md), [Q0058](../cases/Q0058.md), [Q0106](../cases/Q0106.md), [lower](../routes/curves/lower.md), [composition](../routes/finite-maps/composition.md), [subfields](../routes/finite-maps/subfields.md), [parameters](../routes/foundations/parameters.md), [newton](../routes/polynomials/newton.md)
 
 ### MLpolytope
 
@@ -2280,9 +2520,15 @@ Direct references · [Q0001](../cases/Q0001.md), [Q0002](../cases/Q0002.md), [Q0
 
 Direct references · [Q0005](../cases/Q0005.md), [Q0007](../cases/Q0007.md), [Q0010](../cases/Q0010.md), [Q0011](../cases/Q0011.md), [Q0016](../cases/Q0016.md), [Q0105](../cases/Q0105.md), [Q0106](../cases/Q0106.md), [degree](../routes/curves/degree.md), [pullbacks](../routes/finite-maps/pullbacks.md), [subfields](../routes/finite-maps/subfields.md), [homogeneous](../routes/polynomials/homogeneous.md), [newton](../routes/polynomials/newton.md)
 
+### MLTmate
+
+[MLTmate](../routes/foundations/parameters.md#mltmate) · Leonid Makar-Limanov and Leonid Trakhtenberg. [Properties of a Jacobian mate](https://archive.mpim-bonn.mpg.de/5148/1/mpim-preprint_2024-33.pdf). MPIM preprint 2024–33. The sections on the complexity of a counterexample and on the algorithm, printed pp. 8–11. The leading edge is written there as a proper power on p. 8, its direction and the divisibility condition are on p. 10, and the bound used above is on p. 11.
+
+Direct references · [parameters](../routes/foundations/parameters.md)
+
 ### Moh
 
-[Moh](../routes/polynomials/newton.md#moh) · T. T. Moh. [On the Jacobian conjecture and the configurations of roots](https://gdz.p.sub.uni-goettingen.de/download/pdf/PPN243919689_0340/LOG_0011.pdf#page=3). Journal für die reine und angewandte Mathematik 340 (1983), 140–212. Introductory description of discs and approximate roots on pp. 141–142 only. No degree bound from the article is used. [DOI](https://doi.org/10.1515/crll.1983.340.140). The Göttingen scan ends on p. 212. The DOI metadata list p. 213 as the last page.
+[Moh](../routes/polynomials/newton.md#moh) · T. T. Moh. [On the Jacobian conjecture and the configurations of roots](https://gdz.p.sub.uni-goettingen.de/download/pdf/PPN243919689_0340/LOG_0011.pdf#page=3). Journal für die reine und angewandte Mathematik 340 (1983), 140–212. Introductory description of discs and approximate roots on pp. 141–142 only. The [degree bound](../routes/polynomials/newton.md#how-large-must-a-counterexample-be) is quoted from the later papers named there. Its proof was not read. [DOI](https://doi.org/10.1515/crll.1983.340.140). The Göttingen scan ends on p. 212. The DOI metadata list p. 213 as the last page.
 
 Direct references · [Q0003](../cases/Q0003.md), [newton](../routes/polynomials/newton.md)
 
@@ -2339,6 +2585,12 @@ Direct references · [parameters](../routes/foundations/parameters.md)
 [NemSig](../routes/elliptic/four.md#nemsig) · András Némethi and István Sigray. [On the monodromy representation of polynomial maps in n variables](https://doi.org/10.1556/SScMath.39.2002.3-4.7). Studia Scientiarum Mathematicarum Hungarica 39 (2002), [author's list, item 121](https://www.renyi.hu/~nemethi/pub.html). Checked the [authors' DVI](https://users.renyi.hu/~nemethi/sigray.dvi), end of §1 and §3, pp. 5–6, especially the standing assumption on p. 5 and Corollary 3.2 on p. 6. The published text has not been compared with this version.
 
 Direct references · [Q0055](../cases/Q0055.md), [four](../routes/elliptic/four.md)
+
+### NguyenDeg
+
+[NguyenDeg](../routes/polynomials/newton.md#nguyendeg) · Nguyen Thi Bich Thuy. [Some classes satisfying the 2-dimensional Jacobian conjecture and a proof of the complex conjecture until degree 104](https://arxiv.org/abs/1902.05923v5). Version 5 (2025), §3, pp. 10–12, Theorems 3.1–3.6. The arXiv page names a [journal version](https://doi.org/10.2989/16073606.2025.2482655) in Quaestiones Mathematicae 48 (2025), which was not compared.
+
+Direct references · [newton](../routes/polynomials/newton.md)
 
 ### NilSym
 
@@ -2422,7 +2674,7 @@ Direct references · [excess](../routes/curves/excess.md)
 
 [NTXSurg](../routes/analysis/analytic.md#ntxsurg) · Scott Nollet, Laurence R. Taylor and Frederico Xavier. [Birationality of étale maps via surgery](https://arxiv.org/abs/0705.0524v2). Preprint, v2 (2007), Theorem 1.1, Corollaries 1.2–1.3, Remark 1.4 and discussion on pp. 2–4. The PDF title uses “maps” where the arXiv record uses “morphisms”.
 
-Direct references · [analytic](../routes/analysis/analytic.md)
+Direct references · [analytic](../routes/analysis/analytic.md), [neighborhoods](../routes/curves/neighborhoods.md)
 
 ### NXLift
 
@@ -2662,7 +2914,7 @@ Direct references · [Q0089](../cases/Q0089.md), [reduced](../routes/finite-maps
 
 [OneLine](../routes/curves/fibers.md#oneline) · Janusz Gwoździewicz. [Injectivity on one line](https://arxiv.org/abs/alg-geom/9305008v1). Version of 1993. Theorem 1.1 and §2, especially Lemma 2.3, pp. 1–2.
 
-Direct references · [Q0004](../cases/Q0004.md), [Q0010](../cases/Q0010.md), [Q0057](../cases/Q0057.md), [Q0059](../cases/Q0059.md), [Q0060](../cases/Q0060.md), [Q0066](../cases/Q0066.md), [Q0108](../cases/Q0108.md), [Q0112](../cases/Q0112.md), [Q0122](../cases/Q0122.md), [arithmetic](../routes/arithmetic/arithmetic.md), [lifting](../routes/arithmetic/lifting.md), [straightening](../routes/arithmetic/straightening.md), [fibers](../routes/curves/fibers.md), [collisions](../routes/finite-maps/collisions.md), [pullbacks](../routes/finite-maps/pullbacks.md), [quotient](../routes/finite-maps/quotient.md), [subfields](../routes/finite-maps/subfields.md), [existence](../routes/foundations/existence.md), [arcs](../routes/polynomials/arcs.md), [cyclic](../routes/polynomials/cyclic.md), [homogeneous](../routes/polynomials/homogeneous.md), [sparse](../routes/polynomials/sparse.md), [symmetry](../routes/polynomials/symmetry.md)
+Direct references · [Q0004](../cases/Q0004.md), [Q0010](../cases/Q0010.md), [Q0057](../cases/Q0057.md), [Q0059](../cases/Q0059.md), [Q0060](../cases/Q0060.md), [Q0066](../cases/Q0066.md), [Q0108](../cases/Q0108.md), [Q0112](../cases/Q0112.md), [Q0122](../cases/Q0122.md), [arithmetic](../routes/arithmetic/arithmetic.md), [lifting](../routes/arithmetic/lifting.md), [straightening](../routes/arithmetic/straightening.md), [fibers](../routes/curves/fibers.md), [collisions](../routes/finite-maps/collisions.md), [pullbacks](../routes/finite-maps/pullbacks.md), [quotient](../routes/finite-maps/quotient.md), [subfields](../routes/finite-maps/subfields.md), [existence](../routes/foundations/existence.md), [scope](../routes/foundations/scope.md), [arcs](../routes/polynomials/arcs.md), [cyclic](../routes/polynomials/cyclic.md), [homogeneous](../routes/polynomials/homogeneous.md), [sparse](../routes/polynomials/sparse.md), [symmetry](../routes/polynomials/symmetry.md)
 
 ### OpenRad
 
@@ -2674,7 +2926,7 @@ Direct references · [modular](../routes/arithmetic/modular.md)
 
 [OrevExample](../routes/curves/boundary.md#orevexample) · S. Yu. Orevkov. [An example in connection with the Jacobian conjecture](https://www.math.univ-toulouse.fr/~orevkov/jc-example.pdf). Mathematical Notes 47 (1990), 82–88, Proposition 0.1 and the discussion on pp. 82–83. Read with the correction.
 
-Direct references · [boundary](../routes/curves/boundary.md)
+Direct references · [boundary](../routes/curves/boundary.md), [neighborhoods](../routes/curves/neighborhoods.md)
 
 ### OrevFG
 
@@ -2684,9 +2936,9 @@ Direct references · [Q0090](../cases/Q0090.md), [transport](../routes/curves/tr
 
 ### OrevInf
 
-[OrevInf](../routes/curves/boundary.md#orevinf) · S. Yu. Orevkov. [Counterexamples to the “Jacobian Conjecture at Infinity”](https://www.mathnet.ru/eng/tm244). Proceedings of the Steklov Institute of Mathematics 235 (2001), 173–201. [Author's English text](https://www.math.univ-toulouse.fr/~orevkov/jci-e.pdf), Definition 0.1 and Propositions 0.2 and 4.1, PDF pp. 1–2 and 21. For branch and fan determinants see Proclaim 1.3(c) and Proposition 1.5(d), pp. 5–6.
+[OrevInf](../routes/curves/boundary.md#orevinf) · S. Yu. Orevkov. [Counterexamples to the “Jacobian Conjecture at Infinity”](https://www.mathnet.ru/eng/tm244). Proceedings of the Steklov Institute of Mathematics 235 (2001), 173–201. [Author's English text](https://www.math.univ-toulouse.fr/~orevkov/jci-e.pdf), PDF pp. 1–2 for Definition 0.1 and Proposition 0.2. For determinants see the convention on p. 3, Proposition 1.2, Proclaim 1.3(b)–(c) and Proposition 1.5(d), pp. 4–6. For the connected boundary, canonical divisor and index see Propositions 2.1(b), 2.2 and 2.4, pp. 8–9. See §2.4, Fig. 5 and equations (8)–(17) on pp. 11–13, §3 for the construction and Figs. 7 and 16 on pp. 14 and 20, Proposition 4.1 and its proof on pp. 21–26, and §4.3 on p. 26 for the conditional topological argument. For checks on Figs. 17 and 23 see [the calculation for the immersion of index one](../routes/curves/neighborhoods.md#why-the-immersion-of-index-one-is-not-flat).
 
-Direct references · [Q0063](../cases/Q0063.md), [boundary](../routes/curves/boundary.md), [changing](../routes/curves/changing.md)
+Direct references · [Q0063](../cases/Q0063.md), [boundary](../routes/curves/boundary.md), [changing](../routes/curves/changing.md), [neighborhoods](../routes/curves/neighborhoods.md)
 
 ### OrevkovGerms
 
@@ -2704,7 +2956,7 @@ Direct references · [boundary](../routes/curves/boundary.md)
 
 [OrevThree](../routes/curves/boundary.md#orevthree) · S. Yu. Orevkov. [On three-sheeted polynomial mappings of C²](https://www.mathnet.ru/eng/im1571). Russian original of 1986, English translation in Mathematics of the USSR-Izvestiya 29 (1987), 587–596. [Author's English text](https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf), Theorem 1.1, Lemma 4.2, equation (4) and Corollary 4.3 on PDF pp. 1 and 7. [English translation DOI](https://doi.org/10.1070/im1987v029n03abeh000984).
 
-Direct references · [Q0012](../cases/Q0012.md), [Q0013](../cases/Q0013.md), [Q0033](../cases/Q0033.md), [Q0079](../cases/Q0079.md), [Q0088](../cases/Q0088.md), [boundary](../routes/curves/boundary.md), [conics](../routes/curves/conics.md), [excess](../routes/curves/excess.md), [chebyshev](../routes/elliptic/chebyshev.md), [support](../routes/finite-maps/support.md)
+Direct references · [Q0012](../cases/Q0012.md), [Q0013](../cases/Q0013.md), [Q0033](../cases/Q0033.md), [Q0079](../cases/Q0079.md), [Q0088](../cases/Q0088.md), [boundary](../routes/curves/boundary.md), [conics](../routes/curves/conics.md), [excess](../routes/curves/excess.md), [neighborhoods](../routes/curves/neighborhoods.md), [chebyshev](../routes/elliptic/chebyshev.md), [support](../routes/finite-maps/support.md)
 
 ### PakCurve
 
@@ -2729,6 +2981,18 @@ Direct references · [Q0020](../cases/Q0020.md), [germs](../routes/curves/germs.
 [PalkaCurve](../routes/curves/stabilizers.md#palkacurve) · Karol Palka. [A new proof of the theorems of Lin-Zaidenberg and Abhyankar-Moh-Suzuki](https://arxiv.org/abs/1405.5391v2). Version 2 (2015), Theorem A, p. 1, including attribution of the singular and smooth cases.
 
 Direct references · [Q0087](../cases/Q0087.md), [stabilizers](../routes/curves/stabilizers.md)
+
+### ParkThesis
+
+[ParkThesis](../routes/polynomials/rows.md#parkthesis) · Hyung-Ju Park. [A Computational Theory of Laurent Polynomial Rings and Multidimensional FIR Systems](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1995/2775.html). Ph.D. thesis, University of California, Berkeley, 1995, Memorandum UCB/ERL M95/39. Chapter 5, pp. 51–55, Theorem 5.2.1 on p. 52, §5.3 and Remark 5.3.3 on pp. 54–55. The attribution to Tolhuizen, Hollmann and Kalker is on p. 51.
+
+Direct references · [rows](../routes/polynomials/rows.md)
+
+### PeretzKeller
+
+[PeretzKeller](../routes/finite-maps/surfaces.md#peretzkeller) · Ronen Peretz. [On counterexamples to Keller's problem](https://doi.org/10.1215/ijm/1255986105). Illinois Journal of Mathematics 40 (1996), 293–303. The surface on p. 296, and Remark 1 and Theorem 4 with its proof, pp. 299–301, especially (3) on p. 300.
+
+Direct references · [surfaces](../routes/finite-maps/surfaces.md)
 
 ### PeretzLattice
 
@@ -2764,13 +3028,25 @@ Direct references · [downstairs](../routes/elliptic/downstairs.md)
 
 [PetComp](../routes/polynomials/arcs.md#petcomp) · Ronen Peretz. [Injectivity of the composition operators of étale mappings](https://arxiv.org/abs/1307.1973v4). Version 4, 10 November 2014. Normalizations in §2, p. 3, Proposition 4.2, Definition 4.3 and Theorem 4.5 in §4, p. 8. We use the degree product and distinguish the normalization from the unrestricted class.
 
-Direct references · [Q0075](../cases/Q0075.md), [pullbacks](../routes/finite-maps/pullbacks.md), [arcs](../routes/polynomials/arcs.md)
+Direct references · [Q0075](../cases/Q0075.md), [composition](../routes/finite-maps/composition.md), [pullbacks](../routes/finite-maps/pullbacks.md), [arcs](../routes/polynomials/arcs.md)
+
+### PetFractal
+
+[PetFractal](../routes/finite-maps/composition.md#petfractal) · Ronen Peretz. [Fractals and the two dimensional Jacobian Conjecture](https://arxiv.org/abs/1408.2378v5). Preprint, version 5, 19 October 2015. The remark after Proposition 4.13, p. 18, Remark 11.6, p. 42, and Theorem 14.14, pp. 58–59. The paper claims a proof of JC(2) on p. 1. Only the passages cited here were compared, and none of its later claims is used.
+
+Direct references · [composition](../routes/finite-maps/composition.md)
 
 ### Petkov
 
 [Petkov](../routes/operators/operators.md#petkov) · Samuil Petkov. [Minimal Quadratic-Momentum Counterexamples to the Two-Dimensional Dixmier Conjecture, Four-Variable Jacobian Conjecture, and Poisson Conjecture with Full Lean 4 Kernel Verification](https://hexagonmath.org/2612.01605v1). Hexagon preprint v1, posted 14 December 2026. [PDF](https://hexagonmath.org/pdf/2612.01605v1), Theorems 1.3–1.5 on pp. 3–4 and §§6–7 on pp. 14–15. We checked the argument about the order restriction. We did not check the proposed order-two example or rerun the reported Lean verification. The [disclosure](../guides/README.md#preprint-disclosures) lists primarily AI-generated text and human understanding of all parts.
 
 Direct references · [operators](../routes/operators/operators.md)
+
+### PetronioSplit
+
+[PetronioSplit](../routes/polynomials/base.md#petroniosplit) · Carlo Petronio. [Spherical splitting of 3-orbifolds](https://arxiv.org/abs/math/0409606v2). arXiv version 2, 2004. Lemma 1.1, p. 6, on bad closed two-dimensional orbifolds.
+
+Direct references · [base](../routes/polynomials/base.md)
 
 ### Pinchuk
 
@@ -2782,7 +3058,7 @@ Direct references · [scope](../routes/foundations/scope.md)
 
 [PinQuasi](../routes/elliptic/deficit.md#pinquasi) · S. I. Pinchuk. [Quasi-polynomial mappings with constant Jacobian](https://doi.org/10.1070/IM9017). Izvestiya Mathematics 85 (2021), 506–517. [Original text](https://www.mathnet.ru/rus/im9017), §4, opening assumption on leading coefficients, (4.3) and Theorem 4.1, parts (1)–(3). The theorem starts on p. 516 in the English translation.
 
-Direct references · [Q0087](../cases/Q0087.md), [deficit](../routes/elliptic/deficit.md)
+Direct references · [Q0087](../cases/Q0087.md), [choice](../routes/arithmetic/choice.md), [deficit](../routes/elliptic/deficit.md)
 
 ### Pissolato
 
@@ -2795,6 +3071,18 @@ Direct references · [parameters](../routes/foundations/parameters.md)
 [PlanarWeight](../routes/polynomials/sparse.md#planarweight) · Felipe Santibáñez-Leal. [Planar Keller Maps after the Counterexample: Weight-Class Exclusions, a Chart Atlas, and a Conditional Exclusion of the Degree Pair (72,108) by Independent Proofs of Cases 1 and 2](https://doi.org/10.5281/zenodo.24358296). Zenodo preprint, v0.38, 19 November 2026. §4.2, pp. 13–15, Theorems 4.3–4.6, and the author's comparison in §8, p. 62. Only the general support conditions enter here.
 
 Direct references · [Q0060](../cases/Q0060.md), [sparse](../routes/polynomials/sparse.md)
+
+### PoissonVal
+
+[PoissonVal](../routes/operators/weyl.md#poissonval) · Hongdi Huang, Xin Tang, Xingting Wang and James J. Zhang. [Poisson valuations](https://arxiv.org/abs/2309.05511v2). Preprint, v2. Lemma 7.6, p. 36, Theorem 8.7 and Remark 8.8, p. 44. The proof of the theorem is written out for the homogeneous equation and omitted as similar for the others.
+
+Direct references · [weyl](../routes/operators/weyl.md)
+
+### PoleHide
+
+[PoleHide](../routes/foundations/scope.md#polehide) · Liam Corrigan and Claude (Fable 5, Anthropic). [Sterility of triangular pole-hiding over lines and hyperbolas in ℂ²](https://doi.org/10.5281/zenodo.21518214). Zenodo, 23 July 2026. Only the description and the README of the [repository](https://github.com/claudes-world/jacobian-plane-sterility/tree/bc95b2eb1c09133bb397d5af2f7af72ea4854027), revision of 19 October 2026, were read. The README reports the gap in Theorem 3.1 and the suspension.
+
+Direct references · [scope](../routes/foundations/scope.md)
 
 ### PoonenIter
 
@@ -2882,15 +3170,21 @@ Direct references · [surfaces](../routes/finite-maps/surfaces.md)
 
 ### Regeta
 
-[Regeta](../routes/operators/operators.md#regeta) · Andriy Regeta. [Lie Subalgebras of vector fields and the Jacobian Conjecture](https://arxiv.org/abs/1311.0232v1). Preprint, v1 (2013), p. 2, Proposition 3.6, Theorem 4.1 and Corollary 4.3 on pp. 8–10.
+[Regeta](../routes/operators/operators.md#regeta) · Andriy Regeta. [Lie Subalgebras of vector fields and the Jacobian Conjecture](https://arxiv.org/abs/1311.0232v1). Preprint, v1 (2013), p. 2, Proposition 3.6, Theorem 4.1 and Corollary 4.3 on pp. 8–10. See Remark 4.2 on p. 10 for the two inequivalent copies of the Lie algebra.
 
-Direct references · [operators](../routes/operators/operators.md)
+Direct references · [operators](../routes/operators/operators.md), [weyl](../routes/operators/weyl.md)
 
 ### ReidHJ
 
 [ReidHJ](../routes/curves/changing.md#reidhj) · Miles Reid. [Surface cyclic quotient singularities and Hirzebruch–Jung resolutions](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/reid.pdf). Edinburgh copy, Proposition 2.2, Example 2.6 and Theorem 3.2, pp. 6, 8 and 10. For weight one in both coordinates see also the example in §1.
 
 Direct references · [Q0070](../cases/Q0070.md), [changing](../routes/curves/changing.md)
+
+### ResidueFam
+
+[ResidueFam](../routes/polynomials/newton.md#residuefam) · David Niedbala Giraudin. [A residue obstruction for the whole family F2 in the plane Jacobian problem](https://hexagonmath.org/2611.00685v1). Hexagon preprint v1, dated 19 November 2026. Read in full, 5 pages. The [scope section](https://hexagonmath.org/pdf/2611.00685v1) says that the argument was checked only by the author with AI assistance.
+
+Direct references · [newton](../routes/polynomials/newton.md)
 
 ### RitPan
 
@@ -2903,6 +3197,12 @@ Direct references · [stabilizers](../routes/curves/stabilizers.md)
 [RoeXar](../routes/curves/gonality.md#roexar) · Joaquim Roé and Xavier Xarles. [Galois descent for the gonality of curves](https://archive.intlpress.com/site/pub/files/_fulltext/journals/mrl/2018/0025/0005/MRL-2018-0025-0005-a010.pdf#page=2). Mathematical Research Letters 25 (2018), 1567–1589. Definition of uniqueness and Theorem 1(1), p. 1568, Theorem 2, p. 1569.
 
 Direct references · [Q0095](../cases/Q0095.md), [gonality](../routes/curves/gonality.md)
+
+### RootNote
+
+[RootNote](../routes/foundations/scope.md#rootnote) · Aaron Casas. [No plane Keller map arises from the root-forgetting construction](https://github.com/sasac27/keller-plane-obstruction/tree/3addb7945191444e278da7991a7b2320fa334a10). Repository note of 26 July 2026, produced in collaboration with an AI system. Read in full, 3 pages. The README says that Lean checks two identities and that the rest was checked by hand.
+
+Direct references · [scope](../routes/foundations/scope.md)
 
 ### Ruelle
 
@@ -3006,11 +3306,17 @@ Direct references · [sparse](../routes/polynomials/sparse.md)
 
 Direct references · [Q0072](../cases/Q0072.md), [periods](../routes/arithmetic/periods.md)
 
+### SharpReal
+
+[SharpReal](../routes/analysis/analytic.md#sharpreal) · Francisco Braun, Filipe Fernandes, Janusz Gwoździewicz and Bruna Oréfice-Okamoto. [A sharp degree bound in the real Jacobian conjecture](https://arxiv.org/abs/2605.12302v2). Preprint, version 2 of 24 May 2026. Introduction, §1 and §6, pp. 1–3 and 27–29, Lemmas 6.1–6.4 and Corollary 6.5. The proof in §§2–5 for degree six was not checked.
+
+Direct references · [analytic](../routes/analysis/analytic.md)
+
 ### Shaska
 
 [Shaska](../routes/polynomials/newton.md#shaska) · T. Shaska. [Graded Keller maps and the Jacobian Conjecture](https://arxiv.org/abs/2607.20210v2). Preprint, 2026. Theorem 3.4, pp. 8–10. The diagonal weight calculation is given above. Linearization is an input. For the [quotient calculation](../cases/Q0111.md) see Lemma 4.1 and Proposition 4.3, pp. 11–12, and Theorem 7.1, pp. 16–17.
 
-Direct references · [Q0001](../cases/Q0001.md), [Q0011](../cases/Q0011.md), [Q0014](../cases/Q0014.md), [Q0015](../cases/Q0015.md), [Q0111](../cases/Q0111.md), [newton](../routes/polynomials/newton.md), [sparse](../routes/polynomials/sparse.md)
+Direct references · [Q0001](../cases/Q0001.md), [Q0011](../cases/Q0011.md), [Q0014](../cases/Q0014.md), [Q0015](../cases/Q0015.md), [Q0111](../cases/Q0111.md), [parameters](../routes/foundations/parameters.md), [newton](../routes/polynomials/newton.md), [sparse](../routes/polynomials/sparse.md)
 
 ### ShimZVK
 
@@ -3041,6 +3347,12 @@ Direct references · [Q0052](../cases/Q0052.md), [sections](../routes/elliptic/s
 [SixBranch](../routes/curves/stabilizers.md#sixbranch) · The alok/jacobian-two repository. [The refined six-sheet defect budget](https://github.com/alok/jacobian-two/blob/0cc74f5882df66d9469f17adf761278bf3b3cfab/docs/refined-six-sheet-budget.md#4-the-irreducible-branch-obstruction). Public research note at commit `0cc74f58`, §4, assumption through (4.1) and the ensuing local argument. Used for comparison of the statements. The local estimates have not been audited here.
 
 Direct references · [Q0087](../cases/Q0087.md), [stabilizers](../routes/curves/stabilizers.md)
+
+### SmithSL
+
+[SmithSL](../routes/operators/weyl.md#smithsl) · S. P. Smith. [A class of algebras similar to the enveloping algebra of sl(2)](https://doi.org/10.1090/S0002-9947-1990-0972706-5). Transactions of the American Mathematical Society 322 (1990), 285–314. Proposition 3.6, p. 298.
+
+Direct references · [weyl](../routes/operators/weyl.md)
 
 ### SMPencil
 
@@ -3106,7 +3418,13 @@ Direct references · [Q0124](../cases/Q0124.md), [trace](../routes/finite-maps/t
 
 [Suzuki](../routes/curves/fibers.md#suzuki) · Masakazu Suzuki. [Propriétés topologiques des polynômes de deux variables complexes, et automorphismes algébriques de l'espace C²](https://www.jstage.jst.go.jp/article/jmath1948/26/2/26_2_241/_pdf). Journal of the Mathematical Society of Japan 26 (1974), 241–257. §§2–3, especially pp. 245–246 and Theorem 2, and §5, pp. 251–252.
 
-Direct references · [fibers](../routes/curves/fibers.md)
+Direct references · [fibers](../routes/curves/fibers.md), [exactness](../routes/polynomials/exactness.md)
+
+### SuzukiDeg
+
+[SuzukiDeg](../routes/polynomials/newton.md#suzukideg) · Eiki Suzuki. [Exclusion of the (8,28) Newton-Polygon Case in the Plane Jacobian Conjecture](https://doi.org/10.5281/zenodo.21483635). Zenodo, version 1.1.4, 22 July 2026. Only the depositor's description was read. No code was run.
+
+Direct references · [newton](../routes/polynomials/newton.md)
 
 ### SVCartier
 
@@ -3168,6 +3486,24 @@ Direct references · [hessian](../routes/inversion/hessian.md)
 
 Direct references · [Q0084](../cases/Q0084.md), [arithmetic](../routes/arithmetic/arithmetic.md), [bidisc](../routes/arithmetic/bidisc.md)
 
+### TDPSurface
+
+[TDPSurface](../routes/finite-maps/surfaces.md#tdpsurface) · Tammo tom Dieck and Ted Petrie. [Contractible affine surfaces of Kodaira dimension one](https://doi.org/10.4099/math1924.16.147). Japanese Journal of Mathematics, New Series 16 (1990), 147–169. [Original text](https://www.jstage.jst.go.jp/article/math1924/16/1/16_1_147/_pdf/-char/en), p. 148, equations (1.0)–(1.1) and Theorem A(iii). See also Proposition (2.4) on p. 153 and the proof of Theorem C(i) on pp. 167–168.
+
+Direct references · [surfaces](../routes/finite-maps/surfaces.md)
+
+### TikMorita
+
+[TikMorita](../routes/operators/weyl.md#tikmorita) · Akaki Tikaradze. [Morita equivalence of deformations of Kleinian singularities](https://arxiv.org/abs/2204.13647v2). Preprint, v2. §3, p. 7.
+
+Direct references · [weyl](../routes/operators/weyl.md)
+
+### TikRigid
+
+[TikRigid](../routes/operators/weyl.md#tikrigid) · Akaki Tikaradze. [Rigidity of quantum algebras](https://arxiv.org/abs/2304.07839v2). Preprint, v2. Definition 1.2, p. 2, Theorem 3.1, p. 8, and §5, p. 18.
+
+Direct references · [weyl](../routes/operators/weyl.md)
+
 ### ToricAbel
 
 [ToricAbel](../routes/analysis/timesums.md#toricabel) · Martin Weimann. [Concavity, Abel-transform and the Abel-inverse theorem in smooth complete toric varieties](https://arxiv.org/abs/0705.0247v2). Version 2 (2009), §3.2, pp. 18–19, Theorem 4.1 and Remark 4.2, p. 21. The selected chart must satisfy condition $(\ast)$ on the elementary simplex.
@@ -3191,6 +3527,12 @@ Direct references · [Q0074](../cases/Q0074.md), [units](../routes/curves/units.
 [UFD](../routes/polynomials/correction.md#ufd) · The Stacks Project Authors. [A regular local ring is a UFD](https://stacks.math.columbia.edu/tag/0AG0). Lemma 15.123.2, tag 0AG0, accessed 16 December 2026.
 
 Direct references · [correction](../routes/polynomials/correction.md)
+
+### UludagCovers
+
+[UludagCovers](../routes/polynomials/base.md#uludagcovers) · A. Muhammed Uludağ. [Orbifolds and Their Uniformization](https://doi.org/10.1007/978-3-7643-8284-1_13). In *Arithmetic and Geometry Around Hypergeometric Functions*, Progress in Mathematics 260, Birkhäuser, 2007, 373–406. [Author's text](https://math.gsu.edu.tr/uludag/uludagLN.pdf), §1.1, pp. 7–9, especially Theorem 1.4. Secondary source for the historical attribution.
+
+Direct references · [base](../routes/polynomials/base.md)
 
 ### UmirMoyal
 
@@ -3360,6 +3702,12 @@ Direct references · [Q0037](../cases/Q0037.md), [contact](../routes/elliptic/co
 
 Direct references · [digits](../routes/arithmetic/digits.md)
 
+### WeakMY
+
+[WeakMY](../routes/analysis/analytic.md#weakmy) · Álvaro Castañeda, Gerardo Honorato and Francisco Valenzuela-Henríquez. [The weak Markus-Yamabe conjecture fails in dimension 14](https://arxiv.org/abs/2608.05392v1). Preprint, version 1 of 5 August 2026. Introduction and Lemmas 2.2–2.3, pp. 1–3. The construction in §§4–5 was not checked.
+
+Direct references · [analytic](../routes/analysis/analytic.md)
+
 ### WIdeal
 
 [WIdeal](../routes/inversion/inversion.md#wideal) · David Wright. [The Jacobian conjecture: ideal membership questions and recent advances](https://repository.library.washu.edu/math_facpubs/6/). Contemporary Mathematics 369 (2005), §§2–4, pp. 266–274, especially Theorems 2.14, 2.16, Corollary 3.10 and Propositions 4.4–4.6. See also Remark 2.17 on previous accounts of computer calculations.
@@ -3386,7 +3734,7 @@ Direct references · [shuffling](../routes/inversion/shuffling.md)
 
 ### WrightLines
 
-[WrightLines](../routes/finite-maps/surfaces.md#wrightlines) · David Wright. [Affine surfaces fibered by affine lines over the projective line](https://doi.org/10.1215/ijm/1256068982). Illinois Journal of Mathematics 41 (1997). Checked passages from [p. 600](https://projecteuclid.org/journals/illinois-journal-of-mathematics/volume-41/issue-4/Affine-surfaces-fibered-by-affine-lines-over-the-projective-line/10.1215/ijm/1256068982.pdf#page=12), Conjecture 3.2 and Theorem 3.3, [p. 603](https://projecteuclid.org/journals/illinois-journal-of-mathematics/volume-41/issue-4/Affine-surfaces-fibered-by-affine-lines-over-the-projective-line/10.1215/ijm/1256068982.pdf#page=15), Theorem 4.3, and [p. 605](https://projecteuclid.org/journals/illinois-journal-of-mathematics/volume-41/issue-4/Affine-surfaces-fibered-by-affine-lines-over-the-projective-line/10.1215/ijm/1256068982.pdf#page=17), remark following Theorem 4.3.
+[WrightLines](../routes/finite-maps/surfaces.md#wrightlines) · David Wright. [Affine surfaces fibered by affine lines over the projective line](https://doi.org/10.1215/ijm/1256068982). Illinois Journal of Mathematics 41 (1997), 589–605. Checked passages: Proposition 1.1, pp. 590–591, Proposition 1.2 and Theorem 1.3 with the sketch of its proof, [pp. 592–593](https://projecteuclid.org/journals/illinois-journal-of-mathematics/volume-41/issue-4/Affine-surfaces-fibered-by-affine-lines-over-the-projective-line/10.1215/ijm/1256068982.pdf#page=4), [p. 600](https://projecteuclid.org/journals/illinois-journal-of-mathematics/volume-41/issue-4/Affine-surfaces-fibered-by-affine-lines-over-the-projective-line/10.1215/ijm/1256068982.pdf#page=12), Conjecture 3.2 and Theorem 3.3, [p. 603](https://projecteuclid.org/journals/illinois-journal-of-mathematics/volume-41/issue-4/Affine-surfaces-fibered-by-affine-lines-over-the-projective-line/10.1215/ijm/1256068982.pdf#page=15), Theorem 4.3, and [p. 605](https://projecteuclid.org/journals/illinois-journal-of-mathematics/volume-41/issue-4/Affine-surfaces-fibered-by-affine-lines-over-the-projective-line/10.1215/ijm/1256068982.pdf#page=17), remark following Theorem 4.3.
 
 Direct references · [Q0065](../cases/Q0065.md), [changing](../routes/curves/changing.md), [lines](../routes/finite-maps/lines.md), [surfaces](../routes/finite-maps/surfaces.md)
 
@@ -3480,6 +3828,12 @@ Direct references · [units](../routes/curves/units.md)
 
 Direct references · [operators](../routes/operators/operators.md)
 
+### ZhangDeg
+
+[ZhangDeg](../routes/curves/growth.md#zhangdeg) · Yitang Zhang. [The Jacobian conjecture and the degree of field extension](https://docs.lib.purdue.edu/dissertations/AAI9215703/). PhD thesis, Purdue University, December 1991. Theorem on pp. 1–2. The proof is in Chapter 3 and was not checked in full here.
+
+Direct references · [growth](../routes/curves/growth.md)
+
 ### Zhao
 
 [Zhao](../routes/operators/moments.md#zhao) · Wenhua Zhao. [New Proofs for the Abhyankar-Gurjar Inversion Formula and the Equivalence of the Jacobian Conjecture and the Vanishing Conjecture](https://arxiv.org/abs/0907.3991v2). Published in 2011. Checked v2 (2010), pp. 2, 14–17, especially Propositions 4.2, 4.5 and Theorem 4.6.
@@ -3503,6 +3857,12 @@ Direct references · [matrices](../routes/inversion/matrices.md)
 [Zol](../routes/polynomials/newton.md#zol) · Henryk Żołądek. [An application of Newton–Puiseux charts to the Jacobian problem](https://doi.org/10.1016/j.top.2008.04.001). Topology 47 (2008), 431–469. Proposition 3.6, Lemma 3.9 and (3.13)–(3.14), p. 441, Lemma 4.10 and Theorem 4.12, pp. 447–448, Theorem 6.12 on p. 461, and hypothesis (A.4) with Lemma A.4 on p. 467.
 
 Direct references · [Q0009](../cases/Q0009.md), [Q0069](../cases/Q0069.md), [boundary](../routes/curves/boundary.md), [cyclic](../routes/polynomials/cyclic.md), [newton](../routes/polynomials/newton.md)
+
+### ZolSurvey
+
+[ZolSurvey](../routes/foundations/scope.md#zolsurvey) · Henryk Żołądek. [The Jacobian Conjecture. Algebra, topology and dynamics](https://doi.org/10.18778/8445-238-7.11). Survey chapter, Łódź University Press, 21 December 2026. Page 162 and Proposition 4.2 on p. 203, on Pinchuk's formulas, and §5.2 on pp. 209–211, on the [Markus–Yamabe problem](../routes/analysis/analytic.md#a-spectral-condition-in-the-real-plane). Only these passages were compared.
+
+Direct references · [analytic](../routes/analysis/analytic.md), [scope](../routes/foundations/scope.md)
 
 ### ZRec
 
