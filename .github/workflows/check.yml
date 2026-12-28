@@ -1,0 +1,72 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  survey:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Check indexes, links and arithmetic
+        # The last case number is read from the files, so that adding a case needs no edit here.
+        run: |
+          last=$(ls cases/Q*.md | sort | tail -n 1 | grep -oE '[0-9]{4}')
+          python -I tools/verify.py --through "$((10#$last))"
+
+  symbolic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r tools/requirements.txt
+      - name: Run the symbolic calculations
+        run: |
+          status=0
+          for name in weights endpoint cusp dual ruling; do
+            echo "::group::check_$name.py"
+            python -I "tools/check_$name.py" || { echo "::error::check_$name.py failed"; status=1; }
+            echo "::endgroup::"
+          done
+          exit $status
+
+  formulas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Render every formula
+        run: |
+          preview=$(mktemp -d)
+          cp tools/preview.mjs tools/package.json tools/package-lock.json "$preview/"
+          npm ci --prefix "$preview" --no-audit --no-fund --ignore-scripts
+          node "$preview/preview.mjs" .
